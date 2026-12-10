@@ -19,6 +19,33 @@ export default function QuizPlay() {
     setNote(s?.message);
   }, [s?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // PC 키보드: Enter = 채점하기 / 다음 문제
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Enter' || e.isComposing || quit) return;
+      const el = e.target as HTMLElement | null;
+      if (el && el.tagName === 'TEXTAREA') return;
+      const cur = useSession.getState().practice;
+      if (!cur || cur.finished) return;
+      const i = cur.index;
+      const res = cur.results[i];
+      if (!res) {
+        if (isAnswerComplete(cur.questions[i], cur.answers[i])) {
+          e.preventDefault();
+          submitPractice(i);
+        }
+      } else if (!res.pending) {
+        e.preventDefault();
+        if (i === cur.questions.length - 1) finishPractice();
+        else goTo('practice', i + 1);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [quit]);
+
   if (!s || !s.questions.length)
     return (
       <>

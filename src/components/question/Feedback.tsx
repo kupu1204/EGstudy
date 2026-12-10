@@ -87,7 +87,7 @@ export default function Feedback({ q, answer, result }: { q: Question; answer: U
             </ul>
           </Row>
         )}
-        {q.meaning && (
+        {q.meaning && q.meaning !== correctAnswerText(q) && (
           <Row label="문장 의미">
             <span className="text-gray-700 dark:text-gray-200">{q.meaning}</span>
           </Row>

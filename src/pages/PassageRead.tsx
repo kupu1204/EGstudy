@@ -58,7 +58,7 @@ export default function PassageRead() {
         }
       />
       <Page>
-        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
+        <div className="chip-row">
           <Chip on={!pageParam} onClick={() => setSp({}, { replace: true })}>
             전체
           </Chip>

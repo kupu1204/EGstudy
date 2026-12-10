@@ -326,7 +326,8 @@ export interface MatchQuestion extends BaseQuestion {
 /** 자기 채점(해석) */
 export interface SelfQuestion extends BaseQuestion {
   format: 'self';
-  stem: string;
+  stem: string; // <u>..</u> 밑줄 마커 가능 (앞뒤 문맥 + 해석할 문장)
+  stemLabel?: string;
   modelAnswer: string;
   keyPoints: string[];
 }

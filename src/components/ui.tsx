@@ -188,7 +188,7 @@ export function Tag({ children, tone = 'brand' }: { children: ReactNode; tone?: 
     bad: 'bg-bad/10 text-bad',
     gray: 'bg-gray-100 text-gray-600 dark:bg-white/10 dark:text-gray-300',
   }[tone];
-  return <span className={cx('inline-flex items-center rounded-md px-1.5 py-0.5 text-[11px] font-semibold', c)}>{children}</span>;
+  return <span className={cx('inline-flex shrink-0 items-center whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11px] font-semibold', c)}>{children}</span>;
 }
 
 export function Toast({ msg, onDone }: { msg: string | null; onDone: () => void }) {

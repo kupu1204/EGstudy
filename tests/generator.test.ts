@@ -193,6 +193,19 @@ describe('문제 생성기', () => {
     expect(combos).toBeGreaterThan(20);
   });
 
+  it('해석 문제는 본문 앞뒤 문장과 함께 밑줄 친 문장을 보여준다', () => {
+    const r = generateQuestions(cfg({ types: ['translate-choice', 'translate-free'], count: 30, difficulty: 'medium' }), emptyProfile(), seeded(21));
+    expect(r.questions.length).toBeGreaterThan(10);
+    for (const q of r.questions) {
+      if (q.format !== 'choice' && q.format !== 'self') continue;
+      const s = getSentence(q.source.sentenceId)!;
+      const u = q.stem!.match(/<u>(.*?)<\/u>/)?.[1];
+      expect(u).toBe(s.en);
+      expect(q.stem!.length).toBeGreaterThan(s.en.length + 7); // 문맥 문장 포함
+      expect(q.stemLabel).toContain(`p.${s.page}`);
+    }
+  });
+
   it('후보가 부족하면 가능한 수만 출제하고 안내한다', () => {
     const c = cfg({ types: ['order-flow'], count: 10 });
     const r = generateQuestions(c, emptyProfile(), seeded(1));

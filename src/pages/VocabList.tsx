@@ -35,7 +35,7 @@ export default function VocabList() {
           <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
           <input className="input pl-10" placeholder="단어 또는 뜻 검색" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
-        <div className="mt-3 flex gap-2">
+        <div className="chip-row mt-3">
           <Chip on={filter === 'all'} onClick={() => setFilter('all')}>전체</Chip>
           <Chip on={filter === 'new'} onClick={() => setFilter('new')}>아직 안 본 단어</Chip>
           <Chip on={filter === 'weak'} onClick={() => setFilter('weak')}>취약 단어</Chip>

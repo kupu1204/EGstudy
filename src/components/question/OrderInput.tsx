@@ -89,7 +89,7 @@ export default function OrderInput({
             <button
               key={it.id}
               onClick={() => onChange([...sequence, it.id])}
-              className={cx('chip en min-h-[44px] text-[15px]', big && 'px-4 font-bold text-brand')}
+              className={cx('chip en min-h-[44px] max-w-full whitespace-normal py-1.5 text-left text-[15px]', big && 'px-4 font-bold text-brand')}
             >
               {big ? labelOf(it.id) : it.text}
             </button>

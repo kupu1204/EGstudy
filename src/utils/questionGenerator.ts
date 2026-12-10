@@ -151,6 +151,12 @@ function segmentsOf(en: string, spans: { start: number; end: number }[], tag: 'b
 }
 
 const capFirst = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
+let lowerWords: Set<string> | undefined;
+/** 본문에 소문자로도 쓰인 일반 단어인가 (고유명사 구분용) */
+function isCommonWord(w: string): boolean {
+  lowerWords ??= new Set(allPassages.flatMap((p) => p.sentences.flatMap((s) => s.en.match(/\b[a-z][a-z']*\b/g) ?? [])));
+  return lowerWords.has(w);
+}
 /** 문장 첫머리 대상이면 오답 선택지도 대문자로 시작하도록 맞춘다 */
 function fitCase(option: string, target: LocTarget) {
   return target.start === 0 ? capFirst(option) : option;
@@ -662,6 +668,20 @@ function neighbor(s: Sentence, dir: -1 | 1): Sentence | undefined {
   const list = p.sentences.slice().sort((a, b) => a.order - b.order);
   return list[list.findIndex((x) => x.id === s.id) + dir];
 }
+/**
+ * 해석 문제용 본문 문맥: 같은 문단의 앞·뒤 문장과 함께 해석할 문장에 밑줄을 친다.
+ * 문단에 문장이 하나뿐이면 바로 앞뒤 문단의 인접 문장을 쓴다.
+ */
+function contextStem(s: Sentence): { stem: string; label: string; hasContext: boolean } {
+  const prev = neighbor(s, -1);
+  const next = neighbor(s, 1);
+  const sameP = (x?: Sentence) => !!x && x.paragraphId === s.paragraphId;
+  const alone = !sameP(prev) && !sameP(next);
+  const before = sameP(prev) || (alone && prev) ? prev : undefined;
+  const after = sameP(next) || (alone && next) ? next : undefined;
+  const parts = [before?.en, `<u>${s.en}</u>`, after?.en].filter(Boolean);
+  return { stem: parts.join(' '), label: `본문 p.${s.page} · 밑줄 친 문장을 해석`, hasContext: parts.length > 1 };
+}
 function sentBase(type: QuestionType, category: Category, s: Sentence, ctx: Ctx, key: string) {
   const grammar = grammarOf(allCandidates.filter((c) => c.sentenceId === s.id).flatMap((c) => locate(c).targets));
   return {
@@ -756,8 +776,16 @@ function orderAsChoice(
     // 문장 끝 부호는 떼어 두었다가 모든 선택지 끝에 똑같이 붙인다 (중간에 마침표가 끼지 않게)
     const last = splitTrailingPunct(texts[texts.length - 1]);
     const parts = [...texts.slice(0, -1), last.body];
+    // 첫 덩어리의 대문자가 정답 힌트가 되지 않도록 소문자로 바꾸고, 선택지마다 첫 글자만 대문자로 쓴다
+    // (고유명사·I 는 그대로: 본문에 소문자 형태가 있는 일반 단어만 바꾼다)
+    const firstWord = parts[0].split(' ')[0].replace(/[^A-Za-z']/g, '');
+    if (firstWord && firstWord !== 'I' && /^[A-Z][a-z']*$/.test(firstWord) && isCommonWord(firstWord.toLowerCase())) parts[0] = parts[0][0].toLowerCase() + parts[0].slice(1);
     const end = unit === 'word' ? (extra.context?.match(/[.?!]+$/)?.[0] ?? '') : last.punct;
-    const correct = parts.join(' ') + end;
+    const sentence = (p: string[]) => {
+      const body = capFirst(p.join(' ')).replace(/,$/, ''); // 'U.S.' 같은 약어나 쉼표로 끝나면 부호가 겹치지 않게
+      return /[.?!]$/.test(body) && end.startsWith('.') ? body : body + end;
+    };
+    const correct = sentence(parts);
     const wrongs = new Set<string>();
     for (let tries = 0; wrongs.size < 4 && tries < 200; tries++) {
       const p = parts.slice();
@@ -766,7 +794,7 @@ function orderAsChoice(
       const j = rng() < 0.7 ? Math.min(p.length - 1, i + 1) : Math.floor(rng() * p.length);
       if (i === j) continue;
       [p[i], p[j]] = [p[j], p[i]];
-      const s = p.join(' ') + end;
+      const s = sentence(p);
       if (normalize(s) !== normalize(correct)) wrongs.add(s);
     }
     return choiceQ(
@@ -808,7 +836,9 @@ function comboChoice(
     .map((s) => {
       if (typeof s === 'string') return s;
       const i = (s as { blank: number }).blank;
-      return bracket ? `${LABELS[i]}[${shuffle([slots[i].correct, ...slots[i].wrongs], rng).join(' / ')}]` : `${LABELS[i]} ________`;
+      // 괄호 하나가 두 줄로 쪼개지지 않도록 공백을 줄바꿈 없는 공백( )으로 묶는다 (너무 길면 CSS가 알아서 끊음)
+      const nb = (t: string) => t.replace(/ /g, ' ');
+      return bracket ? nb(`${LABELS[i]} [${shuffle([slots[i].correct, ...slots[i].wrongs], rng).join(' / ')}]`) : nb(`${LABELS[i]} ________`);
     })
     .join('');
   const fmt = (vals: string[]) => vals.join('  …  ');
@@ -949,7 +979,13 @@ const SENT_DEFS: AnyDef[] = [
         const filler = sample(ctx.sentences.filter((x) => x.id !== s.id && x.passageId === s.passageId), 1, ctx.rng)[0];
         if (filler) wrong.push(filler.ko);
       }
-      return choiceQ({ ...sentBase('translate-choice', 'translation', s, ctx, key), prompt: '다음 문장의 해석으로 가장 알맞은 것은?', stem: s.en }, s.ko, wrong, ctx.rng);
+      const c = contextStem(s);
+      return choiceQ(
+        { ...sentBase('translate-choice', 'translation', s, ctx, key),
+          prompt: c.hasContext ? '다음 글의 밑줄 친 문장의 해석으로 가장 알맞은 것은?' : '다음 문장의 해석으로 가장 알맞은 것은?',
+          stem: c.hasContext ? c.stem : s.en, stemLabel: c.hasContext ? c.label : undefined },
+        s.ko, wrong, ctx.rng,
+      );
     },
   }),
   def<Sentence>({
@@ -957,10 +993,15 @@ const SENT_DEFS: AnyDef[] = [
     pool: (ctx) => sentencePool('translate-free', ctx, (s) => (s.keyPoints?.length ?? 0) > 0),
     build: ({ key, data: s }, ctx) => {
       const reverse = ctx.cfg.difficulty === 'hard' && splitWords(s.en).length <= 16 && ctx.rng() < 0.4;
+      const c = contextStem(s);
+      const withCtx = !reverse && c.hasContext;
       const q: SelfQuestion = {
         ...sentBase('translate-free', 'translation', s, ctx, reverse ? `${key}:ko2en` : key),
-        prompt: reverse ? '다음 우리말을 영어로 옮기시오. 모범 답안과 비교해 스스로 채점하세요.' : '다음 문장을 우리말로 해석하시오. 모범 해석과 비교해 스스로 채점하세요.',
-        format: 'self', stem: reverse ? s.ko : s.en, modelAnswer: reverse ? s.en : s.ko, keyPoints: s.keyPoints ?? [],
+        prompt: reverse
+          ? '다음 우리말을 영어로 옮기시오. 모범 답안과 비교해 스스로 채점하세요.'
+          : withCtx ? '다음 글의 밑줄 친 문장을 우리말로 해석하시오. 모범 해석과 비교해 스스로 채점하세요.' : '다음 문장을 우리말로 해석하시오. 모범 해석과 비교해 스스로 채점하세요.',
+        format: 'self', stem: reverse ? s.ko : withCtx ? c.stem : s.en, stemLabel: withCtx ? c.label : undefined,
+        modelAnswer: reverse ? s.en : s.ko, keyPoints: s.keyPoints ?? [],
         hint: ctx.cfg.hints ? `끊어 읽기: ${s.chunks}` : undefined,
       };
       return q;

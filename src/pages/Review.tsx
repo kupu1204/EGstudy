@@ -72,7 +72,7 @@ export default function Review() {
           </div>
         )}
 
-        <div className="-mx-4 mt-4 flex gap-2 overflow-x-auto px-4 pb-1">
+        <div className="chip-row mt-4">
           <Chip on={filter.kind === 'all'} onClick={() => setFilter({ kind: 'all' })}>전체</Chip>
           <Chip on={filter.kind === 'vocab'} onClick={() => setFilter({ kind: 'vocab' })}>영영풀이</Chip>
           {passages.map((p) => (
@@ -97,7 +97,7 @@ export default function Review() {
           </div>
         )}
         {grammarKeys.length > 0 && (
-          <div className="-mx-4 mt-2 flex gap-1.5 overflow-x-auto px-4 pb-1">
+          <div className="chip-row mt-2 gap-1.5">
             {grammarKeys.map((k) => (
               <Chip key={k} className="min-h-[30px] shrink-0 px-2.5 text-xs" on={filter.kind === 'grammar' && filter.key === k} onClick={() => setFilter(filter.kind === 'grammar' && filter.key === k ? { kind: 'all' } : { kind: 'grammar', key: k })}>
                 {grammarName(k)}
@@ -174,6 +174,7 @@ export default function Review() {
 function previewOf(q: Question): string {
   switch (q.format) {
     case 'choice':
+      if (q.category === 'translation') return q.stem?.match(/<u>(.*?)<\/u>/)?.[1] ?? q.stem ?? '';
       return (q.stem ?? '').replace(/<\/?u>/g, '');
     case 'blanks':
       return q.segments.map((s) => (typeof s === 'string' ? s : '____')).join('');
@@ -182,7 +183,7 @@ function previewOf(q: Question): string {
     case 'insert':
       return q.given;
     case 'self':
-      return q.stem;
+      return q.stem.match(/<u>(.*?)<\/u>/)?.[1] ?? q.stem;
     case 'order':
       return q.context ?? q.items.map((i) => i.text).join(' / ');
     case 'match':

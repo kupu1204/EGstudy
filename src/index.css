@@ -41,7 +41,16 @@ body {
     @apply btn bg-bad/10 text-bad hover:bg-bad/20;
   }
   .chip {
-    @apply inline-flex min-h-[36px] items-center gap-1 rounded-full border border-gray-200 bg-white px-3 text-sm font-medium text-gray-700 transition active:scale-[0.97] dark:border-night-line dark:bg-night-card dark:text-gray-200;
+    /* 칩 글자가 '전/체'처럼 두 줄로 쪼개지지 않게: 줄바꿈 금지 + 좁아지지 않음 */
+    @apply inline-flex min-h-[36px] shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-gray-200 bg-white px-3 text-sm font-medium text-gray-700 transition active:scale-[0.97] dark:border-night-line dark:bg-night-card dark:text-gray-200;
+  }
+  /* 칩 줄: 휴대폰에서는 옆으로 밀어 보기(스크롤바 숨김), 넓은 화면에서는 줄바꿈 */
+  .chip-row {
+    @apply -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0;
+    scrollbar-width: none;
+  }
+  .chip-row::-webkit-scrollbar {
+    display: none;
   }
   .chip-on {
     @apply border-brand bg-brand-100 text-brand-700 dark:border-brand-400 dark:bg-brand/25 dark:text-brand-100;
@@ -54,7 +63,8 @@ body {
   }
   .en {
     font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
-    word-break: normal;
+    /* keep-all은 한글 단어만 통째로 넘기고 영어에는 영향이 없다. 한글이 섞인 문장이 글자 단위로 잘리지 않게 유지 */
+    word-break: keep-all;
   }
 }
 
