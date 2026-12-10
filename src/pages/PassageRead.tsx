@@ -169,7 +169,9 @@ function SentenceCard({
   onToggle: () => void;
 }) {
   const [reveal, setReveal] = useState(false);
-  useEffect(() => setReveal(false), [enMode]);
+  useEffect(() => {
+    setReveal(false);
+  }, [enMode]);
   return (
     <div id={s.id} className={cx('card p-3.5 transition', focus && 'ring-2 ring-brand', open && 'ring-1 ring-brand-400/50')}>
       <div className="flex items-start gap-2">

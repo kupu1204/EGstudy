@@ -38,7 +38,10 @@ function useTheme() {
 
 function ScrollTop() {
   const { pathname } = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [pathname]);
+  // 최신 Chrome/Edge의 scrollTo는 Promise를 돌려주므로 반드시 블록으로 감싼다 (반환값이 정리 함수로 오인됨)
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
   return null;
 }
 

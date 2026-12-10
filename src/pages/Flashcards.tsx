@@ -29,7 +29,9 @@ export default function Flashcards() {
   useEffect(() => {
     if (flipped && v) mark('vocab', v.id);
   }, [flipped, v, mark]);
-  useEffect(() => setI(0), [deck]);
+  useEffect(() => {
+    setI(0);
+  }, [deck]);
 
   const go = (d: number) => setI((x) => Math.max(0, Math.min(deck.length - 1, x + d)));
   const judge = (known: boolean) => {

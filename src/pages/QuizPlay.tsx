@@ -15,7 +15,9 @@ export default function QuizPlay() {
   const nav = useNavigate();
   const [quit, setQuit] = useState(false);
   const [note, setNote] = useState<string | undefined>(s?.message);
-  useEffect(() => setNote(s?.message), [s?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    setNote(s?.message);
+  }, [s?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!s || !s.questions.length)
     return (
