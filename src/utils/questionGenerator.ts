@@ -451,12 +451,26 @@ const CAND_DEFS: AnyDef[] = [
         .filter((lc) => maxNonOverlapping(lc.targets) >= 2)
         .map((lc) => ({ key: `blank-multi|${lc.c.id}`, data: lc, grammar: grammarOf(lc.targets), sentenceId: lc.c.sentenceId })),
     build: ({ data: lc }, ctx) => {
-      const maxN = ctx.cfg.difficulty === 'hard' ? 4 : 3;
-      const n = randInt(ctx.rng, 2, Math.min(maxN, maxNonOverlapping(lc.targets)));
-      const ts = pickNonOverlapping(lc.targets, n, ctx.rng);
+      const choiceOnly = ctx.cfg.answerMode === 'choice';
+      // 객관식이면 오답 후보가 있는 빈칸만 쓰고, 조합 수를 고려해 최대 3개
+      const elig = choiceOnly ? lc.targets.filter((t) => validDistractors(t.t).length) : lc.targets;
+      const maxN = choiceOnly ? 3 : ctx.cfg.difficulty === 'hard' ? 4 : 3;
+      if (maxNonOverlapping(elig) < 2) return null;
+      const n = randInt(ctx.rng, 2, Math.min(maxN, maxNonOverlapping(elig)));
+      const ts = pickNonOverlapping(elig, n, ctx.rng);
       if (ts.length < 2) return null;
       const setKey = ts.map((t) => t.t.id).sort().join('+');
       if (ctx.cfg.excludeTargetSets?.some((s) => s.slice().sort().join('+') === ts.map((t) => t.gid).sort().join('+'))) return null;
+      if (choiceOnly) {
+        return comboChoice(
+          {
+            ...candBase('blank-multi', 'blank', lc, ts, ctx, `blank-multi|${lc.c.id}:${setKey}`),
+            prompt: `빈칸 ${ts.map((_, i) => LABELS[i]).join(', ')}에 들어갈 말로 가장 적절한 것은?`,
+            hint: ctx.cfg.hints ? `해석: ${lc.ko}` : undefined,
+          },
+          lc, ts, ts.map((t) => ({ correct: t.t.text, wrongs: sample(validDistractors(t.t), 2, ctx.rng).map((d) => fitCase(d, t)) })), false, ctx.rng,
+        );
+      }
       const written = useWritten(ctx) || ctx.cfg.answerMode === 'written';
       const blanks: BlankSlot[] = ts.map((t) => {
         const ds = validDistractors(t.t);
@@ -518,9 +532,35 @@ const CAND_DEFS: AnyDef[] = [
     build: ({ data: lc }, ctx) => {
       const elig = lc.targets.filter((t) => isGrammarish(t) && validDistractors(t.t).length && diffOk(ctx)(t));
       const pool = elig.length ? elig : lc.targets.filter((t) => isGrammarish(t) && validDistractors(t.t).length);
-      const n = ctx.cfg.difficulty === 'hard' ? Math.min(3, maxNonOverlapping(pool)) : 1;
+      // 객관식 모드에서는 보통 난이도도 (A)(B) 두 괄호 조합형으로 낸다 (학교 시험 형식)
+      const multi = ctx.cfg.difficulty === 'hard' ? 3 : ctx.cfg.difficulty === 'medium' && ctx.cfg.answerMode === 'choice' ? 2 : 1;
+      const n = Math.min(multi, maxNonOverlapping(pool));
       const ts = pickNonOverlapping(weightedSample(pool, pool.length, (t) => grammarWeight([t.t.grammar], ctx), ctx.rng), n, ctx.rng);
       if (!ts.length) return null;
+      if (ctx.cfg.answerMode === 'choice' && ts.length > 1) {
+        const key = `grammar-select|${lc.c.id}:${ts.map((t) => t.t.id).join('+')}`;
+        return comboChoice(
+          {
+            ...candBase('grammar-select', 'grammar', lc, ts, ctx, key),
+            prompt: `${ts.map((_, i) => LABELS[i]).join(', ')}의 각 괄호 안에서 어법에 맞는 표현으로 가장 적절한 것은?`,
+            hint: ctx.cfg.hints ? ts.map((t) => grammarName(t.t.grammar)).join(', ') : undefined,
+          },
+          lc, ts, ts.map((t) => ({ correct: t.t.text, wrongs: [fitCase(sample(validDistractors(t.t), 1, ctx.rng)[0], t)] })), true, ctx.rng,
+        );
+      }
+      if (ctx.cfg.answerMode === 'choice') {
+        // 괄호가 하나뿐이면: 빈칸에 들어갈 어법상 알맞은 말 고르기
+        const t = ts[0];
+        const stem = segmentsOf(lc.en, [t], 'blank').map((x) => (typeof x === 'string' ? x : '________')).join('');
+        return choiceQ(
+          {
+            ...candBase('grammar-select', 'grammar', lc, [t], ctx, `grammar-select|${lc.c.id}:${t.t.id}`),
+            prompt: '빈칸에 들어갈 말로 어법상 알맞은 것은?', stem,
+            hint: ctx.cfg.hints ? grammarName(t.t.grammar) : undefined,
+          },
+          t.t.text, sample(validDistractors(t.t), 4, ctx.rng).map((d) => fitCase(d, t)), ctx.rng,
+        );
+      }
       const blanks: BlankSlot[] = ts.map((t) => ({
         answers: answersOf(t.t),
         options: shuffle([t.t.text, fitCase(sample(validDistractors(t.t), 1, ctx.rng)[0], t)], ctx.rng),
@@ -649,7 +689,8 @@ function orderQ(
   texts: string[],
   ctx: Ctx,
   extra: Partial<OrderQuestion> = {},
-): OrderQuestion {
+): OrderQuestion | ChoiceQuestion {
+  if (ctx.cfg.answerMode === 'choice') return orderAsChoice(base, prompt, unit, texts, ctx, extra);
   const items = texts.map((text, i) => ({ id: `i${i}`, text }));
   return {
     ...base,
@@ -661,6 +702,125 @@ function orderQ(
     joiner: unit === 'word' || unit === 'chunk' ? ' ' : '\n',
     ...extra,
   };
+}
+
+// ───────────────────────── 객관식 변환 (학교 시험 형식) ─────────────────────────
+const LABELS = ['(A)', '(B)', '(C)', '(D)', '(E)', '(F)', '(G)', '(H)'];
+
+/** 정답 순열과 다른 순열을 최대 k개 무작위로 만든다 */
+function otherPermutations(n: number, k: number, rng: Rng): number[][] {
+  const id = Array.from({ length: n }, (_, i) => i);
+  const seen = new Set([id.join(',')]);
+  const out: number[][] = [];
+  for (let tries = 0; out.length < k && tries < 200; tries++) {
+    const p = shuffle(id, rng);
+    const s = p.join(',');
+    if (!seen.has(s)) (seen.add(s), out.push(p));
+  }
+  return out;
+}
+
+/** 배열 문제를 5지선다로: 단어는 'n번째 단어', 구절은 '바르게 배열한 문장', 문장·문단은 '(A)-(B)-(C) 순서' */
+function orderAsChoice(
+  base: Parameters<typeof orderQ>[0],
+  prompt: string,
+  unit: OrderQuestion['unit'],
+  texts: string[],
+  ctx: Ctx,
+  extra: Partial<OrderQuestion>,
+): ChoiceQuestion {
+  const rng = ctx.rng;
+  const koLine = extra.ko ? `${extra.ko}\n\n` : '';
+  if (unit === 'word' || unit === 'chunk') {
+    const shown = shuffleDifferent(texts, rng, (a, b) => a.join('\u0001') === b.join('\u0001'));
+    const box = `[ ${shown.join(' / ')} ]${extra.context ? `\n(${extra.context})` : ''}`;
+    if (unit === 'word') {
+      const key = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+      const uniq = texts.map((_, i) => i).filter((i) => i > 0 && texts.filter((w) => key(w) === key(texts[i])).length === 1);
+      if (uniq.length) {
+        const pos = uniq[Math.floor(rng() * uniq.length)];
+        const correct = texts[pos];
+        const others = Array.from(new Map(texts.filter((w) => key(w) !== key(correct)).map((w) => [key(w), w])).values());
+        return choiceQ(
+          {
+            ...base,
+            prompt: `우리말과 뜻이 같도록 주어진 단어를 배열할 때, ${pos + 1}번째로 오는 단어는?`,
+            stem: koLine + box,
+            explanation: `완성 문장: ${texts.join(' ')}\n${base.explanation}`,
+          },
+          correct, sample(others, 4, rng), rng,
+        );
+      }
+    }
+    // 구절 배열(또는 단어 위치를 묻기 어려운 경우): 바르게 배열한 문장 고르기
+    // 문장 끝 부호는 떼어 두었다가 모든 선택지 끝에 똑같이 붙인다 (중간에 마침표가 끼지 않게)
+    const last = splitTrailingPunct(texts[texts.length - 1]);
+    const parts = [...texts.slice(0, -1), last.body];
+    const end = unit === 'word' ? (extra.context?.match(/[.?!]+$/)?.[0] ?? '') : last.punct;
+    const correct = parts.join(' ') + end;
+    const wrongs = new Set<string>();
+    for (let tries = 0; wrongs.size < 4 && tries < 200; tries++) {
+      const p = parts.slice();
+      const i = Math.floor(rng() * p.length);
+      // 대부분은 이웃한 두 덩어리를 바꾸고, 가끔은 멀리 떨어진 덩어리를 바꾼다
+      const j = rng() < 0.7 ? Math.min(p.length - 1, i + 1) : Math.floor(rng() * p.length);
+      if (i === j) continue;
+      [p[i], p[j]] = [p[j], p[i]];
+      const s = p.join(' ') + end;
+      if (normalize(s) !== normalize(correct)) wrongs.add(s);
+    }
+    return choiceQ(
+      { ...base, prompt: `우리말과 뜻이 같도록 주어진 ${unit === 'word' ? '단어를' : '구절을'} 바르게 배열한 것은?`, stem: koLine + `[ ${shuffle(parts, rng).join(' / ')} ]` },
+      correct, Array.from(wrongs), rng,
+    );
+  }
+  // 문장·문단·흐름: (A)(B)(C) 순서 고르기
+  const order = shuffleDifferent(texts.map((_, i) => i), rng, (a, b) => a.join() === b.join());
+  const labelOf = new Map(order.map((ti, li) => [ti, LABELS[li]]));
+  const seq = (perm: number[]) => perm.map((ti) => labelOf.get(ti)).join(' - ');
+  const correct = seq(texts.map((_, i) => i));
+  const wrongs = otherPermutations(texts.length, 4, rng).map(seq);
+  const stem = (extra.context ? `${extra.context}\n\n` : '') + order.map((ti, li) => `${LABELS[li]} ${texts[ti]}`).join('\n\n');
+  return choiceQ(
+    {
+      ...base,
+      prompt: unit === 'sentence' ? '주어진 문장 다음에 이어질 글의 순서로 가장 적절한 것은?' : prompt.replace(/배열하시오\.$/, '배열한 것으로 가장 적절한 것은?'),
+      stem,
+      stemLabel: extra.context ? '주어진 문장' : undefined,
+    },
+    correct, wrongs, rng,
+  );
+}
+
+/**
+ * 여러 빈칸·괄호를 하나의 5지선다로: (A), (B), (C)에 들어갈 말의 조합 고르기
+ * bracket=true면 본문에 [정답 / 오답] 괄호를 보여 준다(어법 선택형).
+ */
+function comboChoice(
+  base: Omit<ChoiceQuestion, 'format' | 'options' | 'answer' | 'stem'>,
+  lc: LocCandidate,
+  ts: LocTarget[],
+  slots: { correct: string; wrongs: string[] }[],
+  bracket: boolean,
+  rng: Rng,
+): ChoiceQuestion {
+  const stem = segmentsOf(lc.en, ts, 'blank')
+    .map((s) => {
+      if (typeof s === 'string') return s;
+      const i = (s as { blank: number }).blank;
+      return bracket ? `${LABELS[i]}[${shuffle([slots[i].correct, ...slots[i].wrongs], rng).join(' / ')}]` : `${LABELS[i]} ________`;
+    })
+    .join('');
+  const fmt = (vals: string[]) => vals.join('  …  ');
+  const correct = fmt(slots.map((s) => s.correct));
+  const wrongs = new Set<string>();
+  const total = slots.reduce((n, s) => n * (s.wrongs.length + 1), 1) - 1;
+  for (let tries = 0; wrongs.size < Math.min(4, total) && tries < 300; tries++) {
+    const vals = slots.map((s) => (rng() < 0.5 || !s.wrongs.length ? s.correct : s.wrongs[Math.floor(rng() * s.wrongs.length)]));
+    const v = fmt(vals);
+    if (v !== correct) wrongs.add(v);
+  }
+  return choiceQ({ ...base, stem }, correct, Array.from(wrongs), rng);
 }
 
 /** 범위 안의 본문별 문장 배열 (순서대로) */
@@ -964,12 +1124,18 @@ function buildCtx(cfg: GenerateConfig, profile: LearnerProfile, rng: Rng): Ctx {
 
 function enabledDefs(cfg: GenerateConfig): AnyDef[] {
   const restrictedToCands = !!cfg.grammarFilter?.length;
+  // 객관식 모드: 직접 쓰는 유형과 연결하기(학교 시험에 없는 형식)는 뺀다
+  const modeOk = (d: AnyDef) =>
+    cfg.answerMode === 'choice' ? d.mode !== 'written' && d.type !== 'vocab-match' : cfg.answerMode === 'written' ? d.mode !== 'choice' : true;
+  if (cfg.types?.length) {
+    const picked = TYPE_DEFS.filter((d) => cfg.types!.includes(d.type));
+    const ok = picked.filter(modeOk);
+    return ok.length ? ok : picked; // 전용 유형이 모두 서술형이면 그대로 둔다
+  }
   return TYPE_DEFS.filter((d) => {
-    if (cfg.types?.length) return cfg.types.includes(d.type);
     if (!cfg.categories.includes(d.category)) return false;
     if (!d.levels.includes(cfg.difficulty)) return false;
-    if (cfg.answerMode === 'choice' && d.mode === 'written') return false;
-    if (cfg.answerMode === 'written' && d.mode === 'choice') return false;
+    if (!modeOk(d)) return false;
     if (restrictedToCands && !CAND_DEFS.includes(d)) return false;
     return true;
   });

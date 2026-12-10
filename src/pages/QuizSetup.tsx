@@ -202,8 +202,8 @@ export default function QuizSetup() {
               value={settings.answerMode}
               onChange={(v) => settings.set({ answerMode: v })}
               options={[
+                { value: 'choice', label: '객관식' },
                 { value: 'mixed', label: '혼합' },
-                { value: 'choice', label: '객관식만' },
                 { value: 'written', label: '서술·입력' },
               ]}
             />

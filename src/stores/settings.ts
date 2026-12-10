@@ -3,6 +3,8 @@ import { persist } from 'zustand/middleware';
 import type { AnswerMode, Difficulty } from '../types';
 import { STORAGE_VERSION, mergeWithDefaults, safeStorage, storageKey } from '../utils/storage';
 
+const SETTINGS_VERSION = STORAGE_VERSION + 1;
+
 export type Theme = 'system' | 'light' | 'dark';
 
 export interface Settings {
@@ -21,7 +23,7 @@ export interface Settings {
 export const defaultSettings: Settings = {
   theme: 'system',
   difficulty: 'medium',
-  answerMode: 'mixed',
+  answerMode: 'choice', // 학교 시험이 객관식이라 기본값은 객관식
   hints: true,
   weakFocus: true,
   count: 10,
@@ -45,10 +47,15 @@ export const useSettings = create<SettingsStore>()(
     }),
     {
       name: storageKey('settings'),
-      version: STORAGE_VERSION,
+      // v2: 객관식 위주로 바뀌면서 기존 사용자도 답안 방식을 한 번 '객관식'으로 맞춘다
+      version: SETTINGS_VERSION,
       storage: safeStorage<Settings>(),
       partialize: ({ set: _s, reset: _r, ...rest }) => rest,
-      migrate: (p) => mergeWithDefaults(p, defaultSettings) as SettingsStore,
+      migrate: (p, v) => {
+        const m = mergeWithDefaults(p, defaultSettings) as Settings;
+        if (v < 2) m.answerMode = 'choice';
+        return m as SettingsStore;
+      },
       merge: (p, cur) => ({ ...cur, ...mergeWithDefaults(p, defaultSettings) }),
     },
   ),

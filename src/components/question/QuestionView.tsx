@@ -28,7 +28,7 @@ export default function QuestionView({
 }) {
   const locked = !!result && !result.pending;
   const [showHint, setShowHint] = useState(false);
-  const speakText = q.format === 'insert' ? q.given : q.format === 'choice' && q.category !== 'vocab' && q.stem && /^[A-Z"']/.test(q.stem) ? q.stem.replace(/<\/?u>/g, '') : undefined;
+  const speakText = q.format === 'insert' ? q.given : q.format === 'choice' && q.category !== 'vocab' && q.category !== 'order' && !/\([A-H]\)/.test(q.stem ?? '') && q.stem && /^[A-Z"']/.test(q.stem) ? q.stem.replace(/<\/?u>/g, '') : undefined;
 
   return (
     <div className="animate-pop">

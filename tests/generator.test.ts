@@ -134,6 +134,65 @@ describe('문제 생성기', () => {
     }
   });
 
+  it('객관식 모드에서는 배열·연결·서술 없이 고르는 문제만 나오고, 정답은 하나다', () => {
+    const formats = new Set<string>();
+    for (const difficulty of ['easy', 'medium', 'hard'] as Difficulty[]) {
+      for (let seed = 1; seed <= 15; seed++) {
+        const r = generateQuestions(cfg({ answerMode: 'choice', difficulty, count: 30 }), emptyProfile(), seeded(seed));
+        for (const q of r.questions) {
+          formats.add(q.format);
+          // ①~⑤ 고르기·위치 고르기·틀린 곳 고르기만 (칩 선택·배열·입력 없음)
+          expect(['choice', 'insert', 'error'], `${q.key} ${q.format}`).toContain(q.format);
+          if (q.format === 'error') expect(q.requireCorrection).toBe(false);
+          if (q.format === 'choice') {
+            expect(new Set(q.options).size, `${q.key} 선택지 중복`).toBe(q.options.length);
+            expect(q.options.length, q.key).toBeGreaterThanOrEqual(2);
+            expect(q.answer).toBeGreaterThanOrEqual(0);
+          }
+          expect(isWellFormed(q), q.key).toBe(true);
+          expect(grade(q, perfectAnswer(q)).correct, q.key).toBe(true);
+        }
+      }
+    }
+    expect(formats.has('order')).toBe(false);
+    expect(formats.has('match')).toBe(false);
+  });
+
+  it('객관식 모드의 배열 문제는 (A)-(B)-(C) 순서 고르기 / 배열 문장 고르기로 바뀐다', () => {
+    for (const type of ['order-sentences', 'order-paragraphs', 'order-flow', 'order-chunks', 'order-words'] as const) {
+      const r = generateQuestions(cfg({ answerMode: 'choice', types: [type], count: 3, difficulty: 'medium' }), emptyProfile(), seeded(7));
+      expect(r.questions.length, type).toBeGreaterThan(0);
+      for (const q of r.questions) {
+        expect(q.format, type).toBe('choice');
+        if (q.format !== 'choice') continue;
+        expect(q.options.length, type).toBeGreaterThanOrEqual(4);
+        if (type === 'order-sentences' || type === 'order-paragraphs' || type === 'order-flow') {
+          expect(q.options[q.answer]).toMatch(/^\([A-H]\)( - \([A-H]\))+$/);
+          // 정답 순서대로 라벨을 따라가면 원문 순서가 된다
+          const labeled = new Map(q.stem!.split('\n\n').filter((l) => /^\([A-H]\) /.test(l)).map((l) => [l.slice(0, 3), l.slice(4)]));
+          const seq = q.options[q.answer].split(' - ').map((l) => labeled.get(l));
+          expect(seq.every(Boolean), q.key).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('객관식 모드의 여러 괄호·빈칸은 (A)…(B) 조합 5지선다가 된다', () => {
+    let combos = 0;
+    for (let seed = 1; seed <= 20; seed++) {
+      const r = generateQuestions(cfg({ answerMode: 'choice', types: ['grammar-select', 'blank-multi'], count: 10, difficulty: 'hard' }), emptyProfile(), seeded(seed));
+      for (const q of r.questions) {
+        expect(q.format).toBe('choice');
+        if (q.format !== 'choice' || !q.stem?.includes('(A)')) continue; // 괄호가 하나면 일반 5지선다
+        combos++;
+        expect(q.stem).toMatch(/\(A\)/);
+        expect(q.stem).toMatch(/\(B\)/);
+        expect(q.options[q.answer].split('  …  ').length).toBeGreaterThanOrEqual(2);
+      }
+    }
+    expect(combos).toBeGreaterThan(20);
+  });
+
   it('후보가 부족하면 가능한 수만 출제하고 안내한다', () => {
     const c = cfg({ types: ['order-flow'], count: 10 });
     const r = generateQuestions(c, emptyProfile(), seeded(1));

@@ -6,7 +6,7 @@ import { passages } from '../data';
 import { generate, startSession } from '../services/learning';
 import { useSession } from '../stores/session';
 import { useStats } from '../stores/stats';
-import type { Category, Difficulty, GenerateConfig } from '../types';
+import type { AnswerMode, Category, Difficulty, GenerateConfig } from '../types';
 import { availableCount } from '../utils/questionGenerator';
 
 export default function ExamSetup() {
@@ -18,6 +18,7 @@ export default function ExamSetup() {
   const [count, setCount] = useState(20);
   const [difficulty, setDifficulty] = useState<Difficulty>('medium');
   const [minutes, setMinutes] = useState(25);
+  const [answerMode, setAnswerMode] = useState<AnswerMode>('choice');
   const [overwrite, setOverwrite] = useState(false);
   const [error, setError] = useState('');
 
@@ -27,7 +28,7 @@ export default function ExamSetup() {
     categories: cats,
     count,
     difficulty,
-    answerMode: 'mixed',
+    answerMode,
     hints: false,
     weakFocus: false,
   };
@@ -75,6 +76,16 @@ export default function ExamSetup() {
               { value: 'easy', label: '쉬움' },
               { value: 'medium', label: '보통' },
               { value: 'hard', label: '어려움' },
+            ]}
+          />
+        </Section>
+        <Section title="문제 형식">
+          <Seg<AnswerMode>
+            value={answerMode}
+            onChange={setAnswerMode}
+            options={[
+              { value: 'choice', label: '객관식' },
+              { value: 'mixed', label: '혼합' },
             ]}
           />
         </Section>
