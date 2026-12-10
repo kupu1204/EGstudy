@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "g-passive",
+    "name": "수동태 (be + p.p.)",
+    "keys": ["passive", "passive-modal", "passive-progressive", "perfect-passive"],
+    "concept": "주어가 동작을 '하는' 쪽이면 능동태, 동작을 '받는' 쪽이면 수동태를 쓴다. 수동태는 be동사 + 과거분사(p.p.)이고, 시제·조동사·진행·완료는 모두 be동사 쪽에서 표시한다. 행위자는 by ~로 나타내거나, 중요하지 않으면 생략한다.",
+    "structure": [
+      "기본: S + be + p.p. (+ by 행위자)",
+      "조동사: S + 조동사 + be + p.p. (could be detected, should be prohibited)",
+      "진행형 수동: S + be + being + p.p. (are being made)",
+      "완료형 수동: S + have/has been + p.p. (has been considered)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s13", "quote": "a total of 57.4 million metric tons of e-waste was generated worldwide", "highlight": ["was generated"], "ko": "총 5,740만 메트릭톤의 전자 쓰레기가 전 세계적으로 발생했다", "analysis": "전자 쓰레기는 스스로 만드는 것이 아니라 '만들어지는' 대상 → was + generated. 주어 핵심은 a total(단수 취급)이므로 was." },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s15", "quote": "efforts are being made to address this problem", "highlight": ["are being made"], "ko": "이 문제를 해결하기 위한 노력들이 이루어지고 있다", "analysis": "진행형(are making) + 수동(be made) = are being made. 노력은 '이루어지는' 것." },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s26", "quote": "should be prohibited by law", "highlight": ["should be prohibited"], "ko": "법으로 금지되어야 한다", "analysis": "조동사 should + be + p.p. 관행(the practice)이 '금지되는' 대상." },
+      { "passageId": "p2", "page": 120, "sentenceId": "p2-t07", "quote": "many of these traces could be detected without his special lamp", "highlight": ["could be detected"], "ko": "이 흔적들 중 많은 것이 특수 램프 없이도 감지될 수 있었다", "analysis": "흔적은 '감지되는' 대상 → could be detected." },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t18", "quote": "White marble has been considered the standard material for sculpture", "highlight": ["has been considered"], "ko": "흰 대리석은 조각의 표준 재료로 여겨져 왔다", "analysis": "consider O C(흰 대리석을 표준 재료로 여기다)의 수동태 + 현재완료. 수동태 뒤에 명사 보어(the standard material)가 남는다." },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t23", "quote": "was dug up in Italy", "highlight": ["was dug up"], "ko": "이탈리아에서 발굴되었다", "analysis": "dig up(파내다)의 수동태. dig-dug-dug 불규칙 변화 주의." }
+    ],
+    "reason": "본문은 통계(발생량), 법·제도(금지, 요구), 유물(발굴, 감지)처럼 '행위자보다 대상이 중요한' 내용을 다룬다. 그래서 대상을 주어로 세우는 수동태가 매우 자주 쓰였다.",
+    "examPoints": [
+      "be동사 빈칸: 주어의 수와 시제에 맞춰 was / were / is / are 고르기",
+      "p.p. 빈칸: generated, made, prohibited, dug 등 과거분사 형태(특히 불규칙 dug, begun)",
+      "능동/수동 구별: The index lets ~ (능동) vs The index was designed ~ (수동)",
+      "be being p.p., have been p.p. 같은 복합 수동형의 순서"
+    ],
+    "confusions": [
+      { "title": "수동태 vs 능동 진행형", "body": "efforts are being made(노력이 이루어지는 중, 수동) ↔ efforts are making(노력이 ~을 만드는 중, 능동). 뒤에 목적어가 없고 주어가 '받는' 쪽이면 수동." },
+      { "title": "자동사는 수동태 불가", "body": "date back(거슬러 올라가다), wear off(닳아 없어지다), occur(발생하다)는 목적어를 갖지 않는 자동사라 수동태로 쓰지 않는다. its origin dates back (O) / is dated back (X)" }
+    ],
+    "wrongRight": [
+      { "wrong": "efforts are making to address this problem", "right": "efforts are being made to address this problem", "why": "노력은 '이루어지는' 대상이므로 진행형 수동 be being p.p." },
+      { "wrong": "an ancient Roman sculpture was digged up", "right": "an ancient Roman sculpture was dug up", "why": "dig의 과거분사는 dug (불규칙)." },
+      { "wrong": "much of the paint was worn off", "right": "much of the paint wore off", "why": "wear off는 자동사 → 능동형으로 쓴다." }
+    ],
+    "practice": [
+      { "en": "The broken laptop was repaired by a volunteer expert.", "ko": "그 고장 난 노트북은 자원봉사 전문가에 의해 수리되었다." },
+      { "en": "New rules are being made to reduce e-waste.", "ko": "전자 쓰레기를 줄이기 위한 새로운 규칙들이 만들어지고 있다." },
+      { "en": "The painted statues have been displayed in many cities.", "ko": "채색된 조각상들은 여러 도시에서 전시되어 왔다." }
+    ],
+    "checks": [
+      { "id": "g-passive-c1", "question": "빈칸에 알맞은 것은? \"For this reason, efforts ____ to address this problem.\"", "options": ["are being made", "are making", "have made", "being made"], "answer": 0, "explanation": "노력은 '이루어지는' 대상 + 현재 진행 중 → are being made." },
+      { "id": "g-passive-c2", "question": "어법상 틀린 것은?", "options": ["Its origin is dated back hundreds of years.", "Many traces could be detected.", "The practice should be prohibited by law.", "E-waste was generated worldwide."], "answer": 0, "explanation": "date back은 자동사이므로 수동태로 쓰지 않는다 → Its origin dates back ~." }
+    ]
+  },
+  {
+    "id": "g-causative",
+    "name": "사역동사와 5형식 목적격 보어 (have / let / make / leave)",
+    "keys": ["causative"],
+    "concept": "사역동사 have, let, make는 '목적어가 ~하게 하다'의 뜻이다. 목적어가 동작을 직접 하면 동사원형, 동작을 받으면 과거분사를 쓴다. make·leave는 목적격 보어로 형용사도 자주 쓴다(목적어의 상태).",
+    "structure": [
+      "have/let/make + O + 동사원형 (O가 ~하다, 능동)",
+      "have/get + O + p.p. (O가 ~되다, 수동)",
+      "make/leave + O + 형용사/분사 (O를 ~한 상태로 만들다/두다)",
+      "make + O + 명사 (O를 ~로 만들다)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s03", "quote": "She can have it repaired", "highlight": ["have", "repaired"], "ko": "그녀는 그것을 수리 맡길 수 있다", "analysis": "it(노트북)이 '수리되는' 것 → have + O + p.p. (repair ×)" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s32", "quote": "the index lets consumers see how easily the product can be repaired", "highlight": ["lets", "see"], "ko": "이 지수는 소비자들이 제품이 얼마나 쉽게 수리될 수 있는지 알게 해 준다", "analysis": "let + O + 동사원형. 소비자가 직접 '보는' 것 → see (to see ×, seeing ×)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t37", "quote": "Some of them even had their colors wiped off", "highlight": ["had", "wiped off"], "ko": "그것들 중 일부는 색이 닦여 지워지기까지 했다", "analysis": "색이 '닦이는' 것 → have + O + p.p.(wiped off)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s24", "quote": "companies must make information about their products available to everyone", "highlight": ["make", "available"], "ko": "회사들은 자사 제품 정보를 모든 사람이 이용할 수 있게 해야 한다", "analysis": "make + O + 형용사. 목적격 보어 자리에는 부사(availably)가 올 수 없다." },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t29", "quote": "leaving most of their marble creations unpainted", "highlight": ["leaving", "unpainted"], "ko": "그들의 대리석 작품 대부분을 칠하지 않은 채로 두는 것", "analysis": "leave + O + C: 작품이 '칠해지지 않은' 상태 → 과거분사형 형용사 unpainted" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s60", "quote": "making our planet a cleaner, healthier place for everyone", "highlight": ["making", "a cleaner, healthier place"], "ko": "지구를 모두에게 더 깨끗하고 건강한 곳으로 만들면서", "analysis": "make + O + 명사(보어): 지구 = 더 깨끗한 곳" }
+    ],
+    "reason": "필자는 '누가 무엇을 하게 만드는가'(지수가 소비자를 알게 함, 법이 정보를 공개하게 함)를 설명하기 위해 사역·5형식 구문을 반복해서 썼다.",
+    "examPoints": [
+      "have it (repair / repaired) → 목적어와 보어의 능동·수동 관계로 판단",
+      "let + O + 동사원형 (to부정사 불가)",
+      "make + O + 형용사 (부사 불가): available, easier, as easy as possible",
+      "had their colors wiped off: p.p. 자리"
+    ],
+    "confusions": [
+      { "title": "let vs allow", "body": "let + O + 동사원형 / allow + O + to V. 뜻은 비슷하지만 보어 형태가 다르다. the index lets consumers see = the index allows consumers to see." },
+      { "title": "make + O + 동사원형 vs be made to V", "body": "능동 make O 동사원형이 수동이 되면 to가 살아난다: versions made to look like the originals(원본처럼 보이도록 만들어진)." }
+    ],
+    "wrongRight": [
+      { "wrong": "She can have it repair.", "right": "She can have it repaired.", "why": "노트북은 '수리되는' 대상 → p.p." },
+      { "wrong": "the index lets consumers to see", "right": "the index lets consumers see", "why": "let은 목적격 보어로 동사원형." },
+      { "wrong": "make information availably", "right": "make information available", "why": "목적격 보어는 형용사." }
+    ],
+    "practice": [
+      { "en": "I had my phone fixed at a Repair Café.", "ko": "나는 리페어 카페에서 내 휴대폰을 고쳤다(고치게 했다)." },
+      { "en": "The label lets buyers compare products easily.", "ko": "그 라벨은 구매자들이 제품을 쉽게 비교하게 해 준다." }
+    ],
+    "checks": [
+      { "id": "g-causative-c1", "question": "빈칸에 알맞은 것은? \"Some of them even had their colors ____ off.\"", "options": ["wiped", "wipe", "wiping", "to wipe"], "answer": 0, "explanation": "색이 '닦이는' 것 → have + O + p.p." },
+      { "id": "g-causative-c2", "question": "어법상 올바른 것은?", "options": ["The index lets consumers see the score.", "The index lets consumers to see the score.", "The index lets consumers seeing the score.", "The index lets consumers seen the score."], "answer": 0, "explanation": "let + O + 동사원형." }
+    ]
+  },
+  {
+    "id": "g-object-to",
+    "name": "동사 + 목적어 + to부정사 (allow / encourage / enable / ask)",
+    "keys": ["object-complement"],
+    "concept": "allow, encourage, enable, ask, expect 같은 동사는 '목적어가 ~하도록 허락/장려/가능하게/요청하다'의 뜻으로 목적격 보어에 to부정사를 쓴다. 목적어가 to부정사의 의미상 주어이다.",
+    "structure": [
+      "allow + O + to V: O가 ~하도록 허락하다",
+      "encourage + O + to V: O가 ~하도록 장려하다",
+      "enable + O + to V: O가 ~할 수 있게 하다",
+      "ask + O + to V: O에게 ~해 달라고 요청하다"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s19", "quote": "Many companies do not allow their customers to take their damaged items to third-party repair shops.", "highlight": ["allow", "to take"], "ko": "많은 회사들은 고객들이 고장 난 물건을 제3자 수리점에 가져가는 것을 허용하지 않는다.", "analysis": "allow + O(their customers) + to V(to take)" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s36", "quote": "it allows consumers to make informed decisions", "highlight": ["allows", "to make"], "ko": "그것은 소비자들이 정보에 입각한 결정을 내리게 해 준다", "analysis": "allow + O + to V" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s37", "quote": "it encourages manufacturers to make their products easier to repair", "highlight": ["encourages", "to make"], "ko": "그것은 제조사들이 제품을 수리하기 더 쉽게 만들도록 장려한다", "analysis": "encourage + O + to V, 그 안에 make + O + 형용사(easier) + to V가 들어 있다." },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s51", "quote": "Repair Cafés enable individuals to maintain their devices and extend their life spans", "highlight": ["enable", "to maintain", "extend"], "ko": "리페어 카페는 개인이 기기를 유지 관리하고 수명을 연장할 수 있게 해 준다", "analysis": "enable + O + to V. (to) maintain과 (to) extend가 and로 병렬." },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t14", "quote": "If someone asks you to imagine a Greek or Roman statue", "highlight": ["asks", "to imagine"], "ko": "누군가 당신에게 그리스나 로마 조각상을 상상해 보라고 한다면", "analysis": "ask + O + to V" }
+    ],
+    "reason": "해결책(지수, 리페어 카페)이 사람들에게 어떤 행동을 가능하게 하는지를 설명할 때 이 구문을 썼다. 즉 '해결책 → 사람들의 행동 변화'를 보여 주는 핵심 구조이다.",
+    "examPoints": [
+      "목적격 보어 형태: to make (make ×, making ×)",
+      "allow/encourage/enable은 to부정사, let은 동사원형 – 함께 비교 출제",
+      "병렬: to maintain ~ and (to) extend ~"
+    ],
+    "confusions": [
+      { "title": "let/make/have vs allow/encourage/enable", "body": "사역동사(let, make, have)는 동사원형, 나머지 대부분은 to부정사. help는 둘 다 가능." }
+    ],
+    "wrongRight": [
+      { "wrong": "it encourages manufacturers make their products easier", "right": "it encourages manufacturers to make their products easier", "why": "encourage + O + to V" },
+      { "wrong": "Repair Cafés enable individuals maintaining their devices", "right": "Repair Cafés enable individuals to maintain their devices", "why": "enable + O + to V" }
+    ],
+    "practice": [
+      { "en": "The teacher encouraged us to share our ideas.", "ko": "선생님은 우리가 생각을 공유하도록 격려하셨다." },
+      { "en": "This app enables students to review their mistakes.", "ko": "이 앱은 학생들이 실수를 복습할 수 있게 해 준다." }
+    ],
+    "checks": [
+      { "id": "g-object-to-c1", "question": "빈칸에 알맞은 것은? \"Many companies do not allow their customers ____ their damaged items to third-party repair shops.\"", "options": ["to take", "take", "taking", "taken"], "answer": 0, "explanation": "allow + O + to V." },
+      { "id": "g-object-to-c2", "question": "다음 중 목적격 보어로 동사원형을 쓰는 동사는?", "options": ["let", "allow", "encourage", "enable"], "answer": 0, "explanation": "let은 사역동사로 동사원형을 쓴다." }
+    ]
+  },
+  {
+    "id": "g-participle",
+    "name": "분사의 명사 수식 (현재분사 -ing vs 과거분사 p.p.)",
+    "keys": ["participle"],
+    "concept": "분사는 형용사처럼 명사를 꾸민다. 꾸밈을 받는 명사가 동작을 '하면' 현재분사(-ing, 능동·진행), 동작을 '받으면' 과거분사(p.p., 수동·완료). 분사에 다른 말이 붙어 길어지면 명사 뒤에서 꾸민다(후치 수식).",
+    "structure": [
+      "분사 단독: a growing influence, damaged devices, the sculpted body",
+      "후치 수식: 명사 + 과거분사구 (toxic materials contained in these products)",
+      "후치 수식: 명사 + 현재분사구 (a score ranging from 0 to 10)",
+      "= 명사 + (관계대명사 + be동사) + 분사"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s11", "quote": "toxic materials contained in these products", "highlight": ["contained"], "ko": "이 제품들에 들어 있는 유독 물질", "analysis": "물질이 제품에 '포함되는' 것 → 과거분사 (= which are contained)" },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s12", "quote": "the amount of e-waste produced each year", "highlight": ["produced"], "ko": "매년 생산되는 전자 쓰레기의 양", "analysis": "전자 쓰레기가 '생산되는' 것 → produced" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s25", "quote": "the parts and tools required to make repairs", "highlight": ["required"], "ko": "수리하는 데 필요한(요구되는) 부품과 도구", "analysis": "부품이 '요구되는' 것 → required" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s32", "quote": "a score ranging from 0 to 10", "highlight": ["ranging"], "ko": "0에서 10까지에 이르는 점수", "analysis": "range는 자동사(범위가 ~에 이르다) → 능동 현재분사 ranging (ranged ×)" },
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t02", "quote": "the marks left by tools", "highlight": ["left"], "ko": "도구에 의해 남겨진 자국", "analysis": "자국이 '남겨지는' 것 → left(leave의 p.p.)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t35", "quote": "Greek and Roman artifacts bearing obvious traces of color", "highlight": ["bearing"], "ko": "뚜렷한 색의 흔적을 지닌 그리스와 로마의 유물", "analysis": "유물이 흔적을 '지니는' 능동 + 뒤에 목적어(traces) → 현재분사" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t44", "quote": "an exhibition called Gods in Color", "highlight": ["called"], "ko": "Gods in Color라고 불리는 전시회", "analysis": "전시회가 '불리는' 것 → called" }
+    ],
+    "reason": "정보를 한 문장에 압축하기 위해 관계대명사절 대신 분사구로 명사를 꾸몄다. 특히 '버려진/포함된/생산된/필요한'처럼 수동 의미의 과거분사가 매우 많다.",
+    "examPoints": [
+      "(contained / containing), (ranging / ranged), (bearing / borne) 고르기",
+      "분사 뒤에 목적어가 있으면 현재분사(bearing obvious traces), 없고 by가 있으면 과거분사(left by tools)",
+      "후치 수식 분사를 본동사로 착각하지 않기: Sculptures painted with ~ were regarded as ~ (본동사는 were regarded)"
+    ],
+    "confusions": [
+      { "title": "후치 수식 분사 vs 본동사", "body": "Sculptures painted with bright colors were regarded as inferior. 에서 painted는 수식어, 본동사는 were regarded. 문장에 동사가 이미 있으면 분사 자리." },
+      { "title": "자동사의 분사", "body": "range, remain, exist처럼 목적어 없이 쓰는 자동사는 수동 의미가 없으므로 현재분사로 꾸민다: a score ranging from 0 to 10." }
+    ],
+    "wrongRight": [
+      { "wrong": "a score ranged from 0 to 10", "right": "a score ranging from 0 to 10", "why": "range는 자동사 → 현재분사" },
+      { "wrong": "toxic materials containing in these products", "right": "toxic materials contained in these products", "why": "물질이 '포함되는' 수동 관계 → 과거분사" },
+      { "wrong": "artifacts borne obvious traces of color", "right": "artifacts bearing obvious traces of color", "why": "뒤에 목적어가 있고 유물이 '지니는' 능동 → 현재분사" }
+    ],
+    "practice": [
+      { "en": "The phones thrown away last year contained toxic metals.", "ko": "작년에 버려진 휴대폰들에는 유독 금속이 들어 있었다." },
+      { "en": "Visitors looking at the colored statue were surprised.", "ko": "채색된 조각상을 보고 있던 방문객들은 놀랐다." }
+    ],
+    "checks": [
+      { "id": "g-participle-c1", "question": "빈칸에 알맞은 것은? \"the parts and tools ____ to make repairs\"", "options": ["required", "requiring", "requires", "to require"], "answer": 0, "explanation": "부품과 도구는 '요구되는' 대상 → 과거분사." },
+      { "id": "g-participle-c2", "question": "빈칸에 알맞은 것은? \"artifacts ____ obvious traces of color\"", "options": ["bearing", "borne", "bore", "are bearing"], "answer": 0, "explanation": "뒤에 목적어 + 능동 → 현재분사 bearing." }
+    ]
+  },
+  {
+    "id": "g-participle-clause",
+    "name": "분사구문",
+    "keys": ["participle-clause"],
+    "concept": "분사구문은 '접속사 + 주어 + 동사'로 된 부사절을 분사로 줄인 것이다. 주절의 주어와 같은 주어를 생략하고, 그 주어가 동작을 하면 -ing, 받으면 p.p.로 시작한다. 시간·이유·동시동작·결과 등을 나타내며, 뜻을 분명히 하려고 접속사를 남기기도 한다.",
+    "structure": [
+      "(접속사 + 주어 생략) V-ing ~, S + V ~ (능동)",
+      "S + V ~, V-ing ~ (결과/부대상황: '그래서 ~하다', '~하면서')",
+      "접속사 + V-ing (when purchasing)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s01", "quote": "Liz accidentally dropped her laptop on the street, seriously damaging it", "highlight": ["seriously damaging it"], "ko": "Liz는 실수로 노트북을 길에 떨어뜨려 그것을 심각하게 손상시켰다", "analysis": "결과의 분사구문 = and she seriously damaged it. 주어 Liz가 '손상시키는' 능동 → damaging" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s32", "quote": "Using a score ranging from 0 to 10, as well as a color-coded system, the index lets consumers see", "highlight": ["Using"], "ko": "0~10점 점수와 색상 체계를 사용하여, 이 지수는 소비자들이 알게 해 준다", "analysis": "주절의 주어 the index가 점수를 '사용하는' 능동 → Using (Used ×)" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s36", "quote": "when purchasing new devices and appliances", "highlight": ["when purchasing"], "ko": "새 기기와 기구를 구매할 때", "analysis": "= when they purchase. 접속사 when을 남긴 분사구문" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s60", "quote": "people will generate far less e-waste, making our planet a cleaner, healthier place for everyone", "highlight": ["making"], "ko": "사람들이 전자 쓰레기를 훨씬 적게 만들어 내서 지구를 더 깨끗하고 건강한 곳으로 만든다", "analysis": "결과의 분사구문" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t46", "quote": "The contrast has provided an eye-opening experience for the public, challenging artistic biases", "highlight": ["challenging"], "ko": "그 대비는 대중에게 깨달음을 주는 경험을 제공하며 예술적 편견에 이의를 제기해 왔다", "analysis": "주어 The contrast가 편견에 '도전하는' 능동 → challenging" }
+    ],
+    "reason": "원인과 결과, 동시에 일어나는 일을 접속사 없이 간결하게 연결하기 위해 사용했다(떨어뜨림 → 손상, 대비 제공 → 편견에 도전).",
+    "examPoints": [
+      "분사구문 첫 단어 (Using / Used), (damaging / damaged) 고르기 → 주절 주어와의 능동·수동 관계",
+      "분사구문을 절로 바꾸기: seriously damaging it = and she seriously damaged it",
+      "접속사 + 분사: when purchasing"
+    ],
+    "confusions": [
+      { "title": "분사구문의 의미상 주어", "body": "분사구문의 생략된 주어는 '주절의 주어'이다. Using ~, the index lets ...에서 사용하는 주체는 the index(능동) → Using." },
+      { "title": "분사구문 vs with + O + -ing", "body": "분사구문은 주절 주어가 동작의 주체, with 부대상황은 with 뒤의 명사가 주체: with more and more countries joining the cause." }
+    ],
+    "wrongRight": [
+      { "wrong": "Used a score ranging from 0 to 10, the index lets consumers see", "right": "Using a score ranging from 0 to 10, the index lets consumers see", "why": "지수가 점수를 '사용하는' 능동" },
+      { "wrong": "Liz dropped her laptop, seriously damaged it.", "right": "Liz dropped her laptop, seriously damaging it.", "why": "동사 두 개를 접속사 없이 연결할 수 없다 → 분사구문" }
+    ],
+    "practice": [
+      { "en": "Working together, we can reduce e-waste.", "ko": "함께 노력하면 우리는 전자 쓰레기를 줄일 수 있다." },
+      { "en": "The storm hit the city, causing serious damage.", "ko": "폭풍이 도시를 강타하여 심각한 피해를 일으켰다." }
+    ],
+    "checks": [
+      { "id": "g-participle-clause-c1", "question": "빈칸에 알맞은 것은? \"____ a score ranging from 0 to 10, the index lets consumers see how easily the product can be repaired.\"", "options": ["Using", "Used", "Uses", "To be used"], "answer": 0, "explanation": "주절의 주어 the index가 '사용하는' 능동 → Using." },
+      { "id": "g-participle-clause-c2", "question": "\"..., seriously damaging it\"과 의미가 같은 것은?", "options": ["and she seriously damaged it", "because she seriously damaged it", "although it was seriously damaged", "so that it was seriously damaged"], "answer": 0, "explanation": "결과의 분사구문 → and + 동사." }
+    ]
+  },
+  {
+    "id": "g-emotion",
+    "name": "감정을 나타내는 분사 (astonished / amazing ...)",
+    "keys": ["emotion-participle"],
+    "concept": "surprise, amaze, astonish, alarm처럼 '감정을 일으키다'라는 동사는 분사형이 형용사로 쓰인다. 감정을 '느끼는' 사람은 과거분사(-ed), 감정을 '일으키는' 사물·상황은 현재분사(-ing).",
+    "structure": [
+      "사람 + be + -ed (be astonished / amazed / surprised)",
+      "사물 + be + -ing / -ing + 명사 (an alarming rate, a surprising discovery)",
+      "be astonished to V (감정의 원인), be amazed by + 명사"
+    ],
+    "refs": [
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t03", "quote": "he was astonished to see something that he had not expected", "highlight": ["was astonished"], "ko": "그는 예상하지 못했던 무언가를 보고 깜짝 놀랐다", "analysis": "Brinkmann(사람)이 놀람을 '느끼는' 것 → astonished. to see는 감정의 원인." },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t24", "quote": "Renaissance artists were amazed by how its bare stone surface highlighted the elegant outline", "highlight": ["were amazed"], "ko": "르네상스 예술가들은 맨 돌 표면이 우아한 윤곽을 어떻게 돋보이게 하는지에 놀랐다", "analysis": "예술가(사람)가 놀람을 느낌 → amazed" },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s12", "quote": "is increasing at an alarming rate", "highlight": ["alarming"], "ko": "걱정스러운 속도로 증가하고 있다", "analysis": "속도(사물)가 걱정을 '일으키는' 것 → alarming" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t46", "quote": "an eye-opening experience", "highlight": ["eye-opening"], "ko": "눈을 뜨게 하는(깨달음을 주는) 경험", "analysis": "경험이 눈을 '뜨게 하는' 것 → 현재분사형 복합 형용사" }
+    ],
+    "reason": "Brinkmann과 르네상스 예술가들의 '놀람'이 이야기 전개의 계기가 되므로 감정 분사가 핵심 장면마다 등장한다. 영영풀이 단어 alarming, astonished와도 직결된다.",
+    "examPoints": [
+      "(astonished / astonishing), (amazed / amazing), (alarming / alarmed) 고르기",
+      "영영풀이: alarming = capable of causing worry / astonished = very surprised by something",
+      "To his surprise(놀랍게도) – 명사 surprise"
+    ],
+    "confusions": [
+      { "title": "-ed vs -ing", "body": "He was astonished.(그가 놀랐다) / The result was astonishing.(결과가 놀라웠다). 주어가 감정을 느끼는지, 일으키는지로 구별." }
+    ],
+    "wrongRight": [
+      { "wrong": "he was astonishing to see something", "right": "he was astonished to see something", "why": "사람이 놀람을 느낌 → -ed" },
+      { "wrong": "increasing at an alarmed rate", "right": "increasing at an alarming rate", "why": "속도가 걱정을 일으킴 → -ing" }
+    ],
+    "practice": [
+      { "en": "We were amazed by the colorful replicas.", "ko": "우리는 그 다채로운 복제품들에 놀랐다." },
+      { "en": "The amount of e-waste is alarming.", "ko": "전자 쓰레기의 양은 걱정스럽다." }
+    ],
+    "checks": [
+      { "id": "g-emotion-c1", "question": "빈칸에 알맞은 것은? \"Renaissance artists were ____ by how its bare stone surface highlighted the elegant outline.\"", "options": ["amazed", "amazing", "amaze", "to amaze"], "answer": 0, "explanation": "사람이 놀람을 느낌 → amazed." },
+      { "id": "g-emotion-c2", "question": "빈칸에 알맞은 것은? \"at an ____ rate\"", "options": ["alarming", "alarmed", "alarm", "alarms"], "answer": 0, "explanation": "속도가 걱정을 일으킴 → alarming." }
+    ]
+  },
+  {
+    "id": "g-perfect",
+    "name": "완료 시제 (현재완료 · 과거완료 · 미래완료)",
+    "keys": ["perfect"],
+    "concept": "완료 시제는 '기준 시점까지 이어지거나 완료된 일'을 나타낸다. 기준이 현재면 have p.p., 과거면 had p.p., 미래면 will have p.p.이다. since(~이래로)는 현재완료와, by + 미래 시점은 미래완료와, 특정 과거 연도(In 1489)는 단순 과거와 쓴다.",
+    "structure": [
+      "현재완료: have/has + p.p. (since + 과거 시점)",
+      "현재완료 진행: have/has been + -ing (계속 진행 중)",
+      "과거완료: had + p.p. (과거보다 더 이전)",
+      "미래완료: will have + p.p. (by + 미래 시점)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s14", "quote": "by 2030, the amount of e-waste generated annually will have doubled in just 16 years", "highlight": ["by 2030", "will have doubled"], "ko": "2030년까지 연간 발생하는 전자 쓰레기의 양이 단 16년 만에 두 배가 될 것이다", "analysis": "미래 시점(2030년)까지 '완료될' 일 → 미래완료" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s29", "quote": "more than 40 states in the U.S. have begun working on right-to-repair legislation", "highlight": ["have begun"], "ko": "미국의 40개가 넘는 주가 수리할 권리 법률 작업을 시작했다", "analysis": "과거에 시작해 지금도 영향 → 현재완료. begin-began-begun" },
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t03", "quote": "something that he had not expected", "highlight": ["had not expected"], "ko": "그가 예상하지 못했던 무언가", "analysis": "'본(was astonished to see)' 과거 시점보다 이전에 예상하지 못했음 → 과거완료" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t39", "quote": "since the 1980s, thanks to the development of new methods of scientific analysis", "highlight": ["since the 1980s"], "ko": "1980년대 이후로, 새로운 과학적 분석 방법의 발전 덕분에", "analysis": "since + 과거 시점 → 주절 동사 has been changing(현재완료 진행)" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t44", "quote": "which has traveled to over 20 different cities around the world and has expanded the understanding of millions of museum visitors since 2008", "highlight": ["has traveled", "has expanded", "since 2008"], "ko": "2008년 이후 전 세계 20개가 넘는 도시를 순회하며 수백만 관람객의 이해를 넓혀 왔다", "analysis": "since 2008 → 현재완료, 선행사 an exhibition(단수) → has" }
+    ],
+    "reason": "전자 쓰레기 글은 미래 예측(2030년)을, 조각상 글은 과거부터 현재까지의 인식 변화(since the 1980s, since 2008)를 다루므로 완료 시제가 시간 흐름의 핵심 단서가 된다.",
+    "examPoints": [
+      "by 2030 → will have doubled (will double보다 '완료' 의미 강조)",
+      "since + 과거 → has been changing / has traveled (과거시제 ×)",
+      "In the year 1489, In the early 1980s → 단순 과거 (현재완료 ×)",
+      "had not expected: 과거보다 앞선 일"
+    ],
+    "confusions": [
+      { "title": "현재완료 vs 단순 과거", "body": "명확한 과거 시점(In 1489, in 2009, In the early 1980s)이 있으면 단순 과거. since ~, for ~, so far 등 현재까지 이어지는 기간이 있으면 현재완료." },
+      { "title": "by vs until", "body": "by 2030(그때까지 완료: will have doubled) / Until the 1960s(그때까지 계속: were largely ignored)." }
+    ],
+    "wrongRight": [
+      { "wrong": "The first Repair Café has been opened in Amsterdam in 2009.", "right": "The first Repair Café was opened in Amsterdam in 2009.", "why": "명확한 과거 연도 → 단순 과거" },
+      { "wrong": "since the 1980s, the bias ... changed", "right": "since the 1980s, the bias ... has been changing", "why": "since + 과거 시점 → 현재완료(진행)" }
+    ],
+    "practice": [
+      { "en": "By next year, the city will have opened ten Repair Cafés.", "ko": "내년까지 그 도시는 리페어 카페 10곳을 열게 될 것이다." },
+      { "en": "She has studied archaeology since 2020.", "ko": "그녀는 2020년부터 고고학을 공부해 왔다." }
+    ],
+    "checks": [
+      { "id": "g-perfect-c1", "question": "빈칸에 알맞은 것은? \"by 2030, the amount of e-waste generated annually ____ in just 16 years.\"", "options": ["will have doubled", "has doubled", "had doubled", "doubled"], "answer": 0, "explanation": "by + 미래 시점 → 미래완료." },
+      { "id": "g-perfect-c2", "question": "어법상 틀린 것은?", "options": ["An ancient Roman sculpture has been dug up in Italy in 1489.", "The exhibition has traveled to over 20 cities since 2008.", "He had not expected to see colors.", "More than 40 states have begun working on the law."], "answer": 0, "explanation": "in 1489(명확한 과거) → was dug up." }
+    ]
+  },
+  {
+    "id": "g-tense",
+    "name": "진행형과 시간·조건 부사절의 시제",
+    "keys": ["progressive", "tense"],
+    "concept": "진행형(be + -ing)은 특정 시점에 진행 중인 일을 나타낸다. 미래진행(will be -ing)은 미래의 어느 시점에 진행되고 있을 일을, 과거진행(was -ing)은 과거의 진행을 나타낸다. 시간·조건의 부사절(if, when, before)에서는 미래의 일이라도 현재시제를 쓴다.",
+    "structure": [
+      "과거진행: was/were + -ing",
+      "미래진행: will be + -ing",
+      "If/When/Before + S + 현재시제, S + will + 동사원형"
+    ],
+    "refs": [
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t01", "quote": "Vinzenz Brinkmann was studying archaeology as a graduate student", "highlight": ["was studying"], "ko": "Vinzenz Brinkmann은 대학원생으로 고고학을 공부하고 있었다", "analysis": "1980년대 초에 진행 중이던 일 → 과거진행" },
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s08", "quote": "If Liz throws her laptop in the trash, she will be contributing to a serious problem", "highlight": ["throws", "will be contributing"], "ko": "만약 Liz가 노트북을 버린다면, 그녀는 심각한 문제에 일조하게 될 것이다", "analysis": "조건절은 현재(throws, will throw ×), 주절은 미래진행" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s28", "quote": "if all these goals are accomplished, far less e-waste will be generated", "highlight": ["are accomplished", "will be generated"], "ko": "이 모든 목표가 달성된다면, 훨씬 적은 전자 쓰레기가 발생할 것이다", "analysis": "조건절 현재 수동(are accomplished) → 주절 미래 수동" },
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s03", "quote": "she is hesitating to do so", "highlight": ["is hesitating"], "ko": "그녀는 그렇게 하기를 망설이고 있다", "analysis": "지금 망설이는 중 → 현재진행" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s32", "quote": "before they purchase it", "highlight": ["purchase"], "ko": "그들이 그것을 구매하기 전에", "analysis": "시간 부사절 → 현재시제" }
+    ],
+    "reason": "Liz의 상황(망설이는 중), 미래의 결과(일조하게 될 것), 과거 연구 당시의 상황(공부하던 중)을 생생하게 보여 주기 위해 진행형을 사용했다.",
+    "examPoints": [
+      "If Liz (throws / will throw) → 조건 부사절은 현재",
+      "will be contributing (미래진행) 형태",
+      "was studying (과거진행) – 과거 특정 시기"
+    ],
+    "confusions": [
+      { "title": "if 조건절 vs if 명사절", "body": "조건(~라면)의 if절은 현재시제지만, ask ourselves if ~(~인지)처럼 목적어 명사절이면 의미에 맞게 미래시제도 쓸 수 있다." }
+    ],
+    "wrongRight": [
+      { "wrong": "If Liz will throw her laptop in the trash, she will be contributing", "right": "If Liz throws her laptop in the trash, she will be contributing", "why": "조건 부사절에서는 미래 대신 현재시제" }
+    ],
+    "practice": [
+      { "en": "If we repair our devices, we will produce less waste.", "ko": "우리가 기기를 수리한다면 쓰레기를 덜 만들게 될 것이다." },
+      { "en": "This time tomorrow, I will be volunteering at the café.", "ko": "내일 이맘때 나는 카페에서 자원봉사를 하고 있을 것이다." }
+    ],
+    "checks": [
+      { "id": "g-tense-c1", "question": "빈칸에 알맞은 것은? \"If Liz ____ her laptop in the trash, she will be contributing to a serious problem.\"", "options": ["throws", "will throw", "threw", "has thrown"], "answer": 0, "explanation": "조건 부사절 → 현재시제." }
+    ]
+  },
+  {
+    "id": "g-relative",
+    "name": "관계대명사 who / which / that (주격·목적격·생략)",
+    "keys": ["relative"],
+    "concept": "관계대명사는 앞의 명사(선행사)를 꾸미는 절을 이끌며, 절 안에서 주어나 목적어 역할을 한다. 사람이면 who, 사물이면 which, 둘 다 that. 관계대명사 뒤에는 주어나 목적어가 빠진 '불완전한 절'이 오고, 주격 관계대명사절의 동사는 선행사에 수를 맞춘다. 목적격 관계대명사는 생략할 수 있다.",
+    "structure": [
+      "주격: 선행사 + who/which/that + 동사 (선행사에 수일치)",
+      "목적격: 선행사 + (who(m)/which/that) + S + V (생략 가능)",
+      "전치사가 남는 경우: every statue (that) he looked at"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s22", "quote": "legislation that states the following", "highlight": ["that states"], "ko": "다음과 같이 명시하는 법률", "analysis": "주격 that, 선행사 legislation(불가산, 단수) → states" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s40", "quote": "any company that wants to sell its appliances on the French market will need to label its products", "highlight": ["that wants", "will need"], "ko": "프랑스 시장에서 기기를 팔고 싶은 어떤 회사든 제품에 라벨을 붙여야 할 것이다", "analysis": "선행사 any company(단수) → wants. 문장 전체의 동사는 will need" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t31", "quote": "A German scholar who was one of the founders of art history in the West", "highlight": ["who was"], "ko": "서양 미술사의 창시자 중 한 명이었던 독일 학자", "analysis": "선행사가 사람 → who, 단수 → was" },
+      { "passageId": "p2", "page": 120, "sentenceId": "p2-t06", "quote": "on almost every statue he looked at", "highlight": ["he looked at"], "ko": "그가 살펴본 거의 모든 조각상에서", "analysis": "목적격 관계대명사(that) 생략. look at의 목적어가 빠진 불완전한 절" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s59", "quote": "a future we can all enjoy", "highlight": ["we can all enjoy"], "ko": "우리 모두가 누릴 수 있는 미래", "analysis": "목적격 관계대명사 생략 (a future (that) we can all enjoy)" },
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t02", "quote": "a special ultraviolet lamp that would reveal marble surfaces in great detail", "highlight": ["that would reveal"], "ko": "대리석 표면을 아주 자세히 드러내 줄 특수 자외선 램프", "analysis": "주격 that. would는 과거 시점에서 본 미래" }
+    ],
+    "reason": "법, 회사, 학자, 램프 등 핵심 명사에 구체적인 정보를 덧붙이기 위해 관계대명사절을 많이 썼다.",
+    "examPoints": [
+      "선행사에 따른 관계대명사 선택 (who / which), what은 선행사가 없을 때만",
+      "주격 관계대명사절의 동사 수일치 (any company that wants)",
+      "목적격 관계대명사 생략 구조 파악"
+    ],
+    "confusions": [
+      { "title": "that vs what", "body": "that은 앞에 선행사가 있을 때, what은 선행사를 포함(= the thing which)하므로 앞에 명사가 없을 때. legislation that states (O) / legislation what states (X)." }
+    ],
+    "wrongRight": [
+      { "wrong": "legislation what states the following", "right": "legislation that states the following", "why": "선행사 legislation이 있으므로 that/which" },
+      { "wrong": "any company that want to sell its appliances", "right": "any company that wants to sell its appliances", "why": "선행사 any company는 단수" }
+    ],
+    "practice": [
+      { "en": "The expert who fixed my laptop was a volunteer.", "ko": "내 노트북을 고친 전문가는 자원봉사자였다." },
+      { "en": "This is the statue we saw in the museum.", "ko": "이것이 우리가 박물관에서 본 조각상이다." }
+    ],
+    "checks": [
+      { "id": "g-relative-c1", "question": "빈칸에 알맞은 것은? \"A German scholar ____ was one of the founders of art history\"", "options": ["who", "which", "what", "whose"], "answer": 0, "explanation": "선행사가 사람 + 주격 → who." },
+      { "id": "g-relative-c2", "question": "어법상 틀린 것은?", "options": ["legislation what states the following", "a lamp that would reveal surfaces", "every statue he looked at", "a future we can all enjoy"], "answer": 0, "explanation": "선행사(legislation)가 있으므로 what 불가." }
+    ]
+  },
+  {
+    "id": "g-relative-nonrestrictive",
+    "name": "관계사의 계속적 용법과 부분 수량 + 관계대명사",
+    "keys": ["relative-nonrestrictive"],
+    "concept": "콤마(,) 뒤의 관계사는 앞의 내용에 정보를 '덧붙이는' 계속적 용법이다. ', which'는 앞의 명사뿐 아니라 앞 절 전체를 받을 수 있고, ', when'은 '그리고 그때'의 뜻이다. 계속적 용법에는 that을 쓸 수 없다. most of which, some of whom처럼 부분 수량 표현 + 관계대명사도 자주 쓰인다.",
+    "structure": [
+      ", which + V: 그리고 그것은 (앞 명사 또는 앞 절 전체)",
+      ", when + S + V: 그리고 그때",
+      "수량 표현(most/some/all) + of + which/whom + V (= and most of them)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s13", "quote": "a total of 57.4 million metric tons of e-waste was generated worldwide, which was a 37% increase from 2014", "highlight": [", which was"], "ko": "전 세계적으로 총 5,740만 메트릭톤의 전자 쓰레기가 발생했는데, 이는 2014년보다 37% 증가한 것이었다", "analysis": "which는 앞 절 전체(5,740만 톤이 발생한 것)를 받는다." },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s15", "quote": "efforts are being made to address this problem, most of which are focused on making products easier to repair", "highlight": ["most of which are"], "ko": "노력들이 이루어지고 있는데, 그것들 중 대부분은 제품을 수리하기 더 쉽게 만드는 데 초점이 맞춰져 있다", "analysis": "most of which = and most of them(efforts). efforts가 복수 → are. most of them으로 쓰면 접속사가 없어 틀린다." },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t23", "quote": "an ancient Roman sculpture, which became known as the Apollo Belvedere, was dug up in Italy", "highlight": [", which became known as"], "ko": "아폴로 벨베데레로 알려지게 된 한 고대 로마 조각상이 이탈리아에서 발굴되었다", "analysis": "주어와 동사 사이에 삽입된 계속적 용법. 본동사는 was dug up." },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t18", "quote": "since the Renaissance, when many ancient sculptures of Greece and Rome were being excavated", "highlight": [", when"], "ko": "르네상스 시대 이래로, 그리고 그때 그리스와 로마의 많은 고대 조각상들이 발굴되고 있었다", "analysis": "관계부사 when의 계속적 용법(= and at that time)" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t44", "quote": "an exhibition called Gods in Color, which has traveled to over 20 different cities", "highlight": [", which has traveled"], "ko": "Gods in Color라는 전시회, 그리고 그것은 20개가 넘는 도시를 순회했다", "analysis": "선행사 an exhibition(단수) → has traveled" }
+    ],
+    "reason": "통계 수치나 역사적 사건에 '부연 설명(그런데 이는 ~)'을 덧붙여 정보를 이어 가기 위해 사용했다.",
+    "examPoints": [
+      ", which를 , that으로 바꾸면 틀림",
+      "most of which (them ×) – 두 절을 잇는 접속사 역할",
+      "앞 절 전체를 받는 which → 동사는 단수(was)"
+    ],
+    "confusions": [
+      { "title": "most of which vs most of them", "body": "most of them은 대명사라서 두 문장을 연결하지 못한다. 콤마 하나로 두 절을 이으려면 접속사 역할을 하는 관계대명사 which가 필요하다." }
+    ],
+    "wrongRight": [
+      { "wrong": "efforts are being made, most of them are focused on ~", "right": "efforts are being made, most of which are focused on ~", "why": "접속사 없이 두 절을 연결할 수 없다 → 관계대명사" },
+      { "wrong": "an exhibition called Gods in Color, that has traveled", "right": "an exhibition called Gods in Color, which has traveled", "why": "계속적 용법에는 that 불가" }
+    ],
+    "practice": [
+      { "en": "He visited many cafés, most of which were run by volunteers.", "ko": "그는 많은 카페를 방문했는데, 그것들 중 대부분은 자원봉사자들이 운영했다." },
+      { "en": "She fixed the laptop herself, which surprised everyone.", "ko": "그녀는 노트북을 직접 고쳤는데, 그것은 모두를 놀라게 했다." }
+    ],
+    "checks": [
+      { "id": "g-relative-nonrestrictive-c1", "question": "빈칸에 알맞은 것은? \"efforts are being made to address this problem, most of ____ are focused on making products easier to repair.\"", "options": ["which", "them", "that", "what"], "answer": 0, "explanation": "두 절을 연결 + 사물 → which." }
+    ]
+  },
+  {
+    "id": "g-prep-relative",
+    "name": "전치사 + 관계대명사 (with which / in which)",
+    "keys": ["prep-relative"],
+    "concept": "관계대명사가 절 안에서 전치사의 목적어일 때 전치사를 관계대명사 앞으로 보낼 수 있다. '전치사 + which' 뒤에는 주어·목적어가 모두 갖춰진 완전한 절이 온다. 이때 that은 쓸 수 없다.",
+    "structure": [
+      "선행사 + 전치사 + which + 완전한 절",
+      "the paint with which ~ were decorated (← were decorated with the paint)",
+      "the manner in which ~ (← in the manner), a future in which ~ (= where)"
+    ],
+    "refs": [
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t19", "quote": "much of the paint with which these sculptures were originally decorated wore off", "highlight": ["with which"], "ko": "이 조각상들을 원래 장식했던 페인트의 상당 부분이 닳아 없어졌다", "analysis": "these sculptures were decorated with the paint → with가 which 앞으로. 본동사는 wore off." },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t22", "quote": "the striking manner in which it enhanced the contrast of light and shadow", "highlight": ["in which"], "ko": "그것이 빛과 그림자의 대비를 강화하는 인상적인 방식", "analysis": "it enhanced the contrast in the manner → in which + 완전한 절" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s60", "quote": "a future in which people will generate far less e-waste", "highlight": ["in which"], "ko": "사람들이 전자 쓰레기를 훨씬 적게 만들어 낼 미래", "analysis": "in which = where. 뒤에 완전한 절(people will generate far less e-waste)" }
+    ],
+    "reason": "'무엇으로 장식했는지', '어떤 방식으로 강화했는지'처럼 전치사가 필요한 관계를 격식 있게 표현하기 위해 사용했다.",
+    "examPoints": [
+      "전치사 선택: (with / in) which → 원래 문장으로 되돌려 확인",
+      "전치사 + which 뒤는 완전한 절 / 그냥 which 뒤는 불완전한 절",
+      "in which = where (관계부사)",
+      "전치사 + that 불가"
+    ],
+    "confusions": [
+      { "title": "which vs 전치사 + which", "body": "the paint which these sculptures were decorated (X: decorated 뒤에 with가 필요) / the paint with which these sculptures were decorated (O)." }
+    ],
+    "wrongRight": [
+      { "wrong": "the paint which these sculptures were originally decorated", "right": "the paint with which these sculptures were originally decorated", "why": "be decorated with → 전치사 with가 필요" },
+      { "wrong": "a future in that people will generate less e-waste", "right": "a future in which people will generate less e-waste", "why": "전치사 뒤에는 that 불가" }
+    ],
+    "practice": [
+      { "en": "This is the tool with which he repaired the lamp.", "ko": "이것이 그가 램프를 수리한 도구이다." },
+      { "en": "I like the way in which she explains grammar.", "ko": "나는 그녀가 문법을 설명하는 방식이 좋다." }
+    ],
+    "checks": [
+      { "id": "g-prep-relative-c1", "question": "빈칸에 알맞은 것은? \"the striking manner ____ it enhanced the contrast of light and shadow\"", "options": ["in which", "which", "in that", "what"], "answer": 0, "explanation": "뒤가 완전한 절 + in the manner → in which." }
+    ]
+  },
+  {
+    "id": "g-relative-adverb",
+    "name": "관계부사 where / when / why",
+    "keys": ["relative-adverb"],
+    "concept": "관계부사는 장소(where), 시간(when), 이유(why)를 나타내는 선행사를 꾸미며, 뒤에 완전한 절이 온다. 관계부사 = 전치사 + which. the reason why에서 선행사나 why 중 하나를 생략할 수 있고, That is why는 '그것이 ~한 이유이다(앞이 원인, 뒤가 결과)'이다.",
+    "structure": [
+      "장소 + where + 완전한 절 (= in/at which)",
+      "시간 + when + 완전한 절",
+      "(the reason) why + 완전한 절 / That is why + 결과"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s13", "quote": "2014, the year when data about e-waste was first collected", "highlight": ["when"], "ko": "전자 쓰레기에 관한 데이터가 처음 수집된 해인 2014년", "analysis": "시간 선행사 the year + when + 완전한 절" },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s44", "quote": "free meeting places where people can gather together and fix their broken devices", "highlight": ["where"], "ko": "사람들이 함께 모여 고장 난 기기를 고칠 수 있는 무료 모임 장소", "analysis": "장소 + where + 완전한 절" },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s51", "quote": "By providing spaces where people can learn", "highlight": ["where"], "ko": "사람들이 배울 수 있는 공간을 제공함으로써", "analysis": "spaces + where" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s54", "quote": "a world where repairing damaged devices and appliances was simply part of everyday life", "highlight": ["where"], "ko": "손상된 기기와 기구를 수리하는 것이 그저 일상생활의 일부인 세상", "analysis": "a world + where. where절의 주어는 동명사구 → was" },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s43", "quote": "That is why Repair Cafés were started.", "highlight": ["That is why"], "ko": "그것이 리페어 카페가 시작된 이유이다.", "analysis": "앞 문장(스스로 수리할 수 있다) = 원인, 뒤 = 결과" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s17", "quote": "One reason many people dispose of their damaged devices is that", "highlight": ["One reason many people"], "ko": "많은 사람들이 고장 난 기기를 버리는 한 가지 이유는", "analysis": "One reason (why) many people ~: 관계부사 why 생략" }
+    ],
+    "reason": "리페어 카페 같은 '장소', 데이터가 처음 수집된 '해', 기기를 버리는 '이유'를 구체적으로 설명하기 위해 사용했다.",
+    "examPoints": [
+      "where vs which: 뒤가 완전하면 where, 불완전하면 which",
+      "That is why(결과) vs That is because(원인)",
+      "관계부사 why 생략 구조 (One reason many people ~ is that ~)"
+    ],
+    "confusions": [
+      { "title": "where vs which", "body": "places where people can gather (완전한 절) / places which people visit (visit의 목적어가 빠진 불완전한 절)." },
+      { "title": "That is why vs That is because", "body": "That is why + 결과 (그래서 ~했다) / That is because + 원인 (그것은 ~때문이다)." }
+    ],
+    "wrongRight": [
+      { "wrong": "free meeting places which people can gather together", "right": "free meeting places where people can gather together", "why": "gather together는 완전한 절 → 관계부사" },
+      { "wrong": "That is because Repair Cafés were started.", "right": "That is why Repair Cafés were started.", "why": "앞 문장이 원인, 카페 시작은 결과" }
+    ],
+    "practice": [
+      { "en": "This is the café where I learned to fix my bike.", "ko": "여기가 내가 자전거 고치는 법을 배운 카페이다." },
+      { "en": "I remember the day when the first café opened.", "ko": "나는 첫 카페가 문을 연 날을 기억한다." }
+    ],
+    "checks": [
+      { "id": "g-relative-adverb-c1", "question": "빈칸에 알맞은 것은? \"They are free meeting places ____ people can gather together and fix their broken devices.\"", "options": ["where", "which", "what", "when"], "answer": 0, "explanation": "장소 + 완전한 절 → where." },
+      { "id": "g-relative-adverb-c2", "question": "\"That is why Repair Cafés were started.\"에서 Repair Cafés were started는?", "options": ["결과", "원인", "예시", "대조"], "answer": 0, "explanation": "That is why + 결과." }
+    ]
+  },
+  {
+    "id": "g-that",
+    "name": "that의 쓰임 구별 (관계대명사 · 동격 · 명사절 접속사)",
+    "keys": ["appositive-that", "that-clause"],
+    "concept": "that 뒤가 '불완전한 절'이고 앞에 명사가 있으면 관계대명사, 앞의 명사(fact, evidence, idea 등)의 '내용'을 설명하는 '완전한 절'이면 동격의 that, 동사의 목적어·보어 자리에서 '~라는 것'이면 명사절 접속사이다.",
+    "structure": [
+      "관계대명사: 명사 + that + (주어/목적어 빠진) 불완전한 절",
+      "동격: the fact / evidence / idea + that + 완전한 절 (명사 = that절 내용)",
+      "명사절: 동사(predict, realize, say) + that + 완전한 절 / be + that절(보어)"
+    ],
+    "refs": [
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t41", "quote": "The fact that Greek and Roman artists normally decorated their sculptures with vivid colors is now widely acknowledged.", "highlight": ["The fact that", "is"], "ko": "그리스·로마 예술가들이 보통 조각상을 선명한 색으로 장식했다는 사실은 이제 널리 인정된다.", "analysis": "동격 that + 완전한 절. 주어 핵심 The fact(단수) → is" },
+      { "passageId": "p2", "page": 120, "sentenceId": "p2-t10", "quote": "undeniable evidence that, while white marble was a highly valued material", "highlight": ["evidence that"], "ko": "흰 대리석이 매우 귀한 재료였지만 ~라는 부인할 수 없는 증거", "analysis": "evidence의 내용을 설명하는 동격 that" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t38", "quote": "the misconception that formed during the Renaissance", "highlight": ["that formed"], "ko": "르네상스 시대에 형성된 오해", "analysis": "that 뒤에 주어가 없음(불완전) → 주격 관계대명사. 동격이 아님!" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s17", "quote": "is that they are too difficult to repair", "highlight": ["that"], "ko": "그것들이 수리하기에 너무 어렵다는 것이다", "analysis": "be동사의 보어 역할을 하는 명사절 that" },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s14", "quote": "Experts predict that by 2030", "highlight": ["predict that"], "ko": "전문가들은 2030년까지 ~라고 예측한다", "analysis": "predict의 목적어 명사절" }
+    ],
+    "reason": "조각상 글은 '사실(fact)', '증거(evidence)', '오해(misconception)'의 내용을 설명하는 문장이 많아 같은 that이라도 역할이 다르다. 시험에서 구별 문제로 자주 나온다.",
+    "examPoints": [
+      "The fact that ~ / evidence that ~ (동격) vs the misconception that formed (관계대명사) 구별",
+      "동격 that 자리에 which 불가",
+      "명사절 that 자리에 what 불가 (뒤가 완전한 절)"
+    ],
+    "confusions": [
+      { "title": "판별법", "body": "that을 지우고 뒤의 절만 봤을 때 완전한 문장이면 동격/접속사, 주어나 목적어가 빠져 있으면 관계대명사. 'formed during the Renaissance'는 주어가 없다 → 관계대명사." }
+    ],
+    "wrongRight": [
+      { "wrong": "The fact which Greek and Roman artists normally decorated their sculptures is acknowledged.", "right": "The fact that Greek and Roman artists normally decorated their sculptures is acknowledged.", "why": "뒤가 완전한 절 → 동격 that" },
+      { "wrong": "One reason ... is what they are too difficult to repair.", "right": "One reason ... is that they are too difficult to repair.", "why": "뒤가 완전한 절 → 접속사 that" }
+    ],
+    "practice": [
+      { "en": "The idea that statues were white is a misconception.", "ko": "조각상이 흰색이었다는 생각은 오해이다." },
+      { "en": "The idea that spread quickly came from Amsterdam.", "ko": "빠르게 퍼진 그 아이디어는 암스테르담에서 왔다." }
+    ],
+    "checks": [
+      { "id": "g-that-c1", "question": "밑줄 친 that의 쓰임이 나머지와 다른 것은?", "options": ["the misconception that formed during the Renaissance", "The fact that Greek and Roman artists decorated their sculptures", "evidence that its smooth surface was not always left bare", "The idea that statues were white"], "answer": 0, "explanation": "①은 뒤에 주어가 없는 관계대명사, 나머지는 동격 that." }
+    ]
+  },
+  {
+    "id": "g-mandative",
+    "name": "요구·주장 동사 + that + (should) 동사원형 vs insist(사실 주장)",
+    "keys": ["mandative"],
+    "concept": "require, demand, insist, suggest처럼 '요구·명령·제안'을 뜻하는 동사 뒤의 that절이 '~해야 한다'는 당위를 나타내면 that + 주어 + (should) + 동사원형을 쓴다. 주어가 3인칭 단수여도, 과거 시제여도 동사원형이다. 단, insist가 '~라고 (사실을) 주장하다'의 뜻이면 시제를 일치시킨다.",
+    "structure": [
+      "require / demand + that + S + (should) + 동사원형",
+      "수동: that + S + (should) + be + p.p. (it be brought)",
+      "insist that + S + 과거동사 (과거 사실 주장)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s18", "quote": "its manufacturer may require that it be brought to an official service center to be fixed", "highlight": ["require", "be brought"], "ko": "그것의 제조사가 수리를 위해 공식 서비스 센터로 가져올 것을 요구할 수도 있다", "analysis": "require that + it + (should) be brought. is brought ×" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s31", "quote": "a bill that requires that every manufacturer include a \"repairability index\"", "highlight": ["requires", "include"], "ko": "모든 제조사가 '수리 가능성 지수'를 포함하도록 요구하는 법안", "analysis": "every manufacturer(단수)지만 (should) include. includes ×" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s27", "quote": "it demands that manufacturers design devices in a way that makes repairs as easy as possible", "highlight": ["demands", "design"], "ko": "그것은 제조사들이 수리를 가능한 한 쉽게 만드는 방식으로 기기를 설계할 것을 요구한다", "analysis": "demand that + S + (should) 동사원형" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t35", "quote": "Some insisted that Greek and Roman artifacts bearing obvious traces of color were in fact from other civilizations", "highlight": ["insisted", "were"], "ko": "어떤 이들은 색 흔적이 있는 유물이 사실 다른 문명의 것이라고 주장했다", "analysis": "'~이었다'는 과거 사실 주장 → 시제 일치 were (should be ×)" }
+    ],
+    "reason": "수리할 권리 운동과 프랑스 법이 제조사에게 무엇을 '요구'하는지가 글의 핵심 내용이므로 이 구문이 반복된다. 조각상 글의 insist와 대비하면 시험 함정이 된다.",
+    "examPoints": [
+      "every manufacturer (include / includes) → include",
+      "it (be / is) brought → be",
+      "insisted that ~ (were / be) → 사실 주장이므로 were"
+    ],
+    "confusions": [
+      { "title": "insist의 두 가지 뜻", "body": "① 당위 주장(~해야 한다고 주장하다) → (should) 동사원형 ② 사실 주장(~라고 우기다) → 시제 일치. 본문 p.123은 유물이 '다른 문명의 것이었다'는 사실 주장 → were." }
+    ],
+    "wrongRight": [
+      { "wrong": "requires that every manufacturer includes a repairability index", "right": "requires that every manufacturer include a repairability index", "why": "요구 동사 + that + (should) 동사원형" },
+      { "wrong": "may require that it is brought to an official service center", "right": "may require that it be brought to an official service center", "why": "(should) be p.p." }
+    ],
+    "practice": [
+      { "en": "The law requires that each label be easy to read.", "ko": "그 법은 각 라벨이 읽기 쉬워야 한다고 요구한다." },
+      { "en": "He insisted that the statue was originally painted.", "ko": "그는 그 조각상이 원래 채색되어 있었다고 주장했다." }
+    ],
+    "checks": [
+      { "id": "g-mandative-c1", "question": "빈칸에 알맞은 것은? \"a bill that requires that every manufacturer ____ a repairability index\"", "options": ["include", "includes", "included", "including"], "answer": 0, "explanation": "require that + S + (should) 동사원형." },
+      { "id": "g-mandative-c2", "question": "빈칸에 알맞은 것은? \"Some insisted that the artifacts ____ in fact from other civilizations.\"", "options": ["were", "be", "should be", "being"], "answer": 0, "explanation": "과거 사실에 대한 주장 → 시제 일치." }
+    ]
+  },
+  {
+    "id": "g-dummy-it",
+    "name": "가주어 it – 진주어 (to부정사 / that절)",
+    "keys": ["dummy-it"],
+    "concept": "주어가 to부정사구나 that절처럼 길면 주어 자리에 it을 두고 진짜 주어는 문장 뒤로 보낸다. to부정사의 행위 주체는 for + 목적격으로 나타낸다(의미상 주어).",
+    "structure": [
+      "It + be + 형용사 + (for 의미상 주어) + to V",
+      "It + be/become + 형용사 + that + S + V"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s21", "quote": "It is common for consumers to be unable to acquire the instructions", "highlight": ["It", "for consumers", "to be unable to acquire"], "ko": "소비자들이 설명서를 구하지 못하는 것은 흔한 일이다", "analysis": "It(가주어) ... to be unable ~(진주어), for consumers(의미상 주어)" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t40", "quote": "it has become increasingly clear that polychromy was not only present but also common", "highlight": ["it", "that polychromy was"], "ko": "다색 채색이 존재했을 뿐 아니라 흔했다는 것이 점점 더 분명해졌다", "analysis": "it(가주어) ... that절(진주어)" }
+    ],
+    "reason": "긴 주어(설명서를 구하지 못하는 것, 채색이 흔했다는 것)를 뒤로 보내 핵심 판단(흔하다, 분명하다)을 먼저 보여 주기 위해 사용했다.",
+    "examPoints": [
+      "의미상 주어 (for / of) consumers → 성격 형용사가 아니면 for",
+      "가주어 자리에 that / this 불가",
+      "진주어 to부정사 형태: to be unable to acquire"
+    ],
+    "confusions": [
+      { "title": "가주어 it vs 대명사 it", "body": "가주어 it은 뒤의 to부정사/that절을 가리키므로 해석하지 않는다. it allows consumers ~(p.97)의 it은 the index를 가리키는 대명사." }
+    ],
+    "wrongRight": [
+      { "wrong": "It is common of consumers to be unable to acquire the instructions.", "right": "It is common for consumers to be unable to acquire the instructions.", "why": "common은 성격 형용사가 아님 → for" },
+      { "wrong": "That has become increasingly clear that polychromy was common.", "right": "It has become increasingly clear that polychromy was common.", "why": "가주어는 it" }
+    ],
+    "practice": [
+      { "en": "It is important for us to repair our devices.", "ko": "우리가 기기를 수리하는 것은 중요하다." },
+      { "en": "It is clear that the statues were painted.", "ko": "그 조각상들이 채색되었다는 것은 분명하다." }
+    ],
+    "checks": [
+      { "id": "g-dummy-it-c1", "question": "빈칸에 알맞은 것은? \"It is common ____ consumers to be unable to acquire the instructions.\"", "options": ["for", "of", "to", "by"], "answer": 0, "explanation": "to부정사의 의미상 주어 → for + 목적격." }
+    ]
+  },
+  {
+    "id": "g-infinitive",
+    "name": "to부정사의 용법 (명사적·형용사적·부사적, 수동형, 의문사 + to V)",
+    "keys": ["infinitive"],
+    "concept": "to부정사는 명사(~하는 것), 형용사(~할, 명사 뒤에서 수식), 부사(~하기 위해, ~해서, ~하기에) 역할을 한다. 꾸밈을 받는 명사가 동작을 '받으면' to be p.p.를 쓴다. '의문사 + to V'는 '~하는 방법/무엇을 ~할지'의 명사구이다.",
+    "structure": [
+      "형용사적: 명사 + to V (the best thing to do), 수동 명사 + to be p.p. (a lesson to be learned)",
+      "부사적(목적): To V ~, / in order to V",
+      "부사적(감정의 원인): be astonished to V",
+      "난이형용사: be difficult/easy to V (주어가 to V의 목적어)",
+      "too ~ to V: 너무 ~해서 …할 수 없다 / how to V: ~하는 방법"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s07", "quote": "it may not be the best thing to do", "highlight": ["to do"], "ko": "그것이 할 수 있는 최선의 일이 아닐 수도 있다", "analysis": "the best thing을 꾸미는 형용사적 용법" },
+      { "passageId": "p2", "page": 125, "sentenceId": "p2-t48", "quote": "There is an important lesson to be learned from this story.", "highlight": ["to be learned"], "ko": "이 이야기에서 배워야 할 중요한 교훈이 있다.", "analysis": "교훈은 '배워지는' 대상 → 형용사적 용법의 수동형" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s23", "quote": "To protect the rights of consumers, the right-to-repair movement demands four things.", "highlight": ["To protect"], "ko": "소비자의 권리를 보호하기 위해, 수리할 권리 운동은 네 가지를 요구한다.", "analysis": "목적의 부사적 용법" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s18", "quote": "a device may be difficult to disassemble", "highlight": ["difficult to disassemble"], "ko": "기기는 분해하기 어려울 수 있다", "analysis": "난이형용사 + to V. 기기를 분해하는 것 (to disassemble it ×)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s17", "quote": "they are too difficult to repair", "highlight": ["too", "to repair"], "ko": "그것들은 너무 어려워서 수리할 수 없다", "analysis": "too ~ to V" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s21", "quote": "the instructions for how to fix their items", "highlight": ["how to fix"], "ko": "그들의 물건을 고치는 방법에 대한 설명서", "analysis": "의문사 + to V = 명사구 (전치사 for의 목적어)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s18", "quote": "to be fixed", "highlight": ["to be fixed"], "ko": "수리받기 위해", "analysis": "목적의 to부정사 수동형 (기기가 '고쳐지는' 것)" }
+    ],
+    "reason": "목적(무엇을 위해), 방법(how to), 난이도(easy/difficult to repair)를 설명하는 데 to부정사가 가장 많이 쓰였다. '수리하기 쉬운/어려운'은 두 글을 관통하는 핵심 표현이다.",
+    "examPoints": [
+      "a lesson (to be learned / to learn) → 교훈은 배워지는 대상",
+      "difficult to disassemble (it 추가 ×)",
+      "To protect vs Protecting (문두 목적)",
+      "hesitate / decide / refuse / continue / expect + to V"
+    ],
+    "confusions": [
+      { "title": "to부정사 vs 동명사 목적어", "body": "hesitate, decide, refuse, expect, need → to V / anticipate, prevent ~ from → -ing / begin, continue → 둘 다 가능." },
+      { "title": "to가 전치사인 경우", "body": "be limited to, contribute to, lead to, end up in 등에서 to는 전치사 → 뒤에 명사/동명사." }
+    ],
+    "wrongRight": [
+      { "wrong": "There is an important lesson to learn it from this story.", "right": "There is an important lesson to be learned from this story.", "why": "lesson이 to부정사의 의미상 목적어 → 목적어 중복 불가, 수동형이 자연스러움" },
+      { "wrong": "a device may be difficult to disassemble it", "right": "a device may be difficult to disassemble", "why": "주어가 to V의 목적어이므로 it 중복 불가" }
+    ],
+    "practice": [
+      { "en": "There are many questions to be answered.", "ko": "답해야 할 질문들이 많다." },
+      { "en": "This phone is easy to repair.", "ko": "이 휴대폰은 수리하기 쉽다." }
+    ],
+    "checks": [
+      { "id": "g-infinitive-c1", "question": "빈칸에 알맞은 것은? \"There is an important lesson ____ from this story.\"", "options": ["to be learned", "to learn it", "learning", "learned it"], "answer": 0, "explanation": "교훈은 '배워지는' 대상 → to be learned." },
+      { "id": "g-infinitive-c2", "question": "다음 중 '목적'의 to부정사는?", "options": ["To protect the rights of consumers, ...", "the best thing to do", "difficult to disassemble", "astonished to see"], "answer": 0, "explanation": "~하기 위해." }
+    ]
+  },
+  {
+    "id": "g-gerund",
+    "name": "동명사 (주어 · 전치사 뒤 · 동명사 목적어)",
+    "keys": ["gerund"],
+    "concept": "동명사(-ing)는 '~하는 것'으로 명사처럼 주어·목적어·전치사의 목적어가 된다. 동명사 주어는 단수 취급한다. 전치사 뒤에는 동사원형이나 to부정사가 아니라 동명사가 온다. anticipate, prevent A from 등은 동명사를 쓴다.",
+    "structure": [
+      "동명사 주어 + 단수 동사 (Repairing it wouldn't be ~)",
+      "전치사 + V-ing (by promoting, against using, of preventing, along with preventing)",
+      "anticipate / be limited to / prevent A from + V-ing"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s06", "quote": "getting rid of the old one and purchasing a new one might seem like a more reasonable option", "highlight": ["getting rid of", "purchasing"], "ko": "오래된 것을 처분하고 새것을 구입하는 것이 더 합리적인 선택처럼 보일 수도 있다", "analysis": "동명사구 두 개가 and로 병렬된 주어" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s41", "quote": "we can anticipate seeing more countries around the world following France's innovative lead", "highlight": ["anticipate seeing"], "ko": "우리는 더 많은 나라들이 프랑스의 선례를 따르는 것을 보게 될 것이라고 예상할 수 있다", "analysis": "anticipate + 동명사 (to see ×)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s26", "quote": "the practice of preventing consumers from installing custom software", "highlight": ["of preventing", "from installing"], "ko": "소비자들이 맞춤형 소프트웨어를 설치하는 것을 막는 관행", "analysis": "전치사 of 뒤 동명사 + prevent A from -ing" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s55", "quote": "her options wouldn't be limited to paying for expensive repairs", "highlight": ["limited to paying"], "ko": "그녀의 선택지는 비싼 수리비를 지불하는 것에 국한되지 않을 것이다", "analysis": "be limited to의 to는 전치사 → paying (pay ×)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t29", "quote": "a bias against using color to decorate sculptures", "highlight": ["against using"], "ko": "조각상을 장식하기 위해 색을 사용하는 것에 대한 편견", "analysis": "전치사 against + 동명사" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s22", "quote": "by promoting legislation", "highlight": ["by promoting"], "ko": "법률 제정을 추진함으로써", "analysis": "by + -ing: ~함으로써" }
+    ],
+    "reason": "'수리하는 것', '버리는 것', '막는 것'처럼 행동 자체를 명사로 다루는 문장이 많아 동명사가 핵심 구조로 쓰였다.",
+    "examPoints": [
+      "be limited to (paying / pay) → to는 전치사",
+      "anticipate (seeing / to see)",
+      "동명사 주어 + 단수 동사 (repairing ~ was / will be)",
+      "prevent A from -ing"
+    ],
+    "confusions": [
+      { "title": "to부정사의 to vs 전치사 to", "body": "be limited to, contribute to, look forward to의 to는 전치사 → 동명사. 'to 뒤에 명사를 넣어 말이 되면 전치사'로 판단." }
+    ],
+    "wrongRight": [
+      { "wrong": "her options wouldn't be limited to pay for expensive repairs", "right": "her options wouldn't be limited to paying for expensive repairs", "why": "전치사 to + 동명사" },
+      { "wrong": "we can anticipate to see more countries", "right": "we can anticipate seeing more countries", "why": "anticipate는 동명사 목적어" }
+    ],
+    "practice": [
+      { "en": "Fixing old devices saves money.", "ko": "오래된 기기를 고치는 것은 돈을 절약한다." },
+      { "en": "Thick glass prevents the screen from breaking.", "ko": "두꺼운 유리는 화면이 깨지는 것을 막는다." }
+    ],
+    "checks": [
+      { "id": "g-gerund-c1", "question": "빈칸에 알맞은 것은? \"we can anticipate ____ more countries following France's lead\"", "options": ["seeing", "to see", "see", "seen"], "answer": 0, "explanation": "anticipate + 동명사." },
+      { "id": "g-gerund-c2", "question": "빈칸에 알맞은 것은? \"her options wouldn't be limited to ____ for expensive repairs\"", "options": ["paying", "pay", "paid", "be paid"], "answer": 0, "explanation": "전치사 to + 동명사." }
+    ]
+  },
+  {
+    "id": "g-indirect-question",
+    "name": "간접의문문 (의문사/if + S + V)",
+    "keys": ["indirect-question"],
+    "concept": "의문문이 문장 속에서 목적어 등으로 쓰이면 '의문사 + 주어 + 동사' 순서(평서문 어순)가 된다. 의문사가 없는 의문문은 if/whether(~인지)로 연결한다.",
+    "structure": [
+      "동사 + how easily + S + V (see how easily the product can be repaired)",
+      "전치사 + how + S + V (by how its surface highlighted ~)",
+      "ask + O + if/whether + S + V"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s32", "quote": "see how easily the product can be repaired", "highlight": ["how easily the product can be repaired"], "ko": "제품이 얼마나 쉽게 수리될 수 있는지 알다", "analysis": "how easily + 주어 + 동사 (how easily can the product be repaired ×)" },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t24", "quote": "by how its bare stone surface highlighted the elegant outline of the sculpted body", "highlight": ["how its bare stone surface highlighted"], "ko": "그것의 맨 돌 표면이 조각된 몸의 우아한 윤곽을 어떻게 돋보이게 하는지에", "analysis": "전치사 by의 목적어로 쓰인 간접의문문" },
+      { "passageId": "p2", "page": 125, "sentenceId": "p2-t49", "quote": "ask ourselves if some of our long-held beliefs are the results of stereotypes and biases", "highlight": ["if some of our long-held beliefs are"], "ko": "우리가 오랫동안 가진 믿음 중 일부가 고정관념과 편견의 결과인지 스스로에게 묻다", "analysis": "if = whether(~인지). 주어 some of our beliefs(복수) → are" }
+    ],
+    "reason": "지수가 '무엇을' 알려 주는지, 예술가들이 '무엇에' 놀랐는지, 우리가 '무엇을' 물어야 하는지를 설명하기 위해 의문문을 문장 속에 넣었다.",
+    "examPoints": [
+      "어순: how easily the product can be repaired (can the product be ×)",
+      "if = whether (조건의 if와 구별)",
+      "간접의문문 안의 수일치"
+    ],
+    "confusions": [
+      { "title": "if: 조건 vs ~인지", "body": "If the index is successful(만약 ~라면, 부사절) / ask ourselves if ~(~인지, 명사절)." }
+    ],
+    "wrongRight": [
+      { "wrong": "the index lets consumers see how easily can the product be repaired", "right": "the index lets consumers see how easily the product can be repaired", "why": "간접의문문은 S + V 어순" }
+    ],
+    "practice": [
+      { "en": "I wonder how long the repair will take.", "ko": "나는 수리가 얼마나 오래 걸릴지 궁금하다." },
+      { "en": "Ask yourself if you really need a new phone.", "ko": "새 휴대폰이 정말 필요한지 스스로에게 물어보라." }
+    ],
+    "checks": [
+      { "id": "g-indirect-question-c1", "question": "어순이 올바른 것은?", "options": ["see how easily the product can be repaired", "see how easily can the product be repaired", "see how easily be repaired the product can", "see how the product easily can repaired"], "answer": 0, "explanation": "의문사 + 주어 + 동사." }
+    ]
+  },
+  {
+    "id": "g-subjunctive",
+    "name": "가정법 과거와 조동사 + have p.p.",
+    "keys": ["subjunctive", "modal"],
+    "concept": "가정법 과거는 현재 사실과 반대되거나 실현 가능성이 낮은 상황을 상상할 때 쓴다. If + S + 과거동사(be동사는 주로 were), S + would/could + 동사원형. Imagine (that) + S + 과거동사도 같은 원리이다. would have p.p.는 과거에 대한 추측·가정(~했을 것이다)을 나타낸다.",
+    "structure": [
+      "If + S + 과거동사(were), S + would/could + 동사원형",
+      "Imagine (that) + S + 과거동사",
+      "would/could + be able to / 동사원형 (가정법 주절)",
+      "would have + p.p. (과거에 대한 가정·추측)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s54", "quote": "Imagine she lived in a world where repairing damaged devices and appliances was simply part of everyday life.", "highlight": ["Imagine", "lived"], "ko": "그녀가 기기 수리가 일상의 일부인 세상에 산다고 상상해 보라.", "analysis": "현재 사실이 아닌 상황 상상 → 과거시제 lived" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s55", "quote": "If that were the case, her options wouldn't be limited to paying for expensive repairs", "highlight": ["were", "wouldn't be limited"], "ko": "만약 그렇다면, 그녀의 선택지는 비싼 수리비를 내는 것에 국한되지 않을 것이다", "analysis": "If + were, would + 동사원형 (가정법 과거)" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s56", "quote": "She would be able to order the necessary parts online", "highlight": ["would be able to"], "ko": "그녀는 필요한 부품을 온라인으로 주문할 수 있을 것이다", "analysis": "가정법 주절" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s57", "quote": "she could bring her damaged device to the nearest Repair Café", "highlight": ["could bring"], "ko": "그녀는 손상된 기기를 가장 가까운 리페어 카페에 가져갈 수 있을 것이다", "analysis": "가정법 주절의 could" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s58", "quote": "as she likely would have purchased a laptop with a high repairability score", "highlight": ["would have purchased"], "ko": "그녀는 아마 수리 가능성 점수가 높은 노트북을 샀을 것이기 때문에", "analysis": "would have p.p.: 과거에 대한 가정(그런 세상이었다면 과거에 이미 ~을 샀을 것)" }
+    ],
+    "reason": "글의 마지막에 해결책이 모두 실현된 '가상의 세상'을 보여 주어 독자가 변화를 상상하게 만들기 위해 가정법을 사용했다. p.93의 직설법 조건문(If Liz throws ~, will be)과 대비된다.",
+    "examPoints": [
+      "If that (were / is) the case → were",
+      "Imagine she (lived / lives) → lived",
+      "주절 (wouldn't / won't) be limited",
+      "p.93 직설법 조건(If Liz throws ~ will) vs p.99 가정법(If that were ~ would) 비교"
+    ],
+    "confusions": [
+      { "title": "직설법 조건문 vs 가정법 과거", "body": "If Liz throws her laptop ~, she will be ~ (실제로 일어날 수 있는 일) / If that were the case, ~ wouldn't be ~ (현재와 다른 상황을 상상)." }
+    ],
+    "wrongRight": [
+      { "wrong": "If that is the case, her options wouldn't be limited", "right": "If that were the case, her options wouldn't be limited", "why": "주절이 would → if절은 과거(were)" },
+      { "wrong": "Imagine she lives in a world where repairing devices was ~", "right": "Imagine she lived in a world where repairing devices was ~", "why": "가정의 상상 → 과거시제" }
+    ],
+    "practice": [
+      { "en": "If I had the right tools, I could fix it myself.", "ko": "적절한 도구가 있다면 내가 직접 고칠 수 있을 텐데." },
+      { "en": "If repair were easy, fewer people would throw away their phones.", "ko": "수리가 쉽다면 휴대폰을 버리는 사람이 더 적을 텐데." }
+    ],
+    "checks": [
+      { "id": "g-subjunctive-c1", "question": "빈칸에 알맞은 것은? \"If that ____ the case, her options wouldn't be limited to paying for expensive repairs.\"", "options": ["were", "is", "will be", "has been"], "answer": 0, "explanation": "가정법 과거: If + were, would + 동사원형." },
+      { "id": "g-subjunctive-c2", "question": "다음 중 가정법 과거 문장은?", "options": ["Imagine she lived in a world where repairing devices was part of everyday life.", "If Liz throws her laptop in the trash, she will be contributing to a problem.", "If the index is successful, we can anticipate seeing more countries.", "If someone asks you to imagine a statue, a white figure will come to mind."], "answer": 0, "explanation": "현재 사실이 아닌 상황 상상 + 과거시제." }
+    ]
+  },
+  {
+    "id": "g-comparison",
+    "name": "비교 표현 (far + 비교급, as ~ as possible, the 비교급 ~ the 비교급)",
+    "keys": ["comparison"],
+    "concept": "비교급 앞에 far, much, even, still을 쓰면 '훨씬'이라는 강조가 된다(very는 불가). as ~ as possible은 '가능한 한 ~하게', the 비교급 + S + V, the 비교급 + S + V는 '~하면 할수록 더 …하다', 비교급 and 비교급은 '점점 더 ~한'이다. less는 셀 수 없는 명사, fewer는 셀 수 있는 복수명사와 쓴다.",
+    "structure": [
+      "far/much/even + 비교급 (far less e-waste)",
+      "as + 원급 + as possible",
+      "the 비교급 + S + V, the 비교급 + S + V",
+      "비교급 and 비교급 (more and more)",
+      "fewer + 복수명사 / less + 불가산명사"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s28", "quote": "far less e-waste will be generated", "highlight": ["far less"], "ko": "훨씬 더 적은 전자 쓰레기가 발생할 것이다", "analysis": "far가 비교급 less를 강조. e-waste는 불가산 → less (fewer ×)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s27", "quote": "makes repairs as easy as possible", "highlight": ["as easy as possible"], "ko": "수리를 가능한 한 쉽게 만들다", "analysis": "make + O + 형용사 → as easy(형용사) as possible (easily ×)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t31", "quote": "the whiter the body is, the more beautiful it is", "highlight": ["the whiter", "the more beautiful"], "ko": "몸이 희면 흴수록 더 아름답다", "analysis": "the 비교급, the 비교급" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s30", "quote": "with more and more countries joining the cause", "highlight": ["more and more"], "ko": "점점 더 많은 나라들이 그 대의에 동참하면서", "analysis": "비교급 and 비교급" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s38", "quote": "with fewer electronic and electrical items ending up in its landfills", "highlight": ["fewer"], "ko": "더 적은 전자·전기 제품이 매립지에 이르면서", "analysis": "items(가산 복수) → fewer" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s60", "quote": "a cleaner, healthier place for everyone", "highlight": ["cleaner", "healthier"], "ko": "모두에게 더 깨끗하고 더 건강한 곳", "analysis": "1음절·-y 형용사의 비교급 -er" }
+    ],
+    "reason": "해결책의 효과(훨씬 적은 쓰레기, 더 깨끗한 지구)와 편견의 정도(희면 흴수록 아름답다)를 강조하기 위해 비교 표현이 쓰였다.",
+    "examPoints": [
+      "(far / very) less → far",
+      "(less / fewer) e-waste, (less / fewer) items",
+      "as (easy / easily) as possible → make의 보어이므로 형용사",
+      "the whiter ~, the more beautiful ~ 어순"
+    ],
+    "confusions": [
+      { "title": "less vs fewer", "body": "less + 불가산(e-waste, paint, information) / fewer + 가산 복수(items, devices). 본문에 두 가지가 모두 나온다." }
+    ],
+    "wrongRight": [
+      { "wrong": "very less e-waste will be generated", "right": "far less e-waste will be generated", "why": "very는 비교급을 강조할 수 없다" },
+      { "wrong": "with less electronic and electrical items", "right": "with fewer electronic and electrical items", "why": "items는 셀 수 있는 복수명사" },
+      { "wrong": "the whiter the body is, the beautiful it is", "right": "the whiter the body is, the more beautiful it is", "why": "the 비교급, the 비교급" }
+    ],
+    "practice": [
+      { "en": "The more we repair, the less we waste.", "ko": "많이 수리할수록 덜 낭비한다." },
+      { "en": "This model is much easier to fix than the old one.", "ko": "이 모델은 옛것보다 고치기가 훨씬 더 쉽다." }
+    ],
+    "checks": [
+      { "id": "g-comparison-c1", "question": "빈칸에 알맞은 것은? \"with ____ electronic and electrical items ending up in its landfills\"", "options": ["fewer", "less", "little", "much"], "answer": 0, "explanation": "items는 가산 복수 → fewer." },
+      { "id": "g-comparison-c2", "question": "빈칸에 들어갈 수 없는 것은? \"____ less e-waste will be generated\"", "options": ["very", "far", "much", "even"], "answer": 0, "explanation": "very는 비교급 강조 불가." }
+    ]
+  },
+  {
+    "id": "g-with",
+    "name": "with + 명사 + 분사 (부대상황)",
+    "keys": ["with-participle"],
+    "concept": "with + 명사 + 분사는 '(명사)가 ~하면서/~한 채로'라는 동시 상황을 나타낸다. 명사가 동작을 '하면' 현재분사, '받으면' 과거분사를 쓴다. 분사의 주체는 with 바로 뒤의 명사이다.",
+    "structure": [
+      "with + 명사 + V-ing (명사가 ~하면서, 능동)",
+      "with + 명사 + p.p. (명사가 ~된 채로, 수동)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s30", "quote": "with more and more countries joining the cause", "highlight": ["with", "joining"], "ko": "점점 더 많은 나라들이 대의에 동참하면서", "analysis": "나라들이 '동참하는' 능동 → joining" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s38", "quote": "with fewer electronic and electrical items ending up in its landfills", "highlight": ["with", "ending up"], "ko": "더 적은 전자·전기 제품이 매립지에 이르면서", "analysis": "end up은 자동사 → ending up" },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s50", "quote": "with more and more people signing up to volunteer", "highlight": ["with", "signing up"], "ko": "점점 더 많은 사람들이 자원봉사를 신청하면서", "analysis": "사람들이 '신청하는' 능동 → signing up" }
+    ],
+    "reason": "운동·지수·카페가 확산되는 '배경 상황'을 주절과 함께 보여 주기 위해 같은 구조를 세 번 반복했다. 시험 단골 포인트이다.",
+    "examPoints": [
+      "(joining / joined), (ending / ended), (signing / signed) 고르기",
+      "with 뒤 명사가 분사의 의미상 주어임을 이해",
+      "with 부대상황을 절로 바꾸기: as more and more countries join the cause"
+    ],
+    "confusions": [
+      { "title": "with + O + -ing vs 분사구문", "body": "분사구문의 주체는 주절의 주어, with 부대상황의 주체는 with 뒤의 명사." }
+    ],
+    "wrongRight": [
+      { "wrong": "with more and more countries joined the cause", "right": "with more and more countries joining the cause", "why": "나라들이 동참하는 능동 + 목적어(the cause)" },
+      { "wrong": "with more and more people sign up to volunteer", "right": "with more and more people signing up to volunteer", "why": "with 뒤에는 분사" }
+    ],
+    "practice": [
+      { "en": "She listened to the expert with her eyes shining.", "ko": "그녀는 눈을 반짝이며 전문가의 말을 들었다." },
+      { "en": "With more students joining, the club grew quickly.", "ko": "더 많은 학생들이 가입하면서 동아리는 빠르게 성장했다." }
+    ],
+    "checks": [
+      { "id": "g-with-c1", "question": "빈칸에 알맞은 것은? \"They continue to grow in popularity, with more and more people ____ up to volunteer.\"", "options": ["signing", "signed", "sign", "to sign"], "answer": 0, "explanation": "사람들이 신청하는 능동 → signing." }
+    ]
+  },
+  {
+    "id": "g-so-such",
+    "name": "결과와 목적: such ~ that / so ~ that / so that",
+    "keys": ["so-such"],
+    "concept": "such + (a/an) + (형용사) + 명사 + that ~과 so + 형용사/부사 + that ~은 '너무 ~해서 …하다(결과)'이다. so that + S + can/could ~은 '~하도록(목적)'이다. such 뒤에는 명사가, so 뒤에는 형용사·부사가 온다.",
+    "structure": [
+      "such + a + (형용사) + 명사 + that + 결과",
+      "so + 형용사/부사 + that + 결과",
+      "so that + S + can/could + V (목적)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s47", "quote": "It was such a success that the idea soon spread to neighboring countries.", "highlight": ["such a success that"], "ko": "그것은 매우 큰 성공이어서 그 아이디어는 곧 이웃 나라들로 퍼졌다.", "analysis": "such + a + 명사(success) + that (so a success ×)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t32", "quote": "the bias toward white marble sculpture was so firmly established that people's perceptions did not alter", "highlight": ["so firmly established that"], "ko": "흰 대리석 조각상에 대한 편견은 너무 확고하게 자리 잡혀서 사람들의 인식은 바뀌지 않았다", "analysis": "so + 부사(firmly) + that (결과)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t37", "quote": "so that the bare white surface beneath could be seen", "highlight": ["so that", "could be seen"], "ko": "그 아래의 맨 흰 표면이 보일 수 있도록", "analysis": "so that + S + could (목적)" }
+    ],
+    "reason": "리페어 카페의 성공이 확산으로 이어진 결과, 편견이 너무 강해 인식이 바뀌지 않은 결과를 보여 주는 인과 구조이다.",
+    "examPoints": [
+      "(such / so) a success → such",
+      "so firmly established that – 결과",
+      "so that ~ could – 목적 (결과 vs 목적 구별)"
+    ],
+    "confusions": [
+      { "title": "so ~ that vs so that", "body": "so firmly established that(너무 ~해서, 결과) / so that the surface could be seen(~하도록, 목적). so와 that이 붙어 있으면 대개 목적." }
+    ],
+    "wrongRight": [
+      { "wrong": "It was so a success that the idea soon spread.", "right": "It was such a success that the idea soon spread.", "why": "a + 명사 앞에는 such" },
+      { "wrong": "the bias was such firmly established that", "right": "the bias was so firmly established that", "why": "부사 앞에는 so" }
+    ],
+    "practice": [
+      { "en": "The café was so popular that it opened a second branch.", "ko": "그 카페는 너무 인기가 많아서 두 번째 지점을 열었다." },
+      { "en": "Label your products so that buyers can compare them.", "ko": "구매자들이 비교할 수 있도록 제품에 라벨을 붙여라." }
+    ],
+    "checks": [
+      { "id": "g-so-such-c1", "question": "빈칸에 알맞은 것은? \"It was ____ a success that the idea soon spread to neighboring countries.\"", "options": ["such", "so", "very", "too"], "answer": 0, "explanation": "such + a + 명사 + that." }
+    ]
+  },
+  {
+    "id": "g-prep-conj",
+    "name": "전치사 vs 접속사 (due to / although / despite / during / while / as / whereas)",
+    "keys": ["prep-conj"],
+    "concept": "전치사(due to, despite, during, thanks to, like) 뒤에는 명사(구)가, 접속사(because, although, while, as, whereas, when) 뒤에는 주어 + 동사가 온다. 같은 의미라도 뒤의 형태로 구별한다.",
+    "structure": [
+      "이유: due to / thanks to + 명사 ↔ because / as + S + V",
+      "양보: despite + 명사 ↔ although + S + V",
+      "시간: during + 명사 ↔ while / when + S + V",
+      "대조: whereas / while + S + V (~인 반면에)"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s11", "quote": "Due to toxic materials contained in these products, such as lead, e-waste is a serious health and environmental hazard.", "highlight": ["Due to"], "ko": "이 제품들에 들어 있는 납과 같은 유독 물질 때문에, 전자 쓰레기는 심각한 위험 요소이다.", "analysis": "Due to + 명사구 (Because ×)" },
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s02", "quote": "Although it still turns on, the screen is cracked", "highlight": ["Although"], "ko": "여전히 켜지기는 하지만, 화면에 금이 갔다", "analysis": "Although + S + V (Despite ×)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t32", "quote": "Despite the excavation of ancient Greek and Roman artifacts with traces of color", "highlight": ["Despite"], "ko": "색의 흔적이 있는 고대 그리스·로마 유물들의 발굴에도 불구하고", "analysis": "Despite + 명사구 (Although ×)" },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t20", "quote": "more of it came off during the excavation process itself", "highlight": ["during"], "ko": "발굴 과정 그 자체 동안 더 많은 페인트가 떨어져 나갔다", "analysis": "during + 명사 (while ×)" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s34", "quote": "whereas a high number on a green label indicates that the product is easy to repair", "highlight": ["whereas"], "ko": "반면에 초록색 라벨의 높은 숫자는 제품이 수리하기 쉽다는 것을 나타낸다", "analysis": "whereas + S + V (대조)" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t33", "quote": "while those who did were publicly criticized", "highlight": ["while"], "ko": "반면에 그렇게 믿은 사람들은 공개적으로 비판받았다", "analysis": "while + S + V (대조)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s29", "quote": "Thanks to their efforts", "highlight": ["Thanks to"], "ko": "그들의 노력 덕분에", "analysis": "Thanks to + 명사" }
+    ],
+    "reason": "원인·양보·대조 관계가 글의 논리를 이끌기 때문에 다양한 전치사와 접속사가 쓰였다. 뒤의 형태(명사 vs 절)로 고르는 문제가 매우 자주 나온다.",
+    "examPoints": [
+      "(Due to / Because) toxic materials → Due to",
+      "(Although / Despite) it still turns on → Although",
+      "(Despite / Although) the excavation → Despite",
+      "(during / while) the excavation process → during",
+      "whereas = while (대조), as (이유) vs as (~함에 따라)"
+    ],
+    "confusions": [
+      { "title": "as의 여러 뜻", "body": "as she likely would have purchased(~이기 때문에, p.99) / As research has progressed(~함에 따라, p.124) / as a graduate student(~로서, 전치사, p.119)." },
+      { "title": "while의 두 뜻", "body": "시간(~하는 동안)과 대조(~인 반면). p.120 while white marble was ~, p.123 while those who did ~ 는 모두 대조/양보." }
+    ],
+    "wrongRight": [
+      { "wrong": "Because of it still turns on, the screen is cracked.", "right": "Although it still turns on, the screen is cracked.", "why": "뒤에 절 + 양보 의미 → Although" },
+      { "wrong": "Although the excavation of artifacts with traces of color, ...", "right": "Despite the excavation of artifacts with traces of color, ...", "why": "뒤에 명사구 → Despite" },
+      { "wrong": "more of it came off while the excavation process itself", "right": "more of it came off during the excavation process itself", "why": "뒤에 명사구 → during" }
+    ],
+    "practice": [
+      { "en": "Despite the high cost, she decided to repair her laptop.", "ko": "높은 비용에도 불구하고 그녀는 노트북을 수리하기로 했다." },
+      { "en": "Although the cost was high, she decided to repair her laptop.", "ko": "비용이 높았지만 그녀는 노트북을 수리하기로 했다." }
+    ],
+    "checks": [
+      { "id": "g-prep-conj-c1", "question": "빈칸에 알맞은 것은? \"____ the excavation of artifacts with traces of color, people's perceptions did not alter.\"", "options": ["Despite", "Although", "Because", "While"], "answer": 0, "explanation": "뒤에 명사구 + 양보 → Despite." },
+      { "id": "g-prep-conj-c2", "question": "빈칸에 알맞은 것은? \"more of it came off ____ the excavation process itself\"", "options": ["during", "while", "when", "although"], "answer": 0, "explanation": "뒤에 명사구 → 전치사 during." }
+    ]
+  },
+  {
+    "id": "g-agreement",
+    "name": "주어와 동사의 수일치",
+    "keys": ["agreement"],
+    "concept": "동사는 '주어의 핵심 명사'에 수를 맞춘다. 주어 뒤의 전치사구, 분사구, 관계절은 수식어일 뿐이다. 동명사·명사절 주어는 단수, 불가산명사(paint, e-waste, information)도 단수, Both A and B는 복수이다. 'most/much/some of + 명사'는 of 뒤 명사에 맞춘다.",
+    "structure": [
+      "[핵심 명사 + 수식어] + 핵심 명사에 맞는 동사",
+      "동명사 / that절 주어 → 단수",
+      "much of + 불가산 → 단수 / many of, most of + 복수 → 복수",
+      "There + be + 진짜 주어"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s12", "quote": "the amount of e-waste produced each year is increasing", "highlight": ["the amount", "is increasing"], "ko": "매년 생산되는 전자 쓰레기의 양이 증가하고 있다", "analysis": "핵심 the amount(단수) → is" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s17", "quote": "One reason many people dispose of their damaged devices is that", "highlight": ["One reason", "is"], "ko": "많은 사람들이 고장 난 기기를 버리는 한 가지 이유는", "analysis": "핵심 One reason → is (people, devices에 속지 않기)" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s39", "quote": "The impact of the index, however, is likely to spread", "highlight": ["The impact", "is"], "ko": "그러나 그 지수의 영향은 퍼질 가능성이 크다", "analysis": "The impact(단수) → is" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t39", "quote": "the bias about white marble sculptures has been changing", "highlight": ["the bias", "has been changing"], "ko": "흰 대리석 조각상에 대한 편견은 바뀌어 오고 있다", "analysis": "핵심 the bias(단수) → has (sculptures ×)" },
+      { "passageId": "p2", "page": 121, "sentenceId": "p2-t19", "quote": "much of the paint with which these sculptures were originally decorated wore off", "highlight": ["much of the paint"], "ko": "이 조각상들을 원래 장식했던 페인트의 상당 부분이 닳아 없어졌다", "analysis": "much of + 불가산 paint → 단수 취급" },
+      { "passageId": "p2", "page": 119, "sentenceId": "p2-t04", "quote": "There were clear signs of polychromy", "highlight": ["were", "clear signs"], "ko": "다색 채색의 뚜렷한 흔적들이 있었다", "analysis": "There + be + 주어(signs, 복수) → were" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t41", "quote": "The fact that Greek and Roman artists normally decorated their sculptures with vivid colors is now widely acknowledged.", "highlight": ["The fact", "is"], "ko": "그리스·로마 예술가들이 조각상을 선명한 색으로 장식했다는 사실은 이제 널리 인정된다.", "analysis": "The fact(단수) → is" }
+    ],
+    "reason": "본문의 주어는 수식어가 길게 붙은 경우가 많아(the amount of e-waste produced each year, the bias about white marble sculptures) 수일치가 대표적인 함정이 된다.",
+    "examPoints": [
+      "the bias about white marble sculptures (has / have)",
+      "One reason many people dispose of ~ (is / are)",
+      "the practice of preventing consumers ~ (should be prohibited)",
+      "most of which (are) – efforts에 일치",
+      "Both artists and scholars (복수)"
+    ],
+    "confusions": [
+      { "title": "가까운 명사 함정", "body": "동사 바로 앞의 명사(sculptures, devices, products)가 아니라 문장의 핵심 주어를 찾는다. 수식어(전치사구·분사구·관계절)를 괄호로 묶어 보자." }
+    ],
+    "wrongRight": [
+      { "wrong": "the bias about white marble sculptures have been changing", "right": "the bias about white marble sculptures has been changing", "why": "핵심 주어 the bias는 단수" },
+      { "wrong": "One reason many people dispose of their damaged devices are that", "right": "One reason many people dispose of their damaged devices is that", "why": "핵심 주어 One reason은 단수" },
+      { "wrong": "There was clear signs of polychromy.", "right": "There were clear signs of polychromy.", "why": "진짜 주어 signs는 복수" }
+    ],
+    "practice": [
+      { "en": "The number of Repair Cafés is growing.", "ko": "리페어 카페의 수가 늘고 있다." },
+      { "en": "A number of volunteers are working there.", "ko": "많은 자원봉사자들이 그곳에서 일하고 있다." }
+    ],
+    "checks": [
+      { "id": "g-agreement-c1", "question": "빈칸에 알맞은 것은? \"the bias about white marble sculptures ____ been changing\"", "options": ["has", "have", "having", "are"], "answer": 0, "explanation": "핵심 주어 the bias(단수)." },
+      { "id": "g-agreement-c2", "question": "빈칸에 알맞은 것은? \"The impact of the index ____ likely to spread far beyond France.\"", "options": ["is", "are", "be", "being"], "answer": 0, "explanation": "The impact(단수) → is." }
+    ]
+  },
+  {
+    "id": "g-parallel",
+    "name": "병렬 구조와 상관접속사 (not only A but also B / both A and B)",
+    "keys": ["parallel"],
+    "concept": "and, or, but과 상관접속사(not only A but also B, both A and B, either A or B)로 연결되는 A와 B는 같은 문법 형태(명사-명사, 형용사-형용사, to V-to V, -ing - -ing)여야 한다. Both A and B 주어는 복수 취급한다.",
+    "structure": [
+      "not only + 형용사 + but also + 형용사",
+      "both + to V + and + to V",
+      "V-ing ~ and V-ing ~ / (to) V ~ and (to) V ~"
+    ],
+    "refs": [
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t40", "quote": "polychromy was not only present but also common", "highlight": ["not only present", "but also common"], "ko": "다색 채색은 존재했을 뿐 아니라 흔했다", "analysis": "형용사 present와 common 병렬" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t43", "quote": "both to benefit research and to enlighten the public", "highlight": ["both to benefit", "and to enlighten"], "ko": "연구에 도움이 되고 대중을 깨우치기 위해", "analysis": "to부정사 두 개 병렬 (enlightening ×)" },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t26", "quote": "Both artists and scholars began to associate undecorated white marble with ideal beauty.", "highlight": ["Both artists and scholars"], "ko": "예술가와 학자 모두 장식되지 않은 흰 대리석을 이상적인 아름다움과 연관 짓기 시작했다.", "analysis": "Both A and B 주어 → 복수" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s22", "quote": "the right to fix it yourself or bring it to a technician of your choice", "highlight": ["to fix", "bring"], "ko": "그것을 직접 고치거나 당신이 선택한 기술자에게 가져갈 권리", "analysis": "(to) fix와 (to) bring 병렬 (bringing ×)" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s55", "quote": "paying for expensive repairs or throwing away her laptop and buying a new one", "highlight": ["paying", "throwing away", "buying"], "ko": "비싼 수리비를 내거나, 노트북을 버리고 새것을 사는 것", "analysis": "동명사 세 개 병렬 (전치사 to의 목적어)" }
+    ],
+    "reason": "여러 해결책, 여러 선택지, 여러 목적을 나란히 제시하는 글이라 병렬 구조가 반복된다.",
+    "examPoints": [
+      "not only present but also (common / commonly)",
+      "both to benefit ~ and (to enlighten / enlightening)",
+      "paying ~ or throwing ~ and (buying / buy)"
+    ],
+    "confusions": [
+      { "title": "not only A but also B의 수일치", "body": "주어로 쓰이면 B에 수를 맞춘다. Both A and B는 항상 복수." }
+    ],
+    "wrongRight": [
+      { "wrong": "polychromy was not only present but also commonly", "right": "polychromy was not only present but also common", "why": "형용사 present와 같은 형태 → common" },
+      { "wrong": "both to benefit research and enlightening the public", "right": "both to benefit research and to enlighten the public", "why": "to부정사끼리 병렬" }
+    ],
+    "practice": [
+      { "en": "Repair Cafés are not only free but also friendly.", "ko": "리페어 카페는 무료일 뿐 아니라 친근하기도 하다." },
+      { "en": "She wanted both to save money and to protect the environment.", "ko": "그녀는 돈을 아끼고 환경도 보호하고 싶었다." }
+    ],
+    "checks": [
+      { "id": "g-parallel-c1", "question": "빈칸에 알맞은 것은? \"They have created new versions, both to benefit research and ____ the public.\"", "options": ["to enlighten", "enlightening", "enlighten", "enlightened"], "answer": 0, "explanation": "both to V and to V." }
+    ]
+  },
+  {
+    "id": "g-connector",
+    "name": "글의 흐름을 잇는 연결어",
+    "keys": ["connector"],
+    "concept": "연결어는 문장과 문장 사이의 논리 관계(대조, 추가, 결과, 예시, 이유, 대안, 순서)를 알려 준다. 빈칸 연결어 문제는 앞뒤 문장의 관계를 먼저 판단한 뒤 고른다.",
+    "structure": [
+      "대조: however, in reality, instead, whereas",
+      "추가: what is more, furthermore, along with",
+      "결과: as a result, for this reason, that is why, so",
+      "예시: for example, such as / 순서: first, second, third, finally, firstly, secondly",
+      "대안: alternatively / 강조·사실: in fact, even more importantly"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s07", "quote": "In reality, however, it may not be the best thing to do.", "highlight": ["In reality, however"], "ko": "하지만 실제로는 그것이 최선이 아닐 수 있다.", "analysis": "새것을 사는 게 합리적으로 '보인다' ↔ 실제로는 아니다 (대조)" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s20", "quote": "What is more, some products are intentionally designed to be difficult to repair.", "highlight": ["What is more"], "ko": "게다가, 어떤 제품들은 의도적으로 수리하기 어렵게 설계된다.", "analysis": "수리가 어려운 이유를 추가 (추가)" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s38", "quote": "As a result, with fewer electronic and electrical items ending up in its landfills", "highlight": ["As a result"], "ko": "그 결과, 매립지로 가는 제품이 줄면서", "analysis": "두 가지 효과 → 결과" },
+      { "passageId": "p2", "page": 120, "sentenceId": "p2-t11", "quote": "Instead, the white marble was used like a canvas.", "highlight": ["Instead"], "ko": "그 대신, 흰 대리석은 캔버스처럼 사용되었다.", "analysis": "맨 상태로 두지 않았다 → 그 대신 캔버스처럼 사용 (대안·대조)" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s57", "quote": "Alternatively, she could bring her damaged device to the nearest Repair Café", "highlight": ["Alternatively"], "ko": "또는, 그녀는 기기를 가장 가까운 리페어 카페에 가져갈 수도 있을 것이다", "analysis": "부품 주문 외의 다른 선택지 (대안)" },
+      { "passageId": "p1", "page": 98, "sentenceId": "p1-s52", "quote": "Furthermore, they foster a sustainable perspective", "highlight": ["Furthermore"], "ko": "게다가, 그것들은 지속 가능한 관점을 길러 준다", "analysis": "수명 연장 + 지속 가능한 관점 (추가)" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t39", "quote": "However, since the 1980s", "highlight": ["However"], "ko": "하지만, 1980년대 이후로", "analysis": "20세기까지 지속된 오해 ↔ 1980년대 이후의 변화 (반전)" }
+    ],
+    "reason": "두 글 모두 '문제 → 해결', '오해 → 반전'의 구조라 연결어가 흐름을 결정한다. 문단 순서 배열과 문장 삽입 문제의 결정적 단서이다.",
+    "examPoints": [
+      "However(대조) vs Furthermore(추가) vs As a result(결과) 빈칸",
+      "For this reason, For these reasons 앞 내용 = 이유",
+      "Firstly / Secondly, First ~ Finally 순서 단서로 배열",
+      "Instead, Alternatively의 의미 차이"
+    ],
+    "confusions": [
+      { "title": "Instead vs Alternatively", "body": "Instead: 앞의 것이 아니라 그 대신(부정 후 대체). Alternatively: 앞의 것 말고 또 다른 선택지로(둘 다 가능)." }
+    ],
+    "wrongRight": [
+      { "wrong": "However, some products are intentionally designed to be difficult to repair.", "right": "What is more, some products are intentionally designed to be difficult to repair.", "why": "수리가 어려운 이유를 하나 더 추가하는 흐름" }
+    ],
+    "practice": [
+      { "en": "The repair was expensive. Furthermore, it took two weeks.", "ko": "수리는 비쌌다. 게다가 2주나 걸렸다." },
+      { "en": "You can buy a new one. Alternatively, you can fix the old one.", "ko": "새것을 살 수 있다. 또는 옛것을 고칠 수도 있다." }
+    ],
+    "checks": [
+      { "id": "g-connector-c1", "question": "빈칸에 알맞은 것은? \"(앞: 페인트가 닳고 떨어져 나갔다.) ____, when these ancient statues were taken out of the ground, their surfaces were plain white marble.\"", "options": ["As a result", "However", "For example", "Alternatively"], "answer": 0, "explanation": "원인(페인트 소실) → 결과(흰 표면)." }
+    ]
+  },
+  {
+    "id": "g-pronoun",
+    "name": "대명사·재귀대명사·지시어와 관사·단복수",
+    "keys": ["pronoun", "article-number"],
+    "concept": "대명사는 앞의 명사와 수·성을 일치시킨다(단수 사물 it/its, 복수 they/their). one은 같은 종류의 다른 것(a new one), 재귀대명사는 주어 자신(재귀 용법) 또는 강조(강조 용법)를 나타낸다. 숫자 뒤의 million·hundred는 -s를 붙이지 않지만, millions of / hundreds of는 막연한 큰 수를 나타낸다. information, evidence는 셀 수 없는 명사이다.",
+    "structure": [
+      "단수 → it/its, 복수 → they/their/them",
+      "one: 같은 종류의 불특정한 하나 / it: 바로 그것",
+      "재귀대명사: 주어 = 목적어 (ask ourselves), 강조 (herself, itself, themselves)",
+      "숫자 + million (57.4 million) / millions of + 복수명사"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 93, "sentenceId": "p1-s06", "quote": "getting rid of the old one and purchasing a new one", "highlight": ["the old one", "a new one"], "ko": "오래된 것을 처분하고 새것을 구입하는 것", "analysis": "one = laptop (같은 종류)" },
+      { "passageId": "p1", "page": 97, "sentenceId": "p1-s40", "quote": "any company that wants to sell its appliances on the French market will need to label its products", "highlight": ["its", "its"], "ko": "기기를 판매하고 싶은 어떤 회사든 제품에 라벨을 붙여야 할 것이다", "analysis": "any company(단수) → its (their ×)" },
+      { "passageId": "p1", "page": 99, "sentenceId": "p1-s56", "quote": "replace them herself", "highlight": ["them", "herself"], "ko": "그것들을 직접 교체하다", "analysis": "them = the necessary parts, herself = 강조(직접)" },
+      { "passageId": "p2", "page": 125, "sentenceId": "p2-t49", "quote": "pause to ask ourselves", "highlight": ["ourselves"], "ko": "잠시 멈추고 스스로에게 묻다", "analysis": "주어 we = 목적어 → 재귀 용법" },
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s13", "quote": "a total of 57.4 million metric tons of e-waste", "highlight": ["57.4 million"], "ko": "총 5,740만 메트릭톤의 전자 쓰레기", "analysis": "숫자 + million (millions ×)" },
+      { "passageId": "p2", "page": 124, "sentenceId": "p2-t44", "quote": "millions of museum visitors", "highlight": ["millions of"], "ko": "수백만 명의 박물관 관람객", "analysis": "막연한 수 → millions of + 복수명사" },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t25", "quote": "the artists' admiration for white marble", "highlight": ["the artists'"], "ko": "흰 대리석에 대한 예술가들의 감탄", "analysis": "-s로 끝나는 복수명사의 소유격 → s'" }
+    ],
+    "reason": "지시어가 가리키는 대상을 찾는 문제는 독해의 핵심이다. 특히 this, these, it, they, that이 앞 문장의 어떤 내용을 받는지 정확히 알아야 흐름 문제를 풀 수 있다.",
+    "examPoints": [
+      "any company → its / Repair Cafés → they",
+      "57.4 million (O) / hundreds of years, millions of visitors (O)",
+      "information, evidence, e-waste 불가산 (-s ×, a ×)",
+      "지시어(do so, that, this, these problems)가 가리키는 내용"
+    ],
+    "confusions": [
+      { "title": "one vs it", "body": "I lost my laptop, so I bought a new one.(같은 종류의 다른 것) / I dropped my laptop and damaged it.(바로 그 노트북)." }
+    ],
+    "wrongRight": [
+      { "wrong": "any company that wants to sell their appliances", "right": "any company that wants to sell its appliances", "why": "any company는 단수" },
+      { "wrong": "a total of 57.4 millions metric tons", "right": "a total of 57.4 million metric tons", "why": "숫자 뒤 million은 단수형" }
+    ],
+    "practice": [
+      { "en": "My phone broke, so I fixed it myself.", "ko": "내 휴대폰이 고장 나서 내가 직접 고쳤다." },
+      { "en": "Millions of devices are thrown away every year.", "ko": "매년 수백만 대의 기기가 버려진다." }
+    ],
+    "checks": [
+      { "id": "g-pronoun-c1", "question": "빈칸에 알맞은 것은? \"any company that wants to sell ____ appliances on the French market\"", "options": ["its", "their", "it's", "theirs"], "answer": 0, "explanation": "any company는 단수 → its." }
+    ]
+  },
+  {
+    "id": "g-idiom",
+    "name": "핵심 숙어와 동사 어법",
+    "keys": ["idiom", "vocab"],
+    "concept": "본문 숙어는 전치사·부사까지 한 덩어리로 외워야 한다. 특히 전치사가 바뀌면 의미가 달라지거나 틀린 표현이 되므로, '동사 + 전치사' 짝을 정확히 기억하자.",
+    "structure": [
+      "contribute to / refer to / lead to (to는 전치사)",
+      "dispose of / get rid of / take into account",
+      "associate A with B / transform A into B / regard A as B",
+      "result in / end up in / date back / wear off / come off / dig up"
+    ],
+    "refs": [
+      { "passageId": "p1", "page": 94, "sentenceId": "p1-s10", "quote": "The term refers to discarded electronic devices and electrical appliances.", "highlight": ["refers to"], "ko": "이 용어는 버려진 전자 기기와 전기 기구를 가리킨다.", "analysis": "refer to: ~을 가리키다" },
+      { "passageId": "p1", "page": 95, "sentenceId": "p1-s17", "quote": "many people dispose of their damaged devices", "highlight": ["dispose of"], "ko": "많은 사람들이 고장 난 기기를 버린다", "analysis": "dispose of: ~을 버리다 (of 필수)" },
+      { "passageId": "p1", "page": 96, "sentenceId": "p1-s33", "quote": "The index takes into account several elements", "highlight": ["takes into account"], "ko": "이 지수는 여러 요소를 고려한다", "analysis": "take O into account → 목적어가 길어 take into account O" },
+      { "passageId": "p2", "page": 122, "sentenceId": "p2-t26", "quote": "associate undecorated white marble with ideal beauty", "highlight": ["associate", "with"], "ko": "장식되지 않은 흰 대리석을 이상적인 아름다움과 연관 짓다", "analysis": "associate A with B" },
+      { "passageId": "p2", "page": 125, "sentenceId": "p2-t47", "quote": "transform our eyes into objective tools", "highlight": ["transform", "into"], "ko": "우리의 눈을 객관적인 도구로 바꾸다", "analysis": "transform A into B" },
+      { "passageId": "p2", "page": 123, "sentenceId": "p2-t34", "quote": "were regarded as inferior works", "highlight": ["were regarded as"], "ko": "열등한 작품으로 여겨졌다", "analysis": "regard A as B의 수동태" }
+    ],
+    "reason": "숙어는 빈칸·어휘 문제에서 전치사 하나만 바꿔 출제하기 좋다. 영영풀이 단어와 함께 본문의 핵심 의미를 전달한다.",
+    "examPoints": [
+      "contribute (to), refer (to), dispose (of), associate A (with) B, transform A (into) B, regard A (as) B",
+      "lead to / result in (to, in 구별)",
+      "end up in / date back / wear off – 자동사 숙어"
+    ],
+    "confusions": [
+      { "title": "lead to vs result in vs result from", "body": "A lead to B = A result in B (A가 B를 초래) / B result from A (B가 A에서 비롯)." }
+    ],
+    "wrongRight": [
+      { "wrong": "many people dispose their damaged devices", "right": "many people dispose of their damaged devices", "why": "dispose는 of와 함께" },
+      { "wrong": "associate undecorated white marble to ideal beauty", "right": "associate undecorated white marble with ideal beauty", "why": "associate A with B" }
+    ],
+    "practice": [
+      { "en": "Many people associate summer with the beach.", "ko": "많은 사람들은 여름을 해변과 연관 짓는다." },
+      { "en": "Small habits can lead to big changes.", "ko": "작은 습관이 큰 변화로 이어질 수 있다." }
+    ],
+    "checks": [
+      { "id": "g-idiom-c1", "question": "빈칸에 알맞은 것은? \"Both artists and scholars began to associate undecorated white marble ____ ideal beauty.\"", "options": ["with", "to", "as", "into"], "answer": 0, "explanation": "associate A with B." },
+      { "id": "g-idiom-c2", "question": "빈칸에 알맞은 것은? \"we need to transform our eyes ____ objective tools\"", "options": ["into", "with", "as", "for"], "answer": 0, "explanation": "transform A into B." }
+    ]
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "id": "v-alarming",
+    "word": "alarming",
+    "pos": "형용사",
+    "meaningKo": "걱정스러운, 놀라운",
+    "definition": "capable of causing worry",
+    "definitionKo": "걱정을 일으킬 수 있는",
+    "keyExpressions": [
+      { "en": "capable of", "ko": "~할 수 있는 (capable of + 명사/동명사)" },
+      { "en": "causing worry", "ko": "걱정을 일으키는 것" }
+    ],
+    "memoryTip": "alarm(경보)이 울리면 걱정이 생긴다 → '걱정을 일으킬 수 있는'. -ing 형용사이므로 '걱정을 주는' 쪽(사물·상황)을 꾸민다. 'capable of + -ing'를 함께 외우자.",
+    "example": { "en": "The number of discarded phones is rising at an alarming rate.", "ko": "버려지는 휴대폰의 수가 걱정스러운 속도로 증가하고 있다." },
+    "related": { "passageId": "p1", "page": 94, "note": "is increasing at an alarming rate (걱정스러운 속도로 증가하고 있다)" },
+    "confusables": ["alarmed", "astonished", "widespread"]
+  },
+  {
+    "id": "v-astonished",
+    "word": "astonished",
+    "pos": "형용사",
+    "meaningKo": "깜짝 놀란",
+    "definition": "very surprised by something",
+    "definitionKo": "어떤 것에 의해 매우 놀란",
+    "keyExpressions": [
+      { "en": "very surprised", "ko": "매우 놀란" },
+      { "en": "by something", "ko": "어떤 것에 의해" }
+    ],
+    "memoryTip": "-ed 형용사 → 사람이 '놀란' 감정을 느끼는 것. surprised보다 강한 'very surprised'. be astonished to see(~을 보고 깜짝 놀라다) 형태로 본문에 나온다.",
+    "example": { "en": "The visitors were astonished to see the painted statue.", "ko": "방문객들은 채색된 조각상을 보고 깜짝 놀랐다." },
+    "related": { "passageId": "p2", "page": 119, "note": "he was astonished to see something that he had not expected" },
+    "confusables": ["astonishing", "alarming", "anticipate"]
+  },
+  {
+    "id": "v-vivid",
+    "word": "vivid",
+    "pos": "형용사",
+    "meaningKo": "(색이) 선명한, 생생한",
+    "definition": "very bright, clear, and full of color",
+    "definitionKo": "매우 밝고, 선명하며, 색이 풍부한",
+    "keyExpressions": [
+      { "en": "very bright", "ko": "매우 밝은" },
+      { "en": "clear", "ko": "선명한, 뚜렷한" },
+      { "en": "full of color", "ko": "색으로 가득한, 색채가 풍부한" }
+    ],
+    "memoryTip": "세 가지 특징(bright, clear, full of color)이 나란히 놓인 병렬 구조로 기억하자. 본문에서는 조각상을 장식한 vivid pigments / vivid colors로 등장한다.",
+    "example": { "en": "The replica was painted in vivid red and blue.", "ko": "그 복제품은 선명한 빨간색과 파란색으로 칠해져 있었다." },
+    "related": { "passageId": "p2", "page": 120, "note": "Vivid pigments could be applied ... / decorated their sculptures with vivid colors (p.124)" },
+    "confusables": ["valid", "visible", "widespread"]
+  },
+  {
+    "id": "v-misconception",
+    "word": "misconception",
+    "pos": "명사",
+    "meaningKo": "오해, 잘못된 생각",
+    "definition": "a belief or idea that is not correct",
+    "definitionKo": "옳지 않은 믿음이나 생각",
+    "keyExpressions": [
+      { "en": "a belief or idea", "ko": "믿음이나 생각" },
+      { "en": "that is not correct", "ko": "옳지 않은 (주격 관계대명사절)" }
+    ],
+    "memoryTip": "mis-(잘못) + conception(생각, 개념) → 잘못된 생각. 영영풀이의 'that is not correct'는 a belief or idea를 꾸미는 주격 관계대명사절이다.",
+    "example": { "en": "It is a common misconception that ancient statues were always white.", "ko": "고대 조각상이 항상 흰색이었다는 것은 흔한 오해이다." },
+    "related": { "passageId": "p2", "page": 121, "note": "this misconception about ancient art / the misconception that formed during the Renaissance (p.123)" },
+    "confusables": ["misunderstanding", "objective", "index"]
+  },
+  {
+    "id": "v-neighboring",
+    "word": "neighboring",
+    "pos": "형용사",
+    "meaningKo": "이웃한, 인접한",
+    "definition": "near or next to something or someone",
+    "definitionKo": "어떤 것이나 어떤 사람의 근처에 있거나 바로 옆에 있는",
+    "keyExpressions": [
+      { "en": "near or next to", "ko": "~의 근처에 또는 바로 옆에" },
+      { "en": "something or someone", "ko": "어떤 것이나 어떤 사람" }
+    ],
+    "memoryTip": "neighbor(이웃) + -ing → 이웃해 있는. 본문: 리페어 카페가 성공해서 그 아이디어가 neighboring countries(이웃 나라들)로 퍼졌다.",
+    "example": { "en": "The idea quickly spread to neighboring towns.", "ko": "그 아이디어는 이웃 마을들로 빠르게 퍼졌다." },
+    "related": { "passageId": "p1", "page": 98, "note": "the idea soon spread to neighboring countries" },
+    "confusables": ["widespread", "inferior", "nearest"]
+  },
+  {
+    "id": "v-inferior",
+    "word": "inferior",
+    "pos": "형용사",
+    "meaningKo": "열등한, (질이) 낮은",
+    "definition": "of lower quality or value than something else",
+    "definitionKo": "다른 어떤 것보다 질이나 가치가 더 낮은",
+    "keyExpressions": [
+      { "en": "of lower quality or value", "ko": "더 낮은 질이나 가치의 (of + 추상명사 = 형용사 역할)" },
+      { "en": "than something else", "ko": "다른 어떤 것보다" }
+    ],
+    "memoryTip": "inferior는 비교의 의미를 이미 가지고 있어 than이 아니라 to를 쓴다(inferior to ~). 영영풀이의 lower ... than과 비교해서 기억! 본문: 채색 조각상은 inferior works로 여겨졌다.",
+    "example": { "en": "Painted sculptures were once regarded as inferior to white ones.", "ko": "채색된 조각상은 한때 흰 조각상보다 열등하다고 여겨졌다." },
+    "related": { "passageId": "p2", "page": 123, "note": "were regarded as inferior works created by immature artists" },
+    "confusables": ["superior", "interior", "objective"]
+  },
+  {
+    "id": "v-anticipate",
+    "word": "anticipate",
+    "pos": "동사",
+    "meaningKo": "예상하다, 기대하다",
+    "definition": "to expect something to happen in the future",
+    "definitionKo": "어떤 일이 미래에 일어날 것이라고 예상하다",
+    "keyExpressions": [
+      { "en": "to expect something to happen", "ko": "어떤 일이 일어날 것을 예상하다 (expect + O + to V)" },
+      { "en": "in the future", "ko": "미래에" }
+    ],
+    "memoryTip": "anti-(앞서, ante-) + cip(잡다) → 미리 잡아 두다 → 예상하다. anticipate 뒤에는 동명사가 온다: anticipate seeing (본문 p.97).",
+    "example": { "en": "We anticipate seeing more people sign up to volunteer.", "ko": "우리는 더 많은 사람들이 자원봉사를 신청하는 것을 보게 될 것이라고 예상한다." },
+    "related": { "passageId": "p1", "page": 97, "note": "we can anticipate seeing more countries ... following France's innovative lead" },
+    "confusables": ["participate", "investigate", "hesitate"]
+  },
+  {
+    "id": "v-reinforce",
+    "word": "reinforce",
+    "pos": "동사",
+    "meaningKo": "강화하다",
+    "definition": "to make something stronger or more effective",
+    "definitionKo": "어떤 것을 더 강하게 또는 더 효과적으로 만들다",
+    "keyExpressions": [
+      { "en": "to make something stronger", "ko": "어떤 것을 더 강하게 만들다 (make + O + 형용사 비교급)" },
+      { "en": "more effective", "ko": "더 효과적인" }
+    ],
+    "memoryTip": "re-(다시) + in + force(힘) → 다시 힘을 넣다 → 강화하다. 본문: 아폴로 벨베데레의 발견이 흰 대리석에 대한 감탄을 reinforced(강화했다).",
+    "example": { "en": "The new evidence reinforced their belief.", "ko": "새로운 증거는 그들의 믿음을 강화했다." },
+    "related": { "passageId": "p2", "page": 122, "note": "This discovery reinforced the artists' admiration for white marble." },
+    "confusables": ["enforce", "contribute", "anticipate"]
+  },
+  {
+    "id": "v-sufficient",
+    "word": "sufficient",
+    "pos": "형용사",
+    "meaningKo": "충분한",
+    "definition": "as much as is needed for a particular purpose",
+    "definitionKo": "특정한 목적을 위해 필요한 만큼의",
+    "keyExpressions": [
+      { "en": "as much as is needed", "ko": "필요한 만큼 (as much as 구문)" },
+      { "en": "for a particular purpose", "ko": "특정한 목적을 위해" }
+    ],
+    "memoryTip": "enough와 같은 의미. 'as much as is needed'에서 as ~ as 비교 구조를 확인하자. 본문: Brinkmann 부부는 sufficient evidence(충분한 증거)를 모았다.",
+    "example": { "en": "They have gathered sufficient evidence to change people's minds.", "ko": "그들은 사람들의 생각을 바꿀 충분한 증거를 모았다." },
+    "related": { "passageId": "p2", "page": 124, "note": "have gathered sufficient evidence of the colorful past of many sculptures" },
+    "confusables": ["efficient", "significant", "practical"]
+  },
+  {
+    "id": "v-contribute",
+    "word": "contribute",
+    "pos": "동사",
+    "meaningKo": "(~의) 한 원인이 되다, 기여하다",
+    "definition": "to play a part in causing something to happen",
+    "definitionKo": "어떤 일이 일어나도록 하는 데 한 역할을 하다",
+    "keyExpressions": [
+      { "en": "to play a part in", "ko": "~에서 한 역할을 하다" },
+      { "en": "causing something to happen", "ko": "어떤 일이 일어나게 하는 것 (cause + O + to V)" }
+    ],
+    "memoryTip": "contribute to + 명사: ~의 원인이 되다/~에 기여하다. 좋은 일뿐 아니라 나쁜 결과에도 쓴다. 본문: 노트북을 버리면 전자 쓰레기 문제에 contributing to(일조하게) 된다.",
+    "example": { "en": "Throwing away old devices contributes to the e-waste problem.", "ko": "오래된 기기를 버리는 것은 전자 쓰레기 문제의 한 원인이 된다." },
+    "related": { "passageId": "p1", "page": 93, "note": "she will be contributing to a serious problem: e-waste" },
+    "confusables": ["distribute", "attribute", "reinforce"]
+  },
+  {
+    "id": "v-whereas",
+    "word": "whereas",
+    "pos": "접속사",
+    "meaningKo": "~인 반면에",
+    "definition": "used to show a contrast between two facts or ideas",
+    "definitionKo": "두 가지 사실이나 생각 사이의 대조를 나타내기 위해 사용되는",
+    "keyExpressions": [
+      { "en": "used to show a contrast", "ko": "대조를 나타내기 위해 사용되는 (be used to V)" },
+      { "en": "between two facts or ideas", "ko": "두 사실이나 생각 사이의" }
+    ],
+    "memoryTip": "whereas = while(대조). 접속사이므로 뒤에 주어+동사가 온다. 본문 p.96: 빨간 라벨의 낮은 숫자 ↔ 초록 라벨의 높은 숫자를 대조.",
+    "example": { "en": "Some devices are easy to fix, whereas others are almost impossible to repair.", "ko": "어떤 기기는 고치기 쉬운 반면에, 다른 기기는 수리하는 것이 거의 불가능하다." },
+    "related": { "passageId": "p1", "page": 96, "note": "A low number on a bright red label means ..., whereas a high number on a green label indicates ..." },
+    "confusables": ["whether", "although", "however"]
+  },
+  {
+    "id": "v-practical",
+    "word": "practical",
+    "pos": "형용사",
+    "meaningKo": "실용적인, 실질적인",
+    "definition": "concerned with actual use rather than ideas or theories",
+    "definitionKo": "생각이나 이론보다는 실제 사용과 관련된",
+    "keyExpressions": [
+      { "en": "concerned with actual use", "ko": "실제 사용과 관련된 (be concerned with)" },
+      { "en": "rather than ideas or theories", "ko": "생각이나 이론보다는 (A rather than B)" }
+    ],
+    "memoryTip": "practice(실행, 실천)에서 온 말 → 이론(theory)이 아닌 실제(actual use)에 관한. 본문: 전 세계의 practical approaches(실질적인 접근법)를 살펴보자.",
+    "example": { "en": "Repair Cafés offer a practical way to reduce e-waste.", "ko": "리페어 카페는 전자 쓰레기를 줄이는 실용적인 방법을 제공한다." },
+    "related": { "passageId": "p1", "page": 94, "note": "Let's take a look at some practical approaches from around the world." },
+    "confusables": ["particular", "objective", "theoretical"]
+  },
+  {
+    "id": "v-objective",
+    "word": "objective",
+    "pos": "형용사",
+    "meaningKo": "객관적인",
+    "definition": "based on facts rather than personal feelings or opinions",
+    "definitionKo": "개인적인 감정이나 의견보다는 사실에 근거한",
+    "keyExpressions": [
+      { "en": "based on facts", "ko": "사실에 근거한 (be based on)" },
+      { "en": "rather than personal feelings or opinions", "ko": "개인적인 감정이나 의견보다는" }
+    ],
+    "memoryTip": "objective(객관적인) ↔ subjective(주관적인). practical과 마찬가지로 'A rather than B' 구조의 영영풀이. 본문 p.125: 눈을 objective tools(객관적인 도구)로 바꿔야 한다.",
+    "example": { "en": "Scientists try to make objective judgments based on evidence.", "ko": "과학자들은 증거에 근거한 객관적인 판단을 하려고 노력한다." },
+    "related": { "passageId": "p2", "page": 125, "note": "we need to transform our eyes into objective tools" },
+    "confusables": ["subjective", "practical", "obvious"]
+  },
+  {
+    "id": "v-investigate",
+    "word": "investigate",
+    "pos": "동사",
+    "meaningKo": "조사하다, 연구하다",
+    "definition": "to examine something carefully in order to discover the truth",
+    "definitionKo": "진실을 발견하기 위해 어떤 것을 주의 깊게 살펴보다",
+    "keyExpressions": [
+      { "en": "to examine something carefully", "ko": "어떤 것을 주의 깊게 살펴보다" },
+      { "en": "in order to discover the truth", "ko": "진실을 발견하기 위해 (in order to V: 목적)" }
+    ],
+    "memoryTip": "in-(안으로) + vestig(발자국) → 발자국을 따라 들어가며 살피다. 본문 p.120: Brinkmann은 더 많은 조각상을 examining하며 자신의 발견을 investigate했다(영영풀이의 examine과 연결!).",
+    "example": { "en": "He decided to investigate the marks on the statue.", "ko": "그는 조각상에 있는 자국을 조사하기로 결심했다." },
+    "related": { "passageId": "p2", "page": 120, "note": "he decided to investigate his findings further by examining more ancient statues" },
+    "confusables": ["invest", "anticipate", "hesitate"]
+  },
+  {
+    "id": "v-widespread",
+    "word": "widespread",
+    "pos": "형용사",
+    "meaningKo": "널리 퍼진, 광범위한",
+    "definition": "existing or happening in many places or among many people",
+    "definitionKo": "많은 장소에서 또는 많은 사람들 사이에서 존재하거나 일어나는",
+    "keyExpressions": [
+      { "en": "existing or happening", "ko": "존재하거나 일어나는" },
+      { "en": "in many places", "ko": "많은 장소에서" },
+      { "en": "among many people", "ko": "많은 사람들 사이에서" }
+    ],
+    "memoryTip": "wide(넓게) + spread(퍼진) → 널리 퍼진. 본문 p.125: widespread misconceptions(널리 퍼진 오해들)를 극복해야 한다. neighboring(바로 옆의)과 혼동 주의.",
+    "example": { "en": "The belief that ancient statues were white was widespread.", "ko": "고대 조각상이 흰색이었다는 믿음은 널리 퍼져 있었다." },
+    "related": { "passageId": "p2", "page": 125, "note": "in order to overcome widespread misconceptions" },
+    "confusables": ["neighboring", "alarming", "sufficient"]
+  },
+  {
+    "id": "v-index",
+    "word": "index",
+    "pos": "명사",
+    "meaningKo": "지수, 지표",
+    "definition": "a number or measure that shows the level or condition of something",
+    "definitionKo": "어떤 것의 수준이나 상태를 보여 주는 수치나 척도",
+    "keyExpressions": [
+      { "en": "a number or measure", "ko": "수치나 척도" },
+      { "en": "that shows the level or condition", "ko": "수준이나 상태를 보여 주는 (주격 관계대명사절)" }
+    ],
+    "memoryTip": "책의 '색인'이 아니라 시험에서는 '지수, 지표'의 뜻! 본문의 repairability index(수리 가능성 지수)는 0~10점의 숫자로 제품의 수리 용이성(level)을 보여 준다.",
+    "example": { "en": "The repairability index shows how easily a product can be repaired.", "ko": "수리 가능성 지수는 제품이 얼마나 쉽게 수리될 수 있는지를 보여 준다." },
+    "related": { "passageId": "p1", "page": 96, "note": "include a \"repairability index\" on five categories of electronic devices" },
+    "confusables": ["indicate", "measure", "misconception"]
+  },
+  {
+    "id": "v-hesitate",
+    "word": "hesitate",
+    "pos": "동사",
+    "meaningKo": "망설이다, 주저하다",
+    "definition": "to pause before doing or saying something because you are uncertain",
+    "definitionKo": "확신이 없어서 무언가를 하거나 말하기 전에 멈칫하다",
+    "keyExpressions": [
+      { "en": "to pause before doing or saying something", "ko": "무언가를 하거나 말하기 전에 멈추다 (before + 동명사)" },
+      { "en": "because you are uncertain", "ko": "확신이 없기 때문에" }
+    ],
+    "memoryTip": "hesitate + to V: ~하기를 망설이다. 본문 p.93: Liz는 노트북을 고치는 것을 망설이고 있다(is hesitating to do so) — 수리비가 비싸고 오래 걸릴 수 있어서 uncertain하기 때문.",
+    "example": { "en": "She is hesitating to have her laptop repaired.", "ko": "그녀는 노트북을 수리 맡기는 것을 망설이고 있다." },
+    "related": { "passageId": "p1", "page": 93, "note": "She can have it repaired, but she is hesitating to do so." },
+    "confusables": ["anticipate", "investigate", "heritage"]
+  },
+  {
+    "id": "v-disassemble",
+    "word": "disassemble",
+    "pos": "동사",
+    "meaningKo": "분해하다",
+    "definition": "to take apart something, especially a piece of machinery or equipment",
+    "definitionKo": "어떤 것, 특히 기계나 장비를 분해하다",
+    "keyExpressions": [
+      { "en": "to take apart something", "ko": "어떤 것을 분해하다 (take apart)" },
+      { "en": "especially a piece of machinery or equipment", "ko": "특히 기계나 장비 한 대를 (machinery, equipment는 셀 수 없는 명사 → a piece of)" }
+    ],
+    "memoryTip": "dis-(반대) + assemble(조립하다) → 조립의 반대 → 분해하다. 본문 p.95: 기기가 분해하기 어려울 수 있다(difficult to disassemble). p.96에서는 the ease of disassembly(분해의 용이성)로 명사형이 나온다.",
+    "example": { "en": "Some smartphones are very difficult to disassemble.", "ko": "어떤 스마트폰은 분해하기가 매우 어렵다." },
+    "related": { "passageId": "p1", "page": 95, "note": "a device may be difficult to disassemble" },
+    "confusables": ["assemble", "dispose", "discard"]
+  }
+]

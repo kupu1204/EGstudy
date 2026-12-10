@@ -1,0 +1,614 @@
+[
+  { "id": "c-p1-s01", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s01", "source": "passage", "targets": [
+    { "id": "t1", "text": "damaging", "kind": "grammar", "grammar": "participle-clause", "base": "damage", "distractors": ["damaged", "damages", "to damage"], "explanation": "결과의 분사구문(= and she seriously damaged it). 주어 Liz가 노트북을 '손상시키는' 능동이고 뒤에 목적어 it이 있으므로 현재분사.", "difficulty": 2 },
+    { "id": "t2", "text": "On her way to", "kind": "idiom", "grammar": "idiom", "distractors": ["In her way to", "On her way for", "By her way to"], "explanation": "on one's way to ~: ~로 가는 길에.", "difficulty": 1 },
+    { "id": "t3", "text": "accidentally", "kind": "vocab", "grammar": "vocab", "distractors": ["intentionally", "carefully", "proudly"], "explanation": "실수로 떨어뜨린 상황 → accidentally(실수로, 우연히).", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s02", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s02", "source": "passage", "targets": [
+    { "id": "t1", "text": "Although", "kind": "connector", "grammar": "prep-conj", "answers": ["Though", "Even though"], "distractors": ["Despite", "Because of", "In spite of"], "explanation": "뒤에 주어 + 동사(it still turns on)가 오고 양보의 의미 → 접속사 Although. Despite/In spite of는 전치사.", "difficulty": 1 },
+    { "id": "t2", "text": "cracked", "kind": "grammar", "grammar": "participle", "base": "crack", "distractors": ["cracking", "crack", "cracks"], "explanation": "화면이 금이 '간' 상태 → 과거분사가 보어로 쓰였다.", "difficulty": 2 },
+    { "id": "t3", "text": "are not working", "kind": "grammar", "grammar": "agreement", "distractors": ["is not working", "does not working", "not working"], "explanation": "주어 some keys(복수) → are not working.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s03", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s03", "source": "passage", "targets": [
+    { "id": "t1", "text": "repaired", "kind": "grammar", "grammar": "causative", "base": "repair", "distractors": ["repair", "repairing", "to repair"], "explanation": "have + O + p.p.: 노트북(it)이 '수리되는' 것이므로 과거분사.", "difficulty": 2 },
+    { "id": "t2", "text": "to do", "kind": "grammar", "grammar": "infinitive", "distractors": ["doing", "do", "done"], "explanation": "hesitate + to V: ~하기를 망설이다. do so = have it repaired.", "difficulty": 1 },
+    { "id": "t3", "text": "but", "kind": "connector", "grammar": "connector", "distractors": ["so", "because", "or"], "explanation": "수리할 수 있다 ↔ 망설이고 있다: 대조 → but.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s06", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s06", "source": "passage", "targets": [
+    { "id": "t1", "text": "getting rid of", "kind": "idiom", "grammar": "idiom", "distractors": ["getting rid off", "get rid of", "getting rid"], "explanation": "get rid of: ~을 없애다. 주어 자리이고 purchasing과 병렬 → 동명사 getting.", "difficulty": 2 },
+    { "id": "t2", "text": "purchasing", "kind": "grammar", "grammar": "parallel", "base": "purchase", "distractors": ["purchase", "purchased", "to purchase"], "explanation": "getting rid of ~ and purchasing ~: 동명사 주어 두 개의 병렬.", "difficulty": 2 },
+    { "id": "t3", "text": "like", "kind": "preposition", "grammar": "preposition", "distractors": ["as", "to", "alike"], "explanation": "seem like + 명사: ~처럼 보이다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s07", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s07", "source": "passage", "targets": [
+    { "id": "t1", "text": "however", "kind": "connector", "grammar": "connector", "distractors": ["therefore", "for example", "furthermore"], "explanation": "새것을 사는 게 합리적으로 보인다 ↔ 실제로는 최선이 아니다: 대조.", "difficulty": 1 },
+    { "id": "t2", "text": "to do", "kind": "grammar", "grammar": "infinitive", "distractors": ["doing", "do", "done"], "explanation": "the best thing을 꾸미는 형용사적 용법의 to부정사.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s08", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "p1-s08", "source": "passage", "targets": [
+    { "id": "t1", "text": "throws", "kind": "grammar", "grammar": "tense", "base": "throw", "distractors": ["will throw", "throw", "threw"], "explanation": "조건 부사절에서는 미래 대신 현재시제, 주어 Liz(3인칭 단수) → throws.", "difficulty": 2 },
+    { "id": "t2", "text": "will be contributing", "kind": "grammar", "grammar": "progressive", "distractors": ["will be contributed", "has contributed", "would contributing"], "explanation": "미래진행형 will be -ing. contribute to는 능동으로 쓴다.", "difficulty": 2 },
+    { "id": "t3", "text": "to", "kind": "preposition", "grammar": "idiom", "distractors": ["for", "with", "on"], "explanation": "contribute to: ~의 한 원인이 되다, ~에 일조하다.", "difficulty": 1 },
+    { "id": "t4", "text": "in", "kind": "preposition", "grammar": "preposition", "distractors": ["at", "on", "to"], "explanation": "throw ~ in the trash: ~을 쓰레기통에 버리다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s10", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s10", "source": "passage", "targets": [
+    { "id": "t1", "text": "refers to", "kind": "idiom", "grammar": "idiom", "distractors": ["refers", "refer to", "refers for"], "explanation": "refer to: ~을 가리키다. 주어 The term(단수) → refers.", "difficulty": 1 },
+    { "id": "t2", "text": "discarded", "kind": "grammar", "grammar": "participle", "base": "discard", "distractors": ["discarding", "discard", "discards"], "explanation": "기기가 '버려진' 것 → 명사 앞 과거분사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s11", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s11", "source": "passage", "targets": [
+    { "id": "t1", "text": "Due to", "kind": "connector", "grammar": "prep-conj", "answers": ["Because of", "Owing to"], "distractors": ["Because", "Although", "Since"], "explanation": "뒤에 명사구(toxic materials ~)가 오므로 전치사(구) Due to. Because/Although/Since는 접속사.", "difficulty": 1 },
+    { "id": "t2", "text": "contained", "kind": "grammar", "grammar": "participle", "base": "contain", "distractors": ["containing", "contains", "contain"], "explanation": "유독 물질이 제품에 '포함된' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t3", "text": "such as", "kind": "connector", "grammar": "connector", "distractors": ["such that", "as such", "so as"], "explanation": "such as + 예시: ~와 같은.", "difficulty": 1 },
+    { "id": "t4", "text": "hazard", "kind": "vocab", "grammar": "vocab", "distractors": ["benefit", "solution", "resource"], "explanation": "유독 물질 때문에 → 건강·환경상의 위험(hazard).", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s12", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s12", "source": "passage", "targets": [
+    { "id": "t1", "text": "To make matters worse", "kind": "idiom", "grammar": "connector", "distractors": ["Fortunately", "For example", "In contrast"], "explanation": "위험하다(나쁜 점) + 양이 급증한다(더 나쁜 점) → 설상가상으로.", "difficulty": 2 },
+    { "id": "t2", "text": "produced", "kind": "grammar", "grammar": "participle", "base": "produce", "distractors": ["producing", "produces", "produce"], "explanation": "전자 쓰레기가 '생산되는' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t3", "text": "is increasing", "kind": "grammar", "grammar": "agreement", "distractors": ["are increasing", "is increased", "have increased"], "explanation": "주어 핵심 the amount(단수) → is. increase는 '증가하다'의 자동사로 능동.", "difficulty": 2 },
+    { "id": "t4", "text": "alarming", "kind": "grammar", "grammar": "emotion-participle", "base": "alarm", "distractors": ["alarmed", "alarm", "alarms"], "explanation": "속도가 걱정을 '일으키는' 것 → 현재분사 alarming (영영풀이: capable of causing worry).", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s13", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s13", "source": "passage", "targets": [
+    { "id": "t1", "text": "was generated", "kind": "grammar", "grammar": "passive", "base": "generate", "distractors": ["generated", "was generating", "has generated"], "explanation": "전자 쓰레기는 '발생되는' 대상 + 2021년(과거) → was generated.", "difficulty": 2 },
+    { "id": "t2", "text": "which", "kind": "grammar", "grammar": "relative-nonrestrictive", "distractors": ["that", "what", "it"], "explanation": "콤마 뒤 계속적 용법, 앞 절 전체를 받는다 → which (that 불가).", "difficulty": 2 },
+    { "id": "t3", "text": "when", "kind": "grammar", "grammar": "relative-adverb", "answers": ["in which"], "distractors": ["which", "what", "where"], "explanation": "시간 선행사 the year + 완전한 절 → 관계부사 when.", "difficulty": 2 },
+    { "id": "t4", "text": "million", "kind": "grammar", "grammar": "article-number", "distractors": ["millions", "millions of", "million of"], "explanation": "숫자 + million: -s를 붙이지 않는다.", "difficulty": 2 },
+    { "id": "t5", "text": "was first collected", "kind": "grammar", "grammar": "passive", "distractors": ["was first collecting", "first collected", "has first collected"], "explanation": "데이터는 '수집되는' 대상 → 수동태.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s14", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s14", "source": "passage", "targets": [
+    { "id": "t1", "text": "will have doubled", "kind": "grammar", "grammar": "perfect", "base": "double", "distractors": ["had doubled", "has doubled", "will have been doubled"], "explanation": "by 2030(미래 시점)까지 완료될 일 → 미래완료 will have p.p.", "difficulty": 3 },
+    { "id": "t2", "text": "generated", "kind": "grammar", "grammar": "participle", "base": "generate", "distractors": ["generating", "generates", "generate"], "explanation": "전자 쓰레기가 '발생되는' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t3", "text": "by", "kind": "preposition", "grammar": "perfect", "distractors": ["until", "since", "for"], "explanation": "완료의 기한 '~까지' → by. until은 상태의 지속.", "difficulty": 2 },
+    { "id": "t4", "text": "that", "kind": "grammar", "grammar": "that-clause", "distractors": ["what", "which", "whether"], "explanation": "predict의 목적어인 명사절 + 뒤가 완전한 절 → 접속사 that.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s15", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "p1-s15", "source": "passage", "targets": [
+    { "id": "t1", "text": "are being made", "kind": "grammar", "grammar": "passive-progressive", "base": "make", "distractors": ["are making", "are being making", "have making"], "explanation": "노력은 '이루어지는' 대상 + 진행 중 → be being p.p.", "difficulty": 3 },
+    { "id": "t2", "text": "which", "kind": "grammar", "grammar": "relative-nonrestrictive", "distractors": ["them", "that", "what"], "explanation": "most of which = and most of them. 두 절을 이어야 하므로 대명사 them은 불가.", "difficulty": 3 },
+    { "id": "t3", "text": "are focused on", "kind": "grammar", "grammar": "agreement", "distractors": ["is focused on", "are focused at", "is focusing on"], "explanation": "which = efforts(복수) → are. be focused on: ~에 초점이 맞춰지다.", "difficulty": 3 },
+    { "id": "t4", "text": "making", "kind": "grammar", "grammar": "gerund", "base": "make", "distractors": ["make", "to make", "made"], "explanation": "전치사 on 뒤 → 동명사.", "difficulty": 2 },
+    { "id": "t5", "text": "easier", "kind": "grammar", "grammar": "causative", "base": "easy", "distractors": ["more easily", "easily", "ease"], "explanation": "make + O + 형용사(비교급) + to V. 목적격 보어로 부사 불가.", "difficulty": 2 },
+    { "id": "t6", "text": "address", "kind": "vocab", "grammar": "vocab", "distractors": ["ignore", "cause", "increase"], "explanation": "address a problem: 문제를 다루다/해결하려 하다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s17", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "p1-s17", "source": "passage", "targets": [
+    { "id": "t1", "text": "dispose of", "kind": "idiom", "grammar": "idiom", "distractors": ["dispose", "dispose to", "dispose with"], "explanation": "dispose of: ~을 버리다, 처리하다 (of 필수).", "difficulty": 2 },
+    { "id": "t2", "text": "is", "kind": "grammar", "grammar": "agreement", "distractors": ["are", "being", "be"], "explanation": "주어 핵심 One reason(단수) → is. (many people, devices는 수식어)", "difficulty": 2 },
+    { "id": "t3", "text": "that", "kind": "grammar", "grammar": "that-clause", "distractors": ["what", "which", "because"], "explanation": "보어 역할의 명사절 + 뒤가 완전한 절 → that. (The reason is because ~는 어법상 피한다)", "difficulty": 2 },
+    { "id": "t4", "text": "too", "kind": "grammar", "grammar": "infinitive", "distractors": ["so", "very", "enough"], "explanation": "too + 형용사 + to V: 너무 ~해서 …할 수 없다.", "difficulty": 1 },
+    { "id": "t5", "text": "damaged", "kind": "grammar", "grammar": "participle", "base": "damage", "distractors": ["damaging", "damage", "damages"], "explanation": "기기가 '손상된' 것 → 과거분사.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s18", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "p1-s18", "source": "passage", "targets": [
+    { "id": "t1", "text": "be brought", "kind": "grammar", "grammar": "mandative", "base": "bring", "answers": ["should be brought"], "distractors": ["is brought", "brings", "was brought"], "explanation": "require that + S + (should) 동사원형. 기기는 '가져와지는' 대상 → (should) be brought.", "difficulty": 3 },
+    { "id": "t2", "text": "to disassemble", "kind": "grammar", "grammar": "infinitive", "distractors": ["disassembling", "to disassemble it", "disassembled"], "explanation": "난이형용사 difficult + to V. 주어가 to V의 목적어이므로 it을 다시 쓰지 않는다.", "difficulty": 2 },
+    { "id": "t3", "text": "to be fixed", "kind": "grammar", "grammar": "infinitive", "distractors": ["fixing", "fixed", "to fixing"], "explanation": "목적의 to부정사, 기기가 '고쳐지는' 것 → 수동형 to be fixed.", "difficulty": 3 },
+    { "id": "t4", "text": "For example", "kind": "connector", "grammar": "connector", "distractors": ["However", "As a result", "Instead"], "explanation": "수리가 어려운 이유의 구체적 예시 → For example.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s19", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "p1-s19", "source": "passage", "targets": [
+    { "id": "t1", "text": "to take", "kind": "grammar", "grammar": "object-complement", "base": "take", "distractors": ["take", "taking", "taken"], "explanation": "allow + O + to V.", "difficulty": 1 },
+    { "id": "t2", "text": "allow", "kind": "vocab", "grammar": "object-complement", "distractors": ["let", "make", "have"], "explanation": "뒤에 O + to V(to take)가 오므로 allow. let/make/have는 O + 동사원형.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s20", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "p1-s20", "source": "passage", "targets": [
+    { "id": "t1", "text": "What is more", "kind": "connector", "grammar": "connector", "answers": ["Furthermore", "Moreover", "In addition"], "distractors": ["However", "In contrast", "Instead"], "explanation": "수리가 어려운 이유를 하나 더 추가 → What is more(게다가).", "difficulty": 2 },
+    { "id": "t2", "text": "are intentionally designed", "kind": "grammar", "grammar": "passive", "distractors": ["intentionally design", "are intentionally designing", "is intentionally designed"], "explanation": "제품은 '설계되는' 대상, 주어 some products(복수) → are designed.", "difficulty": 2 },
+    { "id": "t3", "text": "to be", "kind": "grammar", "grammar": "infinitive", "distractors": ["being", "to being", "be"], "explanation": "be designed to V: ~하도록 설계되다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s21", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "p1-s21", "source": "passage", "targets": [
+    { "id": "t1", "text": "It", "kind": "grammar", "grammar": "dummy-it", "distractors": ["That", "This", "What"], "explanation": "가주어 It, 진주어는 to be unable ~.", "difficulty": 2 },
+    { "id": "t2", "text": "for", "occurrence": 1, "kind": "preposition", "grammar": "dummy-it", "distractors": ["of", "to", "by"], "explanation": "to부정사의 의미상 주어 → for + 목적격 (common은 성격 형용사가 아님).", "difficulty": 2 },
+    { "id": "t3", "text": "how to fix", "kind": "grammar", "grammar": "infinitive", "distractors": ["how fixing", "how fix", "how to fixing"], "explanation": "의문사 + to V: ~하는 방법.", "difficulty": 1 },
+    { "id": "t4", "text": "needed", "kind": "grammar", "grammar": "participle", "base": "need", "distractors": ["needing", "needs", "need"], "explanation": "부품이 '필요로 되는' 것 → 과거분사 후치 수식.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s22", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s22", "source": "passage", "targets": [
+    { "id": "t1", "text": "promoting", "kind": "grammar", "grammar": "gerund", "base": "promote", "distractors": ["promote", "promoted", "to promote"], "explanation": "by + 동명사: ~함으로써.", "difficulty": 1 },
+    { "id": "t2", "text": "that states", "kind": "grammar", "grammar": "relative", "distractors": ["what states", "that state", "who states"], "explanation": "선행사 legislation(사물, 불가산 단수) → that states.", "difficulty": 2 },
+    { "id": "t3", "text": "bring", "kind": "grammar", "grammar": "parallel", "distractors": ["bringing", "brings", "brought"], "explanation": "the right to fix ~ or (to) bring ~: to부정사 병렬.", "difficulty": 2 },
+    { "id": "t4", "text": "is trying", "kind": "grammar", "grammar": "progressive", "distractors": ["are trying", "is tried", "trying"], "explanation": "주어 The right-to-repair movement(단수) + 현재 진행 중 → is trying.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s23", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s23", "source": "passage", "targets": [
+    { "id": "t1", "text": "To protect", "kind": "grammar", "grammar": "infinitive", "answers": ["In order to protect"], "distractors": ["Protected", "Protect", "For protecting"], "explanation": "목적의 to부정사: ~하기 위해.", "difficulty": 1 },
+    { "id": "t2", "text": "demands", "kind": "grammar", "grammar": "agreement", "base": "demand", "distractors": ["demand", "demanding", "are demanded"], "explanation": "주어 the right-to-repair movement(단수) → demands.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s24", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s24", "source": "passage", "targets": [
+    { "id": "t1", "text": "available", "kind": "grammar", "grammar": "causative", "distractors": ["availably", "availability", "to availably"], "explanation": "make + O + 형용사(목적격 보어). 부사는 보어가 될 수 없다.", "difficulty": 2 },
+    { "id": "t2", "text": "information", "kind": "grammar", "grammar": "article-number", "distractors": ["informations", "an information", "a information"], "explanation": "information은 셀 수 없는 명사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s25", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s25", "source": "passage", "targets": [
+    { "id": "t1", "text": "required", "kind": "grammar", "grammar": "participle", "base": "require", "distractors": ["requiring", "requires", "require"], "explanation": "부품과 도구가 '요구되는' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t2", "text": "including", "kind": "preposition", "grammar": "preposition", "distractors": ["included", "include", "includes"], "explanation": "including + 명사: ~을 포함하여 (전치사).", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s26", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s26", "source": "passage", "targets": [
+    { "id": "t1", "text": "preventing", "kind": "grammar", "grammar": "gerund", "base": "prevent", "distractors": ["prevent", "prevented", "to prevent"], "explanation": "전치사 of 뒤 → 동명사.", "difficulty": 2 },
+    { "id": "t2", "text": "from", "kind": "preposition", "grammar": "idiom", "distractors": ["to", "of", "for"], "explanation": "prevent A from -ing: A가 ~하는 것을 막다.", "difficulty": 1 },
+    { "id": "t3", "text": "installing", "kind": "grammar", "grammar": "gerund", "base": "install", "distractors": ["install", "installed", "to install"], "explanation": "전치사 from 뒤 → 동명사.", "difficulty": 1 },
+    { "id": "t4", "text": "should be prohibited", "kind": "grammar", "grammar": "passive-modal", "base": "prohibit", "distractors": ["should prohibit", "should be prohibiting", "should prohibited"], "explanation": "관행(the practice)은 '금지되는' 대상 → 조동사 + be + p.p.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s27", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s27", "source": "passage", "targets": [
+    { "id": "t1", "text": "design", "kind": "grammar", "grammar": "mandative", "answers": ["should design"], "distractors": ["designs", "designed", "designing"], "explanation": "demand that + S + (should) 동사원형.", "difficulty": 3 },
+    { "id": "t2", "text": "that makes", "kind": "grammar", "grammar": "relative", "distractors": ["that make", "what makes", "where makes"], "explanation": "선행사 a way(단수) + 주격 관계대명사 → that makes.", "difficulty": 2 },
+    { "id": "t3", "text": "as easy as possible", "kind": "grammar", "grammar": "comparison", "distractors": ["as easily as possible", "as easy as possibly", "so easy as possible"], "explanation": "make + O(repairs) + 형용사 → as easy as possible(가능한 한 쉽게).", "difficulty": 3 }
+  ] },
+  { "id": "c-p1-s28", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s28", "source": "passage", "targets": [
+    { "id": "t1", "text": "are accomplished", "kind": "grammar", "grammar": "tense", "base": "accomplish", "distractors": ["will be accomplished", "accomplish", "are accomplishing"], "explanation": "조건 부사절은 현재시제 + 목표는 '달성되는' 대상 → are accomplished.", "difficulty": 3 },
+    { "id": "t2", "text": "far", "kind": "grammar", "grammar": "comparison", "answers": ["much", "even", "still", "a lot"], "distractors": ["very", "so", "too"], "explanation": "비교급 강조는 far/much/even/still. very는 불가.", "difficulty": 2 },
+    { "id": "t3", "text": "less", "kind": "grammar", "grammar": "comparison", "distractors": ["fewer", "little", "few"], "explanation": "e-waste는 셀 수 없는 명사 → less (+ 비교급).", "difficulty": 2 },
+    { "id": "t4", "text": "will be generated", "kind": "grammar", "grammar": "passive", "distractors": ["will generate", "will be generating", "has generated"], "explanation": "전자 쓰레기는 '발생되는' 대상 → will be generated.", "difficulty": 2 },
+    { "id": "t5", "text": "say", "kind": "grammar", "grammar": "agreement", "distractors": ["says", "saying", "is saying"], "explanation": "주어 Advocates(복수) → say.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s29", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s29", "source": "passage", "targets": [
+    { "id": "t1", "text": "Thanks to", "kind": "connector", "grammar": "prep-conj", "answers": ["Because of", "Due to", "Owing to"], "distractors": ["Thanks for", "Because", "Although"], "explanation": "뒤에 명사구(their efforts) → 전치사구 Thanks to(~ 덕분에).", "difficulty": 1 },
+    { "id": "t2", "text": "have begun", "kind": "grammar", "grammar": "perfect", "base": "begin", "distractors": ["have began", "has begun", "have beginning"], "explanation": "현재완료 have + p.p.(begun). 주어 more than 40 states(복수) → have.", "difficulty": 2 },
+    { "id": "t3", "text": "working", "kind": "grammar", "grammar": "gerund", "answers": ["to work"], "distractors": ["work", "worked", "works"], "explanation": "begin은 동명사·to부정사 모두 목적어로 가능.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s30", "passageId": "p1", "page": 95, "paragraphId": "p1-d", "sentenceId": "p1-s30", "source": "passage", "targets": [
+    { "id": "t1", "text": "joining", "kind": "grammar", "grammar": "with-participle", "base": "join", "distractors": ["joined", "join", "to join"], "explanation": "with + O + -ing: 나라들이 '동참하는' 능동 + 목적어 the cause → 현재분사.", "difficulty": 2 },
+    { "id": "t2", "text": "growing", "kind": "grammar", "grammar": "participle", "base": "grow", "distractors": ["grown", "grow", "grew"], "explanation": "영향력이 '커지고 있는' 진행·능동 → 현재분사.", "difficulty": 2 },
+    { "id": "t3", "text": "more and more", "kind": "grammar", "grammar": "comparison", "distractors": ["most and most", "many and many", "more or more"], "explanation": "비교급 and 비교급: 점점 더 ~한.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s31", "passageId": "p1", "page": 96, "paragraphId": "p1-e", "sentenceId": "p1-s31", "source": "passage", "targets": [
+    { "id": "t1", "text": "include", "kind": "grammar", "grammar": "mandative", "answers": ["should include"], "distractors": ["includes", "included", "including"], "explanation": "require that + S + (should) 동사원형. 주어 every manufacturer가 단수여도 include.", "difficulty": 3 },
+    { "id": "t2", "text": "requires", "kind": "grammar", "grammar": "agreement", "distractors": ["require", "requiring", "are required"], "explanation": "주격 관계대명사 that의 선행사 a bill(단수) → requires.", "difficulty": 2 },
+    { "id": "t3", "text": "In", "kind": "preposition", "grammar": "preposition", "distractors": ["On", "At", "Since"], "explanation": "In + 월 + 연도 (특정 날짜가 아니면 in).", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s32", "passageId": "p1", "page": 96, "paragraphId": "p1-e", "sentenceId": "p1-s32", "source": "passage", "targets": [
+    { "id": "t1", "text": "Using", "kind": "grammar", "grammar": "participle-clause", "base": "use", "distractors": ["Used", "Uses", "To be used"], "explanation": "주절의 주어 the index가 점수를 '사용하는' 능동 → 분사구문 Using.", "difficulty": 2 },
+    { "id": "t2", "text": "ranging", "kind": "grammar", "grammar": "participle", "base": "range", "distractors": ["ranged", "ranges", "range"], "explanation": "range는 자동사(범위가 ~에 이르다) → 현재분사 후치 수식.", "difficulty": 3 },
+    { "id": "t3", "text": "see", "kind": "grammar", "grammar": "causative", "distractors": ["to see", "seeing", "seen"], "explanation": "let + O + 동사원형.", "difficulty": 2 },
+    { "id": "t4", "text": "how easily the product can be repaired", "kind": "grammar", "grammar": "indirect-question", "distractors": ["how easily can the product be repaired", "how easy the product can be repaired", "how easily the product can repair"], "explanation": "간접의문문: 의문사(how easily) + 주어 + 동사. 수리 '되는' 것이므로 can be repaired.", "difficulty": 3 },
+    { "id": "t5", "text": "purchase", "kind": "grammar", "grammar": "tense", "distractors": ["will purchase", "purchased", "purchases"], "explanation": "시간 부사절 before + 현재시제, 주어 they(복수) → purchase.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s33", "passageId": "p1", "page": 96, "paragraphId": "p1-e", "sentenceId": "p1-s33", "source": "passage", "targets": [
+    { "id": "t1", "text": "takes into account", "kind": "idiom", "grammar": "idiom", "distractors": ["takes account into", "takes into accounts", "takes in account"], "explanation": "take into account: ~을 고려하다 (목적어가 길어 뒤로 이동).", "difficulty": 2 },
+    { "id": "t2", "text": "including", "kind": "preposition", "grammar": "preposition", "distractors": ["included", "includes", "include"], "explanation": "including + 명사 A, B, and C: ~을 포함하여.", "difficulty": 2 },
+    { "id": "t3", "text": "disassembly", "kind": "vocab", "grammar": "vocab", "distractors": ["disassemble", "disassembled", "disassembling"], "explanation": "the ease of + 명사 → disassemble의 명사형 disassembly.", "difficulty": 3 }
+  ] },
+  { "id": "c-p1-s34", "passageId": "p1", "page": 96, "paragraphId": "p1-e", "sentenceId": "p1-s34", "source": "passage", "targets": [
+    { "id": "t1", "text": "means", "kind": "grammar", "grammar": "agreement", "distractors": ["mean", "meaning", "are meant"], "explanation": "주어 A low number(단수) → means.", "difficulty": 2 },
+    { "id": "t2", "text": "repairing", "kind": "grammar", "grammar": "gerund", "base": "repair", "distractors": ["repair", "repaired", "to repairing"], "explanation": "that절의 주어 자리 → 동명사(단수 취급 → will be).", "difficulty": 2 },
+    { "id": "t3", "text": "whereas", "kind": "connector", "grammar": "prep-conj", "answers": ["while"], "distractors": ["despite", "because of", "so that"], "explanation": "빨간 라벨(낮은 숫자) ↔ 초록 라벨(높은 숫자): 대조의 접속사 whereas.", "difficulty": 2 },
+    { "id": "t4", "text": "indicates", "kind": "grammar", "grammar": "agreement", "distractors": ["indicate", "indicating", "are indicated"], "explanation": "주어 a high number(단수) → indicates.", "difficulty": 2 },
+    { "id": "t5", "text": "easy", "kind": "grammar", "grammar": "infinitive", "distractors": ["easily", "ease", "easier than"], "explanation": "be + 형용사(easy) + to V: 수리하기 쉽다. be동사 보어 자리에 부사 불가.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s35", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s35", "source": "passage", "targets": [
+    { "id": "t1", "text": "was designed", "kind": "grammar", "grammar": "passive", "base": "design", "distractors": ["designed", "was designing", "has designed"], "explanation": "지수는 '고안되는' 대상 → was designed.", "difficulty": 1 },
+    { "id": "t2", "text": "to have", "kind": "grammar", "grammar": "infinitive", "distractors": ["having", "to having", "have"], "explanation": "be designed to V: ~하도록 고안되다.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s36", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s36", "source": "passage", "targets": [
+    { "id": "t1", "text": "to make", "kind": "grammar", "grammar": "object-complement", "base": "make", "distractors": ["make", "making", "made"], "explanation": "allow + O + to V.", "difficulty": 1 },
+    { "id": "t2", "text": "informed", "kind": "grammar", "grammar": "participle", "base": "inform", "distractors": ["informing", "inform", "information"], "explanation": "informed decisions: 정보에 입각한(충분히 알고 내리는) 결정 – 과거분사형 형용사.", "difficulty": 2 },
+    { "id": "t3", "text": "purchasing", "kind": "grammar", "grammar": "participle-clause", "base": "purchase", "distractors": ["purchased", "purchase", "to purchase"], "explanation": "접속사 when을 남긴 분사구문(= when they purchase). 소비자가 '구매하는' 능동.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s37", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s37", "source": "passage", "targets": [
+    { "id": "t1", "text": "to make", "kind": "grammar", "grammar": "object-complement", "base": "make", "distractors": ["make", "making", "made"], "explanation": "encourage + O + to V.", "difficulty": 1 },
+    { "id": "t2", "text": "easier", "kind": "grammar", "grammar": "causative", "base": "easy", "distractors": ["more easily", "easily", "ease"], "explanation": "make + O + 형용사(비교급) + to V. 보어 자리에 부사 불가.", "difficulty": 2 },
+    { "id": "t3", "text": "encourages", "kind": "vocab", "grammar": "object-complement", "distractors": ["lets", "makes", "has"], "explanation": "뒤에 O + to V(to make)가 오므로 encourages. let/make/have는 O + 동사원형.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s38", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s38", "source": "passage", "targets": [
+    { "id": "t1", "text": "As a result", "kind": "connector", "grammar": "connector", "distractors": ["However", "For example", "In contrast"], "explanation": "두 가지 긍정적 효과 → 그 결과(As a result).", "difficulty": 1 },
+    { "id": "t2", "text": "fewer", "kind": "grammar", "grammar": "comparison", "distractors": ["less", "little", "much"], "explanation": "items는 셀 수 있는 복수명사 → fewer.", "difficulty": 2 },
+    { "id": "t3", "text": "ending up", "kind": "grammar", "grammar": "with-participle", "distractors": ["ended up", "end up", "to end up"], "explanation": "with + O + -ing. end up은 자동사 → 현재분사.", "difficulty": 2 },
+    { "id": "t4", "text": "to make", "kind": "grammar", "grammar": "infinitive", "distractors": ["making", "make", "made"], "explanation": "expect + to V.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s39", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s39", "source": "passage", "targets": [
+    { "id": "t1", "text": "is", "kind": "grammar", "grammar": "agreement", "distractors": ["are", "be", "being"], "explanation": "주어 핵심 The impact(단수) → is.", "difficulty": 2 },
+    { "id": "t2", "text": "far", "kind": "grammar", "grammar": "comparison", "answers": ["well"], "distractors": ["very", "so", "too"], "explanation": "far beyond: 훨씬 넘어서 (far가 전치사구를 강조).", "difficulty": 2 },
+    { "id": "t3", "text": "however", "kind": "connector", "grammar": "connector", "distractors": ["therefore", "for example", "as a result"], "explanation": "프랑스 안의 효과 ↔ 프랑스 밖으로의 확산: 전환·대조 however.", "difficulty": 2 },
+    { "id": "t4", "text": "to spread", "kind": "grammar", "grammar": "infinitive", "distractors": ["spreading", "spread", "spreads"], "explanation": "be likely to V: ~할 것 같다.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s40", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s40", "source": "passage", "targets": [
+    { "id": "t1", "text": "that wants", "kind": "grammar", "grammar": "relative", "distractors": ["that want", "what wants", "who want"], "explanation": "선행사 any company(단수) → that wants.", "difficulty": 2 },
+    { "id": "t2", "text": "its", "occurrence": 1, "kind": "grammar", "grammar": "pronoun", "distractors": ["their", "it's", "theirs"], "explanation": "any company(단수)를 받는 소유격 → its.", "difficulty": 2 },
+    { "id": "t3", "text": "according to", "kind": "idiom", "grammar": "idiom", "distractors": ["according", "accorded to", "accordance to"], "explanation": "according to: ~에 따라.", "difficulty": 1 },
+    { "id": "t4", "text": "will need", "kind": "grammar", "grammar": "agreement", "distractors": ["needing", "need to", "needs being"], "explanation": "주어 any company that ~ market의 본동사 → will need. 관계절 안의 wants와 구별.", "difficulty": 3 }
+  ] },
+  { "id": "c-p1-s41", "passageId": "p1", "page": 97, "paragraphId": "p1-f", "sentenceId": "p1-s41", "source": "passage", "targets": [
+    { "id": "t1", "text": "seeing", "kind": "grammar", "grammar": "gerund", "base": "see", "distractors": ["to see", "see", "seen"], "explanation": "anticipate + 동명사.", "difficulty": 2 },
+    { "id": "t2", "text": "following", "kind": "grammar", "grammar": "participle", "base": "follow", "answers": ["follow"], "distractors": ["followed", "to follow", "follows"], "explanation": "지각동사 see + O + -ing/동사원형: 나라들이 '따르는' 능동.", "difficulty": 2 },
+    { "id": "t3", "text": "is", "kind": "grammar", "grammar": "tense", "distractors": ["will be", "were", "being"], "explanation": "조건 부사절 + 주절 can → 현재시제 is.", "difficulty": 2 },
+    { "id": "t4", "text": "anticipate", "kind": "vocab", "grammar": "vocab", "distractors": ["hesitate", "investigate", "disassemble"], "explanation": "anticipate: to expect something to happen in the future (예상하다).", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s42", "passageId": "p1", "page": 98, "paragraphId": "p1-g", "sentenceId": "p1-s42", "source": "passage", "targets": [
+    { "id": "t1", "text": "are given", "kind": "grammar", "grammar": "passive", "base": "give", "distractors": ["give", "are giving", "gave"], "explanation": "4형식 give A B의 수동태: 소비자가 도구를 '받는다' → are given + O.", "difficulty": 3 },
+    { "id": "t2", "text": "occurs", "kind": "grammar", "grammar": "agreement", "distractors": ["occur", "occurring", "is occurred"], "explanation": "선행사 the damage(불가산, 단수) → occurs. occur는 자동사라 수동태 불가.", "difficulty": 3 },
+    { "id": "t3", "text": "themselves", "kind": "grammar", "grammar": "pronoun", "distractors": ["them", "themself", "theirselves"], "explanation": "by oneself: 스스로. 주어 they → themselves.", "difficulty": 1 },
+    { "id": "t4", "text": "along with", "kind": "idiom", "grammar": "idiom", "distractors": ["along to", "along of", "alone with"], "explanation": "along with: ~와 함께.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s43", "passageId": "p1", "page": 98, "paragraphId": "p1-g", "sentenceId": "p1-s43", "source": "passage", "targets": [
+    { "id": "t1", "text": "why", "kind": "grammar", "grammar": "relative-adverb", "distractors": ["because", "what", "which"], "explanation": "앞 문장(스스로 수리 가능) = 원인, 카페 시작 = 결과 → That is why.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s44", "passageId": "p1", "page": 98, "paragraphId": "p1-g", "sentenceId": "p1-s44", "source": "passage", "targets": [
+    { "id": "t1", "text": "where", "kind": "grammar", "grammar": "relative-adverb", "answers": ["in which", "at which"], "distractors": ["which", "what", "who"], "explanation": "장소 선행사 + 완전한 절(people can gather together) → where.", "difficulty": 2 },
+    { "id": "t2", "text": "fix", "kind": "grammar", "grammar": "parallel", "distractors": ["fixing", "fixed", "fixes"], "explanation": "can gather ~ and (can) fix ~: 동사원형 병렬.", "difficulty": 2 },
+    { "id": "t3", "text": "broken", "kind": "grammar", "grammar": "participle", "base": "break", "distractors": ["breaking", "broke", "break"], "explanation": "기기가 '고장 난(부서진)' 상태 → 과거분사 broken.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s45", "passageId": "p1", "page": 98, "paragraphId": "p1-g", "sentenceId": "p1-s45", "source": "passage", "targets": [
+    { "id": "t1", "text": "are staffed", "kind": "grammar", "grammar": "passive", "distractors": ["staff", "are staffing", "is staffed"], "explanation": "be staffed by: ~가 직원으로 일하다(수동). 주어 The cafés(복수) → are.", "difficulty": 2 },
+    { "id": "t2", "text": "who", "kind": "grammar", "grammar": "relative", "answers": ["that"], "distractors": ["which", "what", "whose"], "explanation": "선행사 volunteer experts(사람) + 주격 → who.", "difficulty": 1 },
+    { "id": "t3", "text": "how to fix", "kind": "grammar", "grammar": "infinitive", "distractors": ["how fixing", "how fix", "how to fixing"], "explanation": "teach + 사람 + how to V.", "difficulty": 1 },
+    { "id": "t4", "text": "teach", "kind": "grammar", "grammar": "parallel", "distractors": ["teaching", "teaches", "taught"], "explanation": "who can give ~ and (can) teach ~: 동사원형 병렬.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s46", "passageId": "p1", "page": 98, "paragraphId": "p1-h", "sentenceId": "p1-s46", "source": "passage", "targets": [
+    { "id": "t1", "text": "was opened", "kind": "grammar", "grammar": "passive", "distractors": ["has been opened", "was opening", "is opened"], "explanation": "2009년(명확한 과거) → 과거 수동태 was opened (현재완료 ×).", "difficulty": 2 },
+    { "id": "t2", "text": "in", "occurrence": 3, "kind": "preposition", "grammar": "preposition", "distractors": ["on", "at", "since"], "explanation": "in + 연도.", "difficulty": 1 },
+    { "id": "t3", "text": "of", "kind": "preposition", "grammar": "preposition", "distractors": ["in", "for", "from"], "explanation": "the city of Amsterdam: 동격의 of (암스테르담이라는 도시).", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s47", "passageId": "p1", "page": 98, "paragraphId": "p1-h", "sentenceId": "p1-s47", "source": "passage", "targets": [
+    { "id": "t1", "text": "such", "kind": "grammar", "grammar": "so-such", "distractors": ["so", "very", "too"], "explanation": "such + a + 명사 + that: 매우 ~해서 …하다.", "difficulty": 2 },
+    { "id": "t2", "text": "that", "kind": "grammar", "grammar": "so-such", "distractors": ["which", "as", "what"], "explanation": "such ~ that + 결과.", "difficulty": 1 },
+    { "id": "t3", "text": "spread", "kind": "grammar", "grammar": "tense", "base": "spread", "distractors": ["spreaded", "has spread", "spreads"], "explanation": "과거의 일(was such a success) → 과거형 spread (spread-spread-spread).", "difficulty": 2 },
+    { "id": "t4", "text": "neighboring", "kind": "vocab", "grammar": "vocab", "distractors": ["inferior", "objective", "alarming"], "explanation": "neighboring: near or next to something or someone (이웃한).", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s49", "passageId": "p1", "page": 98, "paragraphId": "p1-h", "sentenceId": "p1-s49", "source": "passage", "targets": [
+    { "id": "t1", "text": "preventing", "kind": "grammar", "grammar": "gerund", "base": "prevent", "distractors": ["prevent", "prevented", "to prevent"], "explanation": "전치사구 Along with 뒤 → 동명사.", "difficulty": 2 },
+    { "id": "t2", "text": "becoming", "kind": "grammar", "grammar": "gerund", "base": "become", "distractors": ["become", "to become", "became"], "explanation": "prevent A from -ing.", "difficulty": 1 },
+    { "id": "t3", "text": "to share", "kind": "grammar", "grammar": "object-complement", "base": "share", "distractors": ["share", "sharing", "shared"], "explanation": "encourage + O + to V.", "difficulty": 1 },
+    { "id": "t4", "text": "invaluable", "kind": "vocab", "grammar": "vocab", "distractors": ["worthless", "useless", "unimportant"], "explanation": "invaluable = 매우 귀중한 (가치 없는 ×). 공유를 장려하는 기술이므로 긍정적 의미.", "difficulty": 3 }
+  ] },
+  { "id": "c-p1-s50", "passageId": "p1", "page": 98, "paragraphId": "p1-h", "sentenceId": "p1-s50", "source": "passage", "targets": [
+    { "id": "t1", "text": "signing", "kind": "grammar", "grammar": "with-participle", "base": "sign", "distractors": ["signed", "sign", "to sign"], "explanation": "with + O + -ing: 사람들이 '신청하는' 능동.", "difficulty": 2 },
+    { "id": "t2", "text": "to grow", "kind": "grammar", "grammar": "infinitive", "answers": ["growing"], "distractors": ["grow", "grown", "grew"], "explanation": "continue + to V / -ing.", "difficulty": 1 },
+    { "id": "t3", "text": "to volunteer", "kind": "grammar", "grammar": "infinitive", "distractors": ["volunteering", "volunteer", "volunteered"], "explanation": "sign up to V: ~하기로 신청하다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s51", "passageId": "p1", "page": 98, "paragraphId": "p1-i", "sentenceId": "p1-s51", "source": "passage", "targets": [
+    { "id": "t1", "text": "providing", "kind": "grammar", "grammar": "gerund", "base": "provide", "distractors": ["provide", "provided", "to provide"], "explanation": "By + 동명사: ~함으로써.", "difficulty": 1 },
+    { "id": "t2", "text": "where", "kind": "grammar", "grammar": "relative-adverb", "answers": ["in which"], "distractors": ["which", "what", "who"], "explanation": "spaces + 완전한 절(people can learn) → where.", "difficulty": 2 },
+    { "id": "t3", "text": "to maintain", "kind": "grammar", "grammar": "object-complement", "base": "maintain", "distractors": ["maintain", "maintaining", "maintained"], "explanation": "enable + O + to V.", "difficulty": 1 },
+    { "id": "t4", "text": "extend", "kind": "grammar", "grammar": "parallel", "answers": ["to extend"], "distractors": ["extending", "extended", "extends"], "explanation": "to maintain ~ and (to) extend ~: 병렬.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s52", "passageId": "p1", "page": 98, "paragraphId": "p1-i", "sentenceId": "p1-s52", "source": "passage", "targets": [
+    { "id": "t1", "text": "Furthermore", "kind": "connector", "grammar": "connector", "answers": ["Moreover", "In addition", "What is more"], "distractors": ["However", "Instead", "Otherwise"], "explanation": "수명 연장 + 지속 가능한 관점: 추가 → Furthermore.", "difficulty": 1 },
+    { "id": "t2", "text": "that", "kind": "grammar", "grammar": "relative", "answers": ["which"], "distractors": ["what", "where", "who"], "explanation": "선행사 a sustainable perspective(사물) + 주격 → that/which.", "difficulty": 2 },
+    { "id": "t3", "text": "on", "kind": "preposition", "grammar": "preposition", "distractors": ["to", "for", "with"], "explanation": "have an impact on: ~에 영향을 미치다.", "difficulty": 2 },
+    { "id": "t4", "text": "foster", "kind": "vocab", "grammar": "vocab", "distractors": ["destroy", "ignore", "hide"], "explanation": "foster: 기르다, 육성하다. 긍정적 영향을 주는 관점을 '길러 준다'.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s54", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "p1-s54", "source": "passage", "targets": [
+    { "id": "t1", "text": "lived", "kind": "grammar", "grammar": "subjunctive", "base": "live", "distractors": ["lives", "will live", "has lived"], "explanation": "Imagine + S + 과거동사: 현재 사실과 다른 상황을 상상(가정법 과거).", "difficulty": 3 },
+    { "id": "t2", "text": "where", "kind": "grammar", "grammar": "relative-adverb", "answers": ["in which"], "distractors": ["which", "what", "when"], "explanation": "a world + 완전한 절 → where.", "difficulty": 2 },
+    { "id": "t3", "text": "was", "kind": "grammar", "grammar": "agreement", "distractors": ["were", "are", "being"], "explanation": "동명사구 주어(repairing ~ appliances)는 단수 → was.", "difficulty": 3 },
+    { "id": "t4", "text": "repairing", "kind": "grammar", "grammar": "gerund", "base": "repair", "distractors": ["repair", "repaired", "repairs"], "explanation": "where절의 주어 자리 → 동명사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s55", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "p1-s55", "source": "passage", "targets": [
+    { "id": "t1", "text": "were", "kind": "grammar", "grammar": "subjunctive", "answers": ["was"], "distractors": ["is", "will be", "has been"], "explanation": "가정법 과거: If + S + were, S + would + 동사원형.", "difficulty": 2 },
+    { "id": "t2", "text": "wouldn't be limited", "kind": "grammar", "grammar": "subjunctive", "answers": ["would not be limited"], "distractors": ["won't be limited", "wouldn't limit", "isn't limited"], "explanation": "가정법 과거 주절 would + 동사원형, 선택지가 '제한되는' 것 → be limited.", "difficulty": 3 },
+    { "id": "t3", "text": "paying", "kind": "grammar", "grammar": "gerund", "base": "pay", "distractors": ["pay", "paid", "to pay"], "explanation": "be limited to의 to는 전치사 → 동명사.", "difficulty": 2 },
+    { "id": "t4", "text": "throwing away", "kind": "grammar", "grammar": "parallel", "distractors": ["throw away", "thrown away", "to throw away"], "explanation": "paying ~ or throwing away ~: 동명사 병렬.", "difficulty": 2 },
+    { "id": "t5", "text": "buying", "kind": "grammar", "grammar": "parallel", "base": "buy", "distractors": ["buy", "bought", "to buy"], "explanation": "throwing away ~ and buying ~: 동명사 병렬.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s56", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "p1-s56", "source": "passage", "targets": [
+    { "id": "t1", "text": "would be able to", "kind": "grammar", "grammar": "subjunctive", "distractors": ["will be able to", "would be able", "would able to"], "explanation": "가정법 과거의 주절: would + 동사원형(be able to).", "difficulty": 2 },
+    { "id": "t2", "text": "replace", "kind": "grammar", "grammar": "parallel", "distractors": ["replacing", "replaced", "replaces"], "explanation": "(to) order ~ and (to) replace ~: 병렬.", "difficulty": 2 },
+    { "id": "t3", "text": "herself", "kind": "grammar", "grammar": "pronoun", "distractors": ["her", "hers", "himself"], "explanation": "강조 용법의 재귀대명사(직접). 주어 She → herself.", "difficulty": 1 },
+    { "id": "t4", "text": "them", "kind": "grammar", "grammar": "pronoun", "distractors": ["they", "their", "theirs"], "explanation": "목적어 자리 + the necessary parts(복수) → them.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s57", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "p1-s57", "source": "passage", "targets": [
+    { "id": "t1", "text": "Alternatively", "kind": "connector", "grammar": "connector", "distractors": ["However", "As a result", "Therefore"], "explanation": "부품 주문 말고 또 다른 선택지 → Alternatively(또는, 그 대신에).", "difficulty": 2 },
+    { "id": "t2", "text": "to get", "kind": "grammar", "grammar": "infinitive", "answers": ["in order to get"], "distractors": ["get", "got", "to getting"], "explanation": "목적의 to부정사(~하기 위해).", "difficulty": 1 },
+    { "id": "t3", "text": "the nearest", "kind": "grammar", "grammar": "comparison", "distractors": ["the nearer", "the most near", "nearest the"], "explanation": "최상급: the + -est (가장 가까운).", "difficulty": 1 },
+    { "id": "t4", "text": "how to fix", "kind": "grammar", "grammar": "infinitive", "distractors": ["how fixing", "how fix", "how to fixing"], "explanation": "전치사 on + 의문사 + to V.", "difficulty": 1 }
+  ] },
+  { "id": "c-p1-s58", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "p1-s58", "source": "passage", "targets": [
+    { "id": "t1", "text": "would have purchased", "kind": "grammar", "grammar": "modal", "distractors": ["would purchased", "would have purchase", "will have purchased"], "explanation": "would have p.p.: (그런 세상이었다면) 과거에 이미 ~했을 것이다.", "difficulty": 3 },
+    { "id": "t2", "text": "as", "kind": "connector", "grammar": "prep-conj", "answers": ["because", "since"], "distractors": ["despite", "because of", "although"], "explanation": "뒤에 절 + 이유 → 접속사 as(~이기 때문에).", "difficulty": 2 },
+    { "id": "t3", "text": "Repairing", "kind": "grammar", "grammar": "gerund", "base": "repair", "distractors": ["Repair", "Repaired", "Repairs"], "explanation": "주어 자리 → 동명사(단수 취급).", "difficulty": 2 },
+    { "id": "t4", "text": "with", "kind": "preposition", "grammar": "preposition", "distractors": ["of", "by", "for"], "explanation": "a laptop with ~: ~을 가진 노트북.", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s59", "passageId": "p1", "page": 99, "paragraphId": "p1-k", "sentenceId": "p1-s59", "source": "passage", "targets": [
+    { "id": "t1", "text": "work", "kind": "grammar", "grammar": "tense", "distractors": ["will work", "worked", "works"], "explanation": "조건 부사절 if + 현재시제, 주어 we → work.", "difficulty": 2 },
+    { "id": "t2", "text": "toward", "kind": "preposition", "grammar": "idiom", "answers": ["towards"], "distractors": ["off", "against", "away"], "explanation": "work toward: ~을 위해 노력하다.", "difficulty": 2 },
+    { "id": "t3", "text": "In fact", "kind": "connector", "grammar": "connector", "distractors": ["However", "On the other hand", "Instead"], "explanation": "상상한 세계가 실제로 가능하다고 강조 → In fact(사실).", "difficulty": 2 }
+  ] },
+  { "id": "c-p1-s60", "passageId": "p1", "page": 99, "paragraphId": "p1-k", "sentenceId": "p1-s60", "source": "passage", "targets": [
+    { "id": "t1", "text": "in which", "kind": "grammar", "grammar": "prep-relative", "answers": ["where"], "distractors": ["which", "in that", "what"], "explanation": "a future + 전치사 + 관계대명사 + 완전한 절(people will generate ~) → in which(= where).", "difficulty": 3 },
+    { "id": "t2", "text": "far", "kind": "grammar", "grammar": "comparison", "answers": ["much", "even", "still", "a lot"], "distractors": ["very", "so", "too"], "explanation": "비교급 강조 far.", "difficulty": 2 },
+    { "id": "t3", "text": "less", "kind": "grammar", "grammar": "comparison", "distractors": ["fewer", "little", "few"], "explanation": "e-waste는 불가산 → less.", "difficulty": 2 },
+    { "id": "t4", "text": "making", "kind": "grammar", "grammar": "participle-clause", "base": "make", "distractors": ["made", "makes", "to making"], "explanation": "결과의 분사구문 + make O C(명사).", "difficulty": 2 },
+    { "id": "t5", "text": "cleaner", "kind": "grammar", "grammar": "comparison", "base": "clean", "distractors": ["cleanest", "more cleaner", "cleanly"], "explanation": "비교급 cleaner (more cleaner는 이중 비교 오류).", "difficulty": 2 }
+  ] },
+
+  { "id": "c-p2-t01", "passageId": "p2", "page": 119, "paragraphId": "p2-a", "sentenceId": "p2-t01", "source": "passage", "targets": [
+    { "id": "t1", "text": "was studying", "kind": "grammar", "grammar": "progressive", "base": "study", "distractors": ["was studied", "has studied", "is studying"], "explanation": "1980년대 초(과거)에 진행 중이던 일 → 과거진행.", "difficulty": 2 },
+    { "id": "t2", "text": "as", "kind": "preposition", "grammar": "preposition", "distractors": ["like", "for", "to"], "explanation": "as + 명사: ~로서(자격).", "difficulty": 2 },
+    { "id": "t3", "text": "at", "kind": "preposition", "grammar": "preposition", "distractors": ["on", "to", "of"], "explanation": "at the University of Munich: ~에서.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t02", "passageId": "p2", "page": 119, "paragraphId": "p2-a", "sentenceId": "p2-t02", "source": "passage", "targets": [
+    { "id": "t1", "text": "left", "kind": "grammar", "grammar": "participle", "base": "leave", "distractors": ["leaving", "leaves", "leave"], "explanation": "자국이 도구에 의해 '남겨진' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t2", "text": "to closely examine", "kind": "grammar", "grammar": "infinitive", "distractors": ["closely examining", "closely examine", "closely examined"], "explanation": "a way를 꾸미는 형용사적 용법의 to부정사.", "difficulty": 2 },
+    { "id": "t3", "text": "that would reveal", "kind": "grammar", "grammar": "relative", "distractors": ["what would reveal", "that would revealed", "who would reveal"], "explanation": "선행사 a lamp(사물) + 주격 that, 조동사 뒤 동사원형.", "difficulty": 2 },
+    { "id": "t4", "text": "so", "kind": "connector", "grammar": "connector", "distractors": ["but", "although", "because"], "explanation": "방법을 찾고 싶었다(원인) → 그래서 램프를 개발(결과).", "difficulty": 1 },
+    { "id": "t5", "text": "figure out", "kind": "idiom", "grammar": "idiom", "distractors": ["figure in", "figure up", "figure off"], "explanation": "figure out: 알아내다.", "difficulty": 1 },
+    { "id": "t6", "text": "in great detail", "kind": "idiom", "grammar": "idiom", "distractors": ["in great details", "on great detail", "at great detail"], "explanation": "in great detail: 아주 자세히.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t03", "passageId": "p2", "page": 119, "paragraphId": "p2-a", "sentenceId": "p2-t03", "source": "passage", "targets": [
+    { "id": "t1", "text": "shone", "kind": "grammar", "grammar": "tense", "base": "shine", "answers": ["shined"], "distractors": ["shining", "shown", "shine"], "explanation": "When절의 과거시제: shine-shone-shone (비추다).", "difficulty": 2 },
+    { "id": "t2", "text": "astonished", "kind": "grammar", "grammar": "emotion-participle", "base": "astonish", "distractors": ["astonishing", "astonish", "astonishment"], "explanation": "사람(he)이 놀람을 '느끼는' 것 → astonished.", "difficulty": 1 },
+    { "id": "t3", "text": "had not expected", "kind": "grammar", "grammar": "perfect", "base": "expect", "distractors": ["has not expected", "did not expected", "had not expecting"], "explanation": "본 시점(과거)보다 이전에 예상하지 못했던 일 → 과거완료.", "difficulty": 3 },
+    { "id": "t4", "text": "to see", "kind": "grammar", "grammar": "infinitive", "distractors": ["seeing", "see", "seen"], "explanation": "be astonished to V: 감정의 원인 to부정사.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t04", "passageId": "p2", "page": 119, "paragraphId": "p2-a", "sentenceId": "p2-t04", "source": "passage", "targets": [
+    { "id": "t1", "text": "were", "kind": "grammar", "grammar": "agreement", "distractors": ["was", "is", "be"], "explanation": "There + be + 주어: 주어 clear signs(복수) + 과거 → were.", "difficulty": 1 },
+    { "id": "t2", "text": "various", "kind": "vocab", "grammar": "vocab", "distractors": ["single", "white", "plain"], "explanation": "polychromy = 다양한(various) 색을 사용하는 것.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t05", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t05", "source": "passage", "targets": [
+    { "id": "t1", "text": "to investigate", "kind": "grammar", "grammar": "infinitive", "base": "investigate", "distractors": ["investigating", "investigate", "investigated"], "explanation": "decide + to V.", "difficulty": 1 },
+    { "id": "t2", "text": "examining", "kind": "grammar", "grammar": "gerund", "base": "examine", "distractors": ["examine", "examined", "to examine"], "explanation": "by + 동명사: ~함으로써.", "difficulty": 1 },
+    { "id": "t3", "text": "so", "kind": "connector", "grammar": "connector", "distractors": ["but", "although", "because"], "explanation": "호기심이 생겼다(원인) → 그래서 더 연구(결과).", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t06", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t06", "source": "passage", "targets": [
+    { "id": "t1", "text": "To his surprise", "kind": "idiom", "grammar": "idiom", "distractors": ["In his surprise", "For his surprise", "By his surprise"], "explanation": "to one's surprise: 놀랍게도.", "difficulty": 1 },
+    { "id": "t2", "text": "every statue", "kind": "grammar", "grammar": "article-number", "distractors": ["every statues", "all statue", "each statues"], "explanation": "every + 단수명사.", "difficulty": 1 },
+    { "id": "t3", "text": "looked at", "kind": "grammar", "grammar": "relative", "distractors": ["looked", "looked it at", "looking at"], "explanation": "every statue (that) he looked at: 목적격 관계대명사 생략, 전치사 at은 남는다.", "difficulty": 3 }
+  ] },
+  { "id": "c-p2-t07", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t07", "source": "passage", "targets": [
+    { "id": "t1", "text": "could be detected", "kind": "grammar", "grammar": "passive-modal", "base": "detect", "distractors": ["could detect", "could be detecting", "could detected"], "explanation": "흔적은 '감지되는' 대상 → 조동사 + be + p.p.", "difficulty": 2 },
+    { "id": "t2", "text": "that", "kind": "grammar", "grammar": "that-clause", "distractors": ["what", "which", "whose"], "explanation": "realize의 목적어 + 뒤가 완전한 절 → 접속사 that.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t09", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t09", "source": "passage", "targets": [
+    { "id": "t1", "text": "to research", "kind": "grammar", "grammar": "infinitive", "answers": ["researching"], "distractors": ["research", "researched", "researches"], "explanation": "continue + to V / -ing.", "difficulty": 1 },
+    { "id": "t2", "text": "with", "kind": "preposition", "grammar": "preposition", "distractors": ["by", "for", "to"], "explanation": "with + 사람: ~와 함께.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t10", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t10", "source": "passage", "targets": [
+    { "id": "t1", "text": "that", "kind": "grammar", "grammar": "appositive-that", "distractors": ["which", "what", "whose"], "explanation": "evidence의 내용을 설명하는 동격의 that(뒤가 완전한 절).", "difficulty": 3 },
+    { "id": "t2", "text": "while", "kind": "connector", "grammar": "prep-conj", "answers": ["although", "though", "whereas"], "distractors": ["during", "despite", "because of"], "explanation": "뒤에 절 + 대조(귀한 재료였지만) → 접속사 while.", "difficulty": 2 },
+    { "id": "t3", "text": "highly valued", "kind": "grammar", "grammar": "participle", "distractors": ["highly valuing", "high valuing", "highly value"], "explanation": "재료가 '높이 평가되는' 것 → 과거분사 valued.", "difficulty": 2 },
+    { "id": "t4", "text": "left", "kind": "grammar", "grammar": "causative", "base": "leave", "distractors": ["leaving", "leave", "to leave"], "explanation": "leave O C(bare)의 수동태 → was left bare.", "difficulty": 3 },
+    { "id": "t5", "text": "bare", "kind": "grammar", "grammar": "causative", "distractors": ["barely", "bareness", "bared"], "explanation": "leave + O + 형용사(보어) → 수동태에서도 형용사 bare.", "difficulty": 3 }
+  ] },
+  { "id": "c-p2-t11", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t11", "source": "passage", "targets": [
+    { "id": "t1", "text": "Instead", "kind": "connector", "grammar": "connector", "distractors": ["Similarly", "As a result", "For example"], "explanation": "맨 상태로 두지 않았다 → 그 대신 캔버스처럼 사용: Instead.", "difficulty": 2 },
+    { "id": "t2", "text": "was used", "kind": "grammar", "grammar": "passive", "base": "use", "distractors": ["used", "was using", "has used"], "explanation": "대리석은 '사용되는' 대상 → was used.", "difficulty": 1 },
+    { "id": "t3", "text": "like", "kind": "preposition", "grammar": "preposition", "distractors": ["alike", "likely", "liked"], "explanation": "like + 명사: ~처럼(전치사).", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t12", "passageId": "p2", "page": 120, "paragraphId": "p2-b", "sentenceId": "p2-t12", "source": "passage", "targets": [
+    { "id": "t1", "text": "could be applied", "kind": "grammar", "grammar": "passive-modal", "base": "apply", "distractors": ["could apply", "could be applying", "could applied"], "explanation": "안료는 '칠해지는' 대상 → 조동사 + be + p.p.", "difficulty": 2 },
+    { "id": "t2", "text": "in order to", "kind": "grammar", "grammar": "infinitive", "answers": ["so as to"], "distractors": ["in order that", "so that", "in order for"], "explanation": "in order to + 동사원형(decorate): ~하기 위해.", "difficulty": 2 },
+    { "id": "t3", "text": "from", "kind": "preposition", "grammar": "preposition", "distractors": ["between", "since", "by"], "explanation": "from A to B: A에서 B까지.", "difficulty": 1 },
+    { "id": "t4", "text": "Vivid", "kind": "vocab", "grammar": "vocab", "distractors": ["Inferior", "Objective", "Plain"], "explanation": "vivid: very bright, clear, and full of color (선명한).", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t14", "passageId": "p2", "page": 121, "paragraphId": "p2-c", "sentenceId": "p2-t14", "source": "passage", "targets": [
+    { "id": "t1", "text": "asks", "kind": "grammar", "grammar": "tense", "base": "ask", "distractors": ["will ask", "asked", "ask"], "explanation": "조건 부사절 → 현재시제, someone(단수) → asks.", "difficulty": 2 },
+    { "id": "t2", "text": "to imagine", "kind": "grammar", "grammar": "object-complement", "base": "imagine", "distractors": ["imagine", "imagining", "imagined"], "explanation": "ask + O + to V.", "difficulty": 1 },
+    { "id": "t3", "text": "come to mind", "kind": "idiom", "grammar": "idiom", "distractors": ["come to minds", "come in mind", "come on mind"], "explanation": "come to mind: (생각이) 떠오르다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t15", "passageId": "p2", "page": 121, "paragraphId": "p2-c", "sentenceId": "p2-t15", "source": "passage", "targets": [
+    { "id": "t1", "text": "However", "kind": "connector", "grammar": "connector", "distractors": ["Therefore", "Furthermore", "For example"], "explanation": "순백의 형상이 떠오른다 ↔ 연구는 그것이 부정확함을 밝힘: 대조.", "difficulty": 1 },
+    { "id": "t2", "text": "inaccurate", "kind": "vocab", "grammar": "vocab", "distractors": ["accurate", "correct", "common"], "explanation": "However로 앞 내용을 뒤집음 → 그 이미지는 부정확하다.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t16", "passageId": "p2", "page": 121, "paragraphId": "p2-c", "sentenceId": "p2-t16", "source": "passage", "targets": [
+    { "id": "t1", "text": "come from", "kind": "idiom", "grammar": "idiom", "distractors": ["came from", "coming from", "come to"], "explanation": "의문사 + did + S + 동사원형(come from).", "difficulty": 2 },
+    { "id": "t2", "text": "arise", "kind": "grammar", "grammar": "tense", "base": "arise", "distractors": ["arose", "arisen", "arises"], "explanation": "did + S + 동사원형 → arise.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t17", "passageId": "p2", "page": 121, "paragraphId": "p2-c", "sentenceId": "p2-t17", "source": "passage", "targets": [
+    { "id": "t1", "text": "dates back", "kind": "idiom", "grammar": "idiom", "distractors": ["is dated back", "date back", "dating back"], "explanation": "date back은 자동사 → 능동. 주어 its origin(단수) → dates.", "difficulty": 2 },
+    { "id": "t2", "text": "hundreds of", "kind": "grammar", "grammar": "article-number", "distractors": ["hundred of", "hundreds", "a hundreds of"], "explanation": "막연한 큰 수: hundreds of + 복수명사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t18", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "p2-t18", "source": "passage", "targets": [
+    { "id": "t1", "text": "has been considered", "kind": "grammar", "grammar": "perfect-passive", "base": "consider", "distractors": ["has considered", "was considering", "is considering"], "explanation": "since the Renaissance → 현재완료 + 흰 대리석이 '여겨지는' 대상 → has been considered.", "difficulty": 3 },
+    { "id": "t2", "text": "since", "kind": "preposition", "grammar": "perfect", "distractors": ["for", "during", "ago"], "explanation": "현재완료 + 과거의 기점 → since.", "difficulty": 2 },
+    { "id": "t3", "text": "when", "kind": "grammar", "grammar": "relative-nonrestrictive", "distractors": ["which", "where", "that"], "explanation": "시간(the Renaissance) + 완전한 절 → 관계부사 when의 계속적 용법.", "difficulty": 3 },
+    { "id": "t4", "text": "were being excavated", "kind": "grammar", "grammar": "passive-progressive", "base": "excavate", "distractors": ["were excavating", "were being excavating", "have been excavated"], "explanation": "조각상은 '발굴되는' 대상 + 과거 진행 → were being excavated.", "difficulty": 3 }
+  ] },
+  { "id": "c-p2-t19", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "p2-t19", "source": "passage", "targets": [
+    { "id": "t1", "text": "with which", "kind": "grammar", "grammar": "prep-relative", "distractors": ["which", "with that", "what"], "explanation": "these sculptures were decorated with the paint → with which + 완전한 절.", "difficulty": 3 },
+    { "id": "t2", "text": "wore off", "kind": "idiom", "grammar": "idiom", "distractors": ["was worn off", "wore of", "weared off"], "explanation": "wear off(닳아 없어지다)는 자동사 → 능동 과거 wore off.", "difficulty": 3 },
+    { "id": "t3", "text": "much of", "kind": "grammar", "grammar": "agreement", "distractors": ["many of", "a few of", "few of"], "explanation": "paint는 불가산 → much of.", "difficulty": 2 },
+    { "id": "t4", "text": "Over", "kind": "preposition", "grammar": "preposition", "distractors": ["Since", "At", "By"], "explanation": "over a period of ~: ~의 기간에 걸쳐.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t20", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "p2-t20", "source": "passage", "targets": [
+    { "id": "t1", "text": "that remained", "kind": "grammar", "grammar": "relative", "distractors": ["what remained", "which remaining", "that remaining"], "explanation": "선행사 Any paint + 주격 관계대명사 that + 동사.", "difficulty": 2 },
+    { "id": "t2", "text": "was", "kind": "grammar", "grammar": "agreement", "distractors": ["were", "are", "being"], "explanation": "주어 핵심 Any paint(불가산, 단수) → was.", "difficulty": 2 },
+    { "id": "t3", "text": "came off", "kind": "idiom", "grammar": "idiom", "distractors": ["came of", "came up", "came on"], "explanation": "come off: 떨어지다, 벗겨지다.", "difficulty": 2 },
+    { "id": "t4", "text": "during", "kind": "preposition", "grammar": "prep-conj", "distractors": ["while", "when", "although"], "explanation": "뒤에 명사구(the excavation process) → 전치사 during.", "difficulty": 1 },
+    { "id": "t5", "text": "itself", "kind": "grammar", "grammar": "pronoun", "distractors": ["it", "themselves", "its"], "explanation": "강조 용법 재귀대명사(그 자체), the excavation process(단수) → itself.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t21", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "p2-t21", "source": "passage", "targets": [
+    { "id": "t1", "text": "As a result", "kind": "connector", "grammar": "connector", "distractors": ["However", "For example", "Instead"], "explanation": "페인트 소실(원인) → 흰 표면(결과).", "difficulty": 1 },
+    { "id": "t2", "text": "were taken out of", "kind": "grammar", "grammar": "passive", "distractors": ["took out of", "were taking out of", "have taken out of"], "explanation": "조각상은 땅에서 '꺼내지는' 대상 → 과거 수동태.", "difficulty": 2 },
+    { "id": "t3", "text": "plain", "kind": "vocab", "grammar": "vocab", "distractors": ["colorful", "vivid", "painted"], "explanation": "페인트가 사라져 아무것도 칠해지지 않은(plain) 흰 대리석.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t22", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "p2-t22", "source": "passage", "targets": [
+    { "id": "t1", "text": "marveled at", "kind": "idiom", "grammar": "idiom", "distractors": ["marveled", "marveled to", "marveled with"], "explanation": "marvel at: ~에 감탄하다.", "difficulty": 2 },
+    { "id": "t2", "text": "in which", "kind": "grammar", "grammar": "prep-relative", "distractors": ["which", "in that", "what"], "explanation": "it enhanced the contrast in the manner → in which + 완전한 절.", "difficulty": 3 },
+    { "id": "t3", "text": "striking", "kind": "grammar", "grammar": "participle", "distractors": ["struck", "strike", "strikes"], "explanation": "방식이 강한 인상을 '주는' 것 → 현재분사형 형용사 striking.", "difficulty": 2 },
+    { "id": "t4", "text": "enhanced", "kind": "vocab", "grammar": "vocab", "distractors": ["weakened", "reduced", "hid"], "explanation": "감탄의 대상 → 빛과 그림자의 대비를 강화했다(enhanced).", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t23", "passageId": "p2", "page": 122, "paragraphId": "p2-e", "sentenceId": "p2-t23", "source": "passage", "targets": [
+    { "id": "t1", "text": "which", "kind": "grammar", "grammar": "relative-nonrestrictive", "distractors": ["that", "what", "who"], "explanation": "콤마 뒤 계속적 용법 + 사물 → which (that 불가).", "difficulty": 2 },
+    { "id": "t2", "text": "was dug up", "kind": "grammar", "grammar": "passive", "base": "dig", "distractors": ["was digged up", "dug up", "has been dug up"], "explanation": "조각상이 '발굴되는' 것 + 1489년(과거) → was dug up (dig-dug-dug).", "difficulty": 3 },
+    { "id": "t3", "text": "became known as", "kind": "idiom", "grammar": "idiom", "distractors": ["became known to", "became knowing as", "became known for"], "explanation": "become known as + 이름: ~로 알려지게 되다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t24", "passageId": "p2", "page": 122, "paragraphId": "p2-e", "sentenceId": "p2-t24", "source": "passage", "targets": [
+    { "id": "t1", "text": "amazed", "kind": "grammar", "grammar": "emotion-participle", "base": "amaze", "distractors": ["amazing", "amaze", "amazement"], "explanation": "예술가(사람)가 놀람을 '느끼는' 것 → amazed.", "difficulty": 1 },
+    { "id": "t2", "text": "how", "kind": "grammar", "grammar": "indirect-question", "distractors": ["what", "which", "that"], "explanation": "전치사 by의 목적어인 간접의문문: how + 주어 + 동사 (highlighted 뒤에 목적어가 있어 what 불가).", "difficulty": 3 },
+    { "id": "t3", "text": "sculpted", "kind": "grammar", "grammar": "participle", "base": "sculpt", "distractors": ["sculpting", "sculpt", "sculpts"], "explanation": "몸이 '조각된' 것 → 과거분사 전치 수식.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t25", "passageId": "p2", "page": 122, "paragraphId": "p2-e", "sentenceId": "p2-t25", "source": "passage", "targets": [
+    { "id": "t1", "text": "reinforced", "kind": "vocab", "grammar": "vocab", "distractors": ["weakened", "investigated", "hesitated"], "explanation": "reinforce: to make something stronger or more effective. 발견이 감탄을 '강화했다'.", "difficulty": 1 },
+    { "id": "t2", "text": "artists'", "kind": "grammar", "grammar": "pronoun", "distractors": ["artists", "artist", "artistes"], "explanation": "-s로 끝나는 복수명사의 소유격 → artists'.", "difficulty": 2 },
+    { "id": "t3", "text": "for", "kind": "preposition", "grammar": "preposition", "distractors": ["to", "with", "on"], "explanation": "admiration for: ~에 대한 감탄.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t26", "passageId": "p2", "page": 122, "paragraphId": "p2-e", "sentenceId": "p2-t26", "source": "passage", "targets": [
+    { "id": "t1", "text": "Both", "kind": "grammar", "grammar": "parallel", "distractors": ["Either", "Neither", "Not only"], "explanation": "Both A and B: A와 B 둘 다 (and와 짝).", "difficulty": 1 },
+    { "id": "t2", "text": "with", "kind": "preposition", "grammar": "idiom", "distractors": ["to", "as", "into"], "explanation": "associate A with B: A를 B와 연관 짓다.", "difficulty": 1 },
+    { "id": "t3", "text": "undecorated", "kind": "vocab", "grammar": "participle", "distractors": ["decorated", "painted", "colorful"], "explanation": "흰 대리석 = 장식되지 않은(undecorated) 상태를 이상적 아름다움과 연결.", "difficulty": 2 },
+    { "id": "t4", "text": "to associate", "kind": "grammar", "grammar": "infinitive", "answers": ["associating"], "distractors": ["associate", "associated", "associates"], "explanation": "begin + to V / -ing.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t28", "passageId": "p2", "page": 122, "paragraphId": "p2-e", "sentenceId": "p2-t28", "source": "passage", "targets": [
+    { "id": "t1", "text": "in order to", "kind": "grammar", "grammar": "infinitive", "answers": ["so as to"], "distractors": ["in order that", "so that", "in order for"], "explanation": "in order to + 동사원형(purchase): ~하기 위해.", "difficulty": 2 },
+    { "id": "t2", "text": "his own", "kind": "grammar", "grammar": "pronoun", "distractors": ["him own", "his owns", "he own"], "explanation": "소유격 + own: 자기 자신의.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t29", "passageId": "p2", "page": 123, "paragraphId": "p2-f", "sentenceId": "p2-t29", "source": "passage", "targets": [
+    { "id": "t1", "text": "led to", "kind": "idiom", "grammar": "idiom", "distractors": ["led", "leaded to", "lead to"], "explanation": "lead to(~로 이어지다)의 과거 led to.", "difficulty": 2 },
+    { "id": "t2", "text": "using", "kind": "grammar", "grammar": "gerund", "base": "use", "distractors": ["use", "used", "to use"], "explanation": "전치사 against 뒤 → 동명사.", "difficulty": 1 },
+    { "id": "t3", "text": "resulted in", "kind": "idiom", "grammar": "idiom", "distractors": ["resulted from", "resulted to", "resulted on"], "explanation": "A result in B: A가 B를 초래하다(원인 → 결과).", "difficulty": 3 },
+    { "id": "t4", "text": "leaving", "kind": "grammar", "grammar": "gerund", "base": "leave", "distractors": ["leave", "left", "to leave"], "explanation": "result in + 의미상 주어(Renaissance artists) + 동명사.", "difficulty": 3 },
+    { "id": "t5", "text": "unpainted", "kind": "grammar", "grammar": "causative", "distractors": ["unpainting", "unpaint", "unpaintedly"], "explanation": "leave + O + C: 작품이 '칠해지지 않은' 상태 → unpainted.", "difficulty": 2 },
+    { "id": "t6", "text": "against", "kind": "preposition", "grammar": "preposition", "distractors": ["for", "toward", "in favor of"], "explanation": "a bias against: ~에 대한 편견(반감). 흰 돌 선호 → 색 사용에 '반하는' 편견.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t30", "passageId": "p2", "page": 123, "paragraphId": "p2-g", "sentenceId": "p2-t30", "source": "passage", "targets": [
+    { "id": "t1", "text": "deeply rooted", "kind": "grammar", "grammar": "participle", "distractors": ["deeply rooting", "deep rooting", "deeply root"], "explanation": "become + 과거분사(뿌리내려진 상태): deeply rooted.", "difficulty": 2 },
+    { "id": "t2", "text": "strong", "kind": "grammar", "grammar": "agreement", "distractors": ["strongly", "strength", "stronger than"], "explanation": "grow + 형용사(~해지다, 2형식): 보어 자리에 부사 불가.", "difficulty": 2 },
+    { "id": "t3", "text": "with", "kind": "preposition", "grammar": "idiom", "distractors": ["to", "for", "as"], "explanation": "association of A with B: A와 B의 연관.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t31", "passageId": "p2", "page": 123, "paragraphId": "p2-g", "sentenceId": "p2-t31", "source": "passage", "targets": [
+    { "id": "t1", "text": "who was", "kind": "grammar", "grammar": "relative", "distractors": ["which was", "who were", "what was"], "explanation": "선행사 A German scholar(사람, 단수) → who was.", "difficulty": 2 },
+    { "id": "t2", "text": "founders", "kind": "grammar", "grammar": "article-number", "distractors": ["founder", "founder's", "foundation"], "explanation": "one of the + 복수명사.", "difficulty": 1 },
+    { "id": "t3", "text": "the whiter", "kind": "grammar", "grammar": "comparison", "distractors": ["whiter", "the whitest", "the most white"], "explanation": "the 비교급 + S + V, the 비교급 + S + V.", "difficulty": 2 },
+    { "id": "t4", "text": "the more beautiful", "kind": "grammar", "grammar": "comparison", "distractors": ["the most beautiful", "more beautiful", "the beautifuler"], "explanation": "the 비교급, the 비교급: ~할수록 더 …하다.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t32", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t32", "source": "passage", "targets": [
+    { "id": "t1", "text": "Despite", "kind": "connector", "grammar": "prep-conj", "answers": ["In spite of"], "distractors": ["Although", "Because", "Even though"], "explanation": "뒤에 명사구(the excavation of ~) + 양보 → 전치사 Despite.", "difficulty": 1 },
+    { "id": "t2", "text": "so", "kind": "grammar", "grammar": "so-such", "distractors": ["such", "very", "too"], "explanation": "so + 부사(firmly) + that: 너무 ~해서 …하다.", "difficulty": 2 },
+    { "id": "t3", "text": "that", "kind": "grammar", "grammar": "so-such", "distractors": ["which", "what", "as"], "explanation": "so ~ that + 결과.", "difficulty": 1 },
+    { "id": "t4", "text": "was", "kind": "grammar", "grammar": "agreement", "distractors": ["were", "are", "have"], "explanation": "주어 핵심 the bias(단수) → was.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t33", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t33", "source": "passage", "targets": [
+    { "id": "t1", "text": "to believe", "kind": "grammar", "grammar": "infinitive", "distractors": ["believing", "believe", "believed"], "explanation": "refuse + to V.", "difficulty": 1 },
+    { "id": "t2", "text": "while", "kind": "connector", "grammar": "prep-conj", "answers": ["whereas"], "distractors": ["during", "despite", "because of"], "explanation": "뒤에 절 + 대조(믿지 않았다 ↔ 믿은 사람은 비판받음) → while.", "difficulty": 2 },
+    { "id": "t3", "text": "did", "kind": "grammar", "grammar": "pronoun", "distractors": ["do", "does", "done"], "explanation": "대동사 did = believed that polychromy was used (과거).", "difficulty": 3 },
+    { "id": "t4", "text": "were publicly criticized", "kind": "grammar", "grammar": "passive", "distractors": ["publicly criticized", "were publicly criticizing", "was publicly criticized"], "explanation": "those(복수)는 '비판받는' 대상 → were criticized.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t34", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t34", "source": "passage", "targets": [
+    { "id": "t1", "text": "painted", "kind": "grammar", "grammar": "participle", "base": "paint", "distractors": ["painting", "paints", "paint"], "explanation": "조각상이 '칠해진' 것 → 과거분사 후치 수식 (본동사는 were regarded).", "difficulty": 2 },
+    { "id": "t2", "text": "were regarded as", "kind": "grammar", "grammar": "passive", "distractors": ["regarded as", "were regarding as", "were regarded"], "explanation": "regard A as B의 수동태: be regarded as B.", "difficulty": 2 },
+    { "id": "t3", "text": "created", "kind": "grammar", "grammar": "participle", "base": "create", "distractors": ["creating", "creates", "create"], "explanation": "작품이 '만들어진' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t4", "text": "inferior", "kind": "vocab", "grammar": "vocab", "distractors": ["superior", "objective", "vivid"], "explanation": "inferior: of lower quality or value than something else. 미숙한 예술가의 작품 → 열등한.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t35", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t35", "source": "passage", "targets": [
+    { "id": "t1", "text": "were", "kind": "grammar", "grammar": "mandative", "distractors": ["be", "should be", "being"], "explanation": "insist가 '~였다고 주장하다(사실 주장)'의 뜻 → 시제 일치 were. 당위가 아니므로 (should) be 불가.", "difficulty": 3 },
+    { "id": "t2", "text": "bearing", "kind": "grammar", "grammar": "participle", "base": "bear", "distractors": ["borne", "bore", "are bearing"], "explanation": "유물이 흔적을 '지니는' 능동 + 목적어 → 현재분사.", "difficulty": 3 },
+    { "id": "t3", "text": "that existed", "kind": "grammar", "grammar": "relative", "distractors": ["what existed", "that existing", "who existed"], "explanation": "선행사 other civilizations + 주격 that + 동사.", "difficulty": 2 },
+    { "id": "t4", "text": "before", "kind": "preposition", "grammar": "preposition", "distractors": ["after", "since", "during"], "explanation": "고대 그리스 '이전에' 존재한 다른 문명의 것이라고 주장.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t36", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t36", "source": "passage", "targets": [
+    { "id": "t1", "text": "Until", "kind": "preposition", "grammar": "preposition", "distractors": ["Since", "For", "After"], "explanation": "1960년대까지 계속 무시됨(상태의 지속) → Until.", "difficulty": 2 },
+    { "id": "t2", "text": "were largely ignored", "kind": "grammar", "grammar": "passive", "distractors": ["largely ignored", "were largely ignoring", "was largely ignored"], "explanation": "조각상(복수)은 '무시되는' 대상 → were ignored.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t37", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t37", "source": "passage", "targets": [
+    { "id": "t1", "text": "wiped off", "kind": "grammar", "grammar": "causative", "distractors": ["wipe off", "wiping off", "to wipe off"], "explanation": "have + O + p.p.: 색이 '닦이는' 것.", "difficulty": 2 },
+    { "id": "t2", "text": "so that", "kind": "grammar", "grammar": "so-such", "answers": ["in order that"], "distractors": ["such that", "so as", "in order"], "explanation": "so that + S + could: ~하도록(목적).", "difficulty": 2 },
+    { "id": "t3", "text": "could be seen", "kind": "grammar", "grammar": "passive-modal", "base": "see", "distractors": ["could see", "could be seeing", "could seen"], "explanation": "표면은 '보이는' 대상 → 조동사 + be + p.p.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t38", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "p2-t38", "source": "passage", "targets": [
+    { "id": "t1", "text": "that formed", "kind": "grammar", "grammar": "relative", "distractors": ["what formed", "which forming", "that forming"], "explanation": "선행사 the misconception + 주격 관계대명사 that(뒤에 주어 없음) – 동격 that이 아니다.", "difficulty": 3 },
+    { "id": "t2", "text": "For these reasons", "kind": "connector", "grammar": "connector", "distractors": ["However", "In contrast", "For example"], "explanation": "앞의 여러 사례(이유) → 오해가 지속됨(결과).", "difficulty": 2 },
+    { "id": "t3", "text": "during", "kind": "preposition", "grammar": "prep-conj", "distractors": ["while", "when", "although"], "explanation": "뒤에 명사(the Renaissance) → 전치사 during.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t39", "passageId": "p2", "page": 124, "paragraphId": "p2-i", "sentenceId": "p2-t39", "source": "passage", "targets": [
+    { "id": "t1", "text": "has been changing", "kind": "grammar", "grammar": "agreement", "distractors": ["have been changing", "has been changed", "was changing"], "explanation": "since the 1980s → 현재완료진행, 주어 핵심 the bias(단수) → has.", "difficulty": 3 },
+    { "id": "t2", "text": "since", "kind": "preposition", "grammar": "perfect", "distractors": ["for", "during", "until"], "explanation": "현재완료 + 과거의 기점 → since.", "difficulty": 2 },
+    { "id": "t3", "text": "thanks to", "kind": "connector", "grammar": "prep-conj", "answers": ["because of", "due to", "owing to"], "distractors": ["thanks for", "because", "although"], "explanation": "뒤에 명사구 → thanks to(~ 덕분에).", "difficulty": 1 },
+    { "id": "t4", "text": "However", "kind": "connector", "grammar": "connector", "distractors": ["Therefore", "Furthermore", "Similarly"], "explanation": "20세기까지 지속된 오해 ↔ 1980년대 이후 변화: 반전.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t40", "passageId": "p2", "page": 124, "paragraphId": "p2-i", "sentenceId": "p2-t40", "source": "passage", "targets": [
+    { "id": "t1", "text": "As", "kind": "connector", "grammar": "prep-conj", "distractors": ["Despite", "Because of", "During"], "explanation": "뒤에 절(research has progressed) → 접속사 As(~함에 따라).", "difficulty": 2 },
+    { "id": "t2", "text": "it", "kind": "grammar", "grammar": "dummy-it", "distractors": ["that", "this", "what"], "explanation": "가주어 it, 진주어 that절.", "difficulty": 2 },
+    { "id": "t3", "text": "but also", "kind": "grammar", "grammar": "parallel", "distractors": ["and also", "but too", "or also"], "explanation": "not only A but also B.", "difficulty": 1 },
+    { "id": "t4", "text": "common", "kind": "grammar", "grammar": "parallel", "distractors": ["commonly", "commonness", "commons"], "explanation": "not only present(형용사) but also common(형용사): 병렬.", "difficulty": 2 },
+    { "id": "t5", "text": "has progressed", "kind": "grammar", "grammar": "perfect", "base": "progress", "distractors": ["has progressing", "have progressed", "has been progressed"], "explanation": "research(불가산, 단수) + 현재완료 → has progressed. progress(진전되다)는 자동사.", "difficulty": 3 }
+  ] },
+  { "id": "c-p2-t41", "passageId": "p2", "page": 124, "paragraphId": "p2-i", "sentenceId": "p2-t41", "source": "passage", "targets": [
+    { "id": "t1", "text": "that", "kind": "grammar", "grammar": "appositive-that", "distractors": ["which", "what", "whose"], "explanation": "The fact의 내용을 설명하는 동격 that + 완전한 절.", "difficulty": 2 },
+    { "id": "t2", "text": "is", "kind": "grammar", "grammar": "agreement", "distractors": ["are", "were", "being"], "explanation": "주어 핵심 The fact(단수) → is.", "difficulty": 2 },
+    { "id": "t3", "text": "acknowledged", "kind": "grammar", "grammar": "passive", "base": "acknowledge", "distractors": ["acknowledging", "acknowledge", "acknowledges"], "explanation": "사실은 '인정되는' 대상 → is acknowledged.", "difficulty": 2 },
+    { "id": "t4", "text": "vivid", "kind": "vocab", "grammar": "vocab", "distractors": ["inferior", "plain", "faded"], "explanation": "vivid colors: 선명한 색.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t42", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "p2-t42", "source": "passage", "targets": [
+    { "id": "t1", "text": "have gathered", "kind": "grammar", "grammar": "agreement", "base": "gather", "distractors": ["has gathered", "have gathering", "having gathered"], "explanation": "주어 A and B(복수) → have gathered (현재완료).", "difficulty": 2 },
+    { "id": "t2", "text": "sufficient", "kind": "vocab", "grammar": "vocab", "distractors": ["inferior", "alarming", "neighboring"], "explanation": "sufficient: as much as is needed for a particular purpose (충분한).", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t43", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "p2-t43", "source": "passage", "targets": [
+    { "id": "t1", "text": "to enlighten", "kind": "grammar", "grammar": "parallel", "base": "enlighten", "distractors": ["enlightening", "enlighten", "enlightened"], "explanation": "both to benefit ~ and to enlighten ~: to부정사 병렬.", "difficulty": 2 },
+    { "id": "t2", "text": "both", "kind": "grammar", "grammar": "parallel", "distractors": ["either", "neither", "not only"], "explanation": "both A and B (and와 짝).", "difficulty": 1 },
+    { "id": "t3", "text": "colored", "kind": "grammar", "grammar": "participle", "base": "color", "distractors": ["coloring", "color", "colors"], "explanation": "'채색된' 버전 → 과거분사형 형용사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t44", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "p2-t44", "source": "passage", "targets": [
+    { "id": "t1", "text": "have been displayed", "kind": "grammar", "grammar": "perfect-passive", "base": "display", "distractors": ["have displayed", "has been displayed", "have been displaying"], "explanation": "재현품(복수)은 '전시되는' 대상 + 현재완료 → have been displayed.", "difficulty": 3 },
+    { "id": "t2", "text": "called", "kind": "grammar", "grammar": "participle", "base": "call", "distractors": ["calling", "calls", "call"], "explanation": "전시회가 '~라고 불리는' 것 → 과거분사 후치 수식.", "difficulty": 1 },
+    { "id": "t3", "text": "which", "kind": "grammar", "grammar": "relative-nonrestrictive", "distractors": ["that", "what", "where"], "explanation": "콤마 뒤 계속적 용법 → which (that 불가).", "difficulty": 2 },
+    { "id": "t4", "text": "has traveled", "kind": "grammar", "grammar": "agreement", "distractors": ["have traveled", "traveled", "has been traveled"], "explanation": "선행사 an exhibition(단수) + since 2008 → has traveled.", "difficulty": 3 },
+    { "id": "t5", "text": "millions of", "kind": "grammar", "grammar": "article-number", "distractors": ["million of", "millions", "a millions of"], "explanation": "막연한 큰 수 → millions of + 복수명사.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t45", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "p2-t45", "source": "passage", "targets": [
+    { "id": "t1", "text": "are displayed", "kind": "grammar", "grammar": "passive", "base": "display", "distractors": ["display", "are displaying", "is displayed"], "explanation": "복제품(복수)은 '전시되는' 대상 → are displayed.", "difficulty": 1 },
+    { "id": "t2", "text": "made", "kind": "grammar", "grammar": "participle", "base": "make", "distractors": ["making", "makes", "make"], "explanation": "석고 버전이 '만들어진' 것 → 과거분사 후치 수식.", "difficulty": 2 },
+    { "id": "t3", "text": "to look like", "kind": "grammar", "grammar": "causative", "distractors": ["look like", "looking like", "to looking like"], "explanation": "make O 동사원형의 수동: be made to V → made to look like.", "difficulty": 3 },
+    { "id": "t4", "text": "themselves", "kind": "grammar", "grammar": "pronoun", "distractors": ["itself", "them", "theirselves"], "explanation": "강조 용법 재귀대명사, the originals(복수) → themselves.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t46", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "p2-t46", "source": "passage", "targets": [
+    { "id": "t1", "text": "challenging", "kind": "grammar", "grammar": "participle-clause", "base": "challenge", "distractors": ["challenged", "challenges", "to challenging"], "explanation": "분사구문: 주어 The contrast가 편견에 '도전하는' 능동.", "difficulty": 2 },
+    { "id": "t2", "text": "eye-opening", "kind": "grammar", "grammar": "emotion-participle", "distractors": ["eye-opened", "eyes-opened", "eye-open"], "explanation": "경험이 눈을 '뜨게 하는' 것 → 현재분사형 복합 형용사.", "difficulty": 2 },
+    { "id": "t3", "text": "deeply rooted", "kind": "grammar", "grammar": "participle", "distractors": ["deeply rooting", "deep rooting", "deeply root"], "explanation": "오해가 '깊이 뿌리박힌' 상태 → 과거분사.", "difficulty": 2 },
+    { "id": "t4", "text": "has provided", "kind": "grammar", "grammar": "agreement", "distractors": ["have provided", "has providing", "has been provided"], "explanation": "주어 The contrast(단수) + 능동(경험을 제공) → has provided.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t47", "passageId": "p2", "page": 125, "paragraphId": "p2-k", "sentenceId": "p2-t47", "source": "passage", "targets": [
+    { "id": "t1", "text": "into", "kind": "preposition", "grammar": "idiom", "distractors": ["with", "as", "for"], "explanation": "transform A into B: A를 B로 바꾸다.", "difficulty": 1 },
+    { "id": "t2", "text": "in order to", "kind": "grammar", "grammar": "infinitive", "answers": ["so as to"], "distractors": ["in order that", "so that", "in order for"], "explanation": "in order to + 동사원형(overcome).", "difficulty": 2 },
+    { "id": "t3", "text": "objective", "kind": "vocab", "grammar": "vocab", "distractors": ["subjective", "inferior", "vivid"], "explanation": "objective: based on facts rather than personal feelings or opinions (객관적인).", "difficulty": 1 },
+    { "id": "t4", "text": "widespread", "kind": "vocab", "grammar": "vocab", "distractors": ["neighboring", "sufficient", "practical"], "explanation": "widespread: existing or happening in many places or among many people (널리 퍼진).", "difficulty": 1 },
+    { "id": "t5", "text": "to transform", "kind": "grammar", "grammar": "infinitive", "distractors": ["transform", "transforming", "transformed"], "explanation": "need + to V.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t48", "passageId": "p2", "page": 125, "paragraphId": "p2-k", "sentenceId": "p2-t48", "source": "passage", "targets": [
+    { "id": "t1", "text": "to be learned", "kind": "grammar", "grammar": "infinitive", "answers": ["to learn"], "distractors": ["to learn it", "learning", "learned it"], "explanation": "lesson을 꾸미는 형용사적 to부정사. 교훈은 '배워지는' 것 → to be learned. 목적어를 중복해 쓰지 않는다.", "difficulty": 3 },
+    { "id": "t2", "text": "is", "kind": "grammar", "grammar": "agreement", "distractors": ["are", "were", "be"], "explanation": "There + is + 단수 주어(an important lesson).", "difficulty": 1 },
+    { "id": "t3", "text": "from", "kind": "preposition", "grammar": "preposition", "distractors": ["to", "by", "into"], "explanation": "learn from: ~에서 배우다.", "difficulty": 1 }
+  ] },
+  { "id": "c-p2-t49", "passageId": "p2", "page": 125, "paragraphId": "p2-k", "sentenceId": "p2-t49", "source": "passage", "targets": [
+    { "id": "t1", "text": "to ask", "kind": "grammar", "grammar": "infinitive", "distractors": ["asking", "ask", "asked"], "explanation": "pause + to V: ~하기 위해 멈추다(목적).", "difficulty": 2 },
+    { "id": "t2", "text": "ourselves", "kind": "grammar", "grammar": "pronoun", "distractors": ["us", "ourself", "themselves"], "explanation": "주어 we = 목적어 → 재귀대명사 ourselves.", "difficulty": 1 },
+    { "id": "t3", "text": "if", "kind": "grammar", "grammar": "indirect-question", "answers": ["whether"], "distractors": ["that", "what", "unless"], "explanation": "ask + O + if/whether(~인지): 간접의문문.", "difficulty": 2 },
+    { "id": "t4", "text": "are", "kind": "grammar", "grammar": "agreement", "distractors": ["is", "be", "being"], "explanation": "some of + 복수명사(beliefs) → are.", "difficulty": 2 }
+  ] },
+  { "id": "c-p2-t50", "passageId": "p2", "page": 125, "paragraphId": "p2-k", "sentenceId": "p2-t50", "source": "passage", "targets": [
+    { "id": "t1", "text": "more", "kind": "grammar", "grammar": "comparison", "distractors": ["most", "much", "many"], "explanation": "There is more to A than meets the eye: 비교급 more ~ than.", "difficulty": 2 },
+    { "id": "t2", "text": "than", "kind": "grammar", "grammar": "comparison", "distractors": ["that", "as", "then"], "explanation": "more ~ than: 비교급과 짝.", "difficulty": 1 },
+    { "id": "t3", "text": "meets", "kind": "grammar", "grammar": "agreement", "distractors": ["meet", "meeting", "met"], "explanation": "than이 주어 역할(눈에 보이는 것) → 단수 동사 meets.", "difficulty": 3 }
+  ] },
+
+  { "id": "c-v01", "passageId": "p1", "page": 95, "paragraphId": "p1-c", "sentenceId": "v-p1-01", "source": "variant", "text": "The device was repaired by a technician.", "ko": "그 기기는 기술자에 의해 수리되었다.", "targets": [
+    { "id": "t1", "text": "was", "kind": "grammar", "grammar": "passive", "distractors": ["did", "has", "were"], "explanation": "수동태 be + p.p. 주어 The device(단수) + 과거 → was.", "difficulty": 1 },
+    { "id": "t2", "text": "repaired", "kind": "grammar", "grammar": "passive", "base": "repair", "distractors": ["repairing", "repair", "repairs"], "explanation": "기기는 '수리되는' 대상 → 과거분사.", "difficulty": 1 },
+    { "id": "t3", "text": "by", "kind": "preposition", "grammar": "passive", "distractors": ["with", "from", "to"], "explanation": "수동태의 행위자 → by.", "difficulty": 1 },
+    { "id": "t4", "text": "was repaired", "kind": "grammar", "grammar": "passive", "distractors": ["repaired", "was repairing", "has repaired"], "explanation": "기기는 스스로 수리하지 않는다 → was repaired.", "difficulty": 2 }
+  ] },
+  { "id": "c-v02", "passageId": "p1", "page": 93, "paragraphId": "p1-a", "sentenceId": "v-p1-02", "source": "variant", "text": "Liz had her laptop repaired at a nearby shop.", "ko": "Liz는 근처 가게에서 노트북을 수리 맡겼다.", "targets": [
+    { "id": "t1", "text": "repaired", "kind": "grammar", "grammar": "causative", "base": "repair", "distractors": ["repair", "repairing", "to repair"], "explanation": "have + O + p.p.: 노트북이 '수리되는' 것.", "difficulty": 2 },
+    { "id": "t2", "text": "nearby", "kind": "vocab", "grammar": "vocab", "distractors": ["nearly", "nearness", "neared"], "explanation": "명사 shop을 꾸미는 형용사 nearby(근처의). nearly는 '거의'.", "difficulty": 2 }
+  ] },
+  { "id": "c-v03", "passageId": "p1", "page": 94, "paragraphId": "p1-b", "sentenceId": "v-p1-03", "source": "variant", "text": "Most of the devices thrown away each year contain toxic materials.", "ko": "매년 버려지는 기기들의 대부분은 유독 물질을 포함하고 있다.", "targets": [
+    { "id": "t1", "text": "thrown", "kind": "grammar", "grammar": "participle", "base": "throw", "distractors": ["throwing", "threw", "throw"], "explanation": "기기가 '버려지는' 것 → 과거분사(throw-threw-thrown).", "difficulty": 2 },
+    { "id": "t2", "text": "contain", "kind": "grammar", "grammar": "agreement", "distractors": ["contains", "containing", "is containing"], "explanation": "most of + 복수명사(the devices) → 복수 동사 contain.", "difficulty": 3 }
+  ] },
+  { "id": "c-v04", "passageId": "p1", "page": 96, "paragraphId": "p1-e", "sentenceId": "v-p1-04", "source": "variant", "text": "The new law requires that every company show a repair score on its products.", "ko": "새 법은 모든 회사가 자사 제품에 수리 점수를 표시하도록 요구한다.", "targets": [
+    { "id": "t1", "text": "show", "kind": "grammar", "grammar": "mandative", "answers": ["should show"], "distractors": ["shows", "showed", "showing"], "explanation": "require that + S + (should) 동사원형.", "difficulty": 3 },
+    { "id": "t2", "text": "its", "kind": "grammar", "grammar": "pronoun", "distractors": ["their", "it's", "theirs"], "explanation": "every company(단수) → its.", "difficulty": 2 }
+  ] },
+  { "id": "c-v05", "passageId": "p1", "page": 98, "paragraphId": "p1-h", "sentenceId": "v-p1-05", "source": "variant", "text": "The workshop was so popular that it opened in five more cities.", "ko": "그 워크숍은 너무 인기가 많아서 다섯 도시에서 더 열렸다.", "targets": [
+    { "id": "t1", "text": "so", "kind": "grammar", "grammar": "so-such", "distractors": ["such", "very", "too"], "explanation": "so + 형용사(popular) + that: 결과.", "difficulty": 2 },
+    { "id": "t2", "text": "that", "kind": "grammar", "grammar": "so-such", "distractors": ["which", "as", "what"], "explanation": "so ~ that + 결과.", "difficulty": 1 }
+  ] },
+  { "id": "c-v06", "passageId": "p1", "page": 99, "paragraphId": "p1-j", "sentenceId": "v-p1-06", "source": "variant", "text": "If repairs were easy, people would throw away fewer phones.", "ko": "수리가 쉽다면 사람들은 더 적은 휴대폰을 버릴 텐데.", "targets": [
+    { "id": "t1", "text": "were", "kind": "grammar", "grammar": "subjunctive", "distractors": ["are", "will be", "have been"], "explanation": "가정법 과거: If + 과거동사, would + 동사원형.", "difficulty": 2 },
+    { "id": "t2", "text": "would throw", "kind": "grammar", "grammar": "subjunctive", "distractors": ["will throw", "would threw", "threw"], "explanation": "가정법 과거 주절: would + 동사원형.", "difficulty": 2 },
+    { "id": "t3", "text": "fewer", "kind": "grammar", "grammar": "comparison", "distractors": ["less", "little", "much"], "explanation": "phones(가산 복수) → fewer.", "difficulty": 2 }
+  ] },
+  { "id": "c-v07", "passageId": "p2", "page": 119, "paragraphId": "p2-a", "sentenceId": "v-p2-01", "source": "variant", "text": "The researchers were astonished to find paint on the statue.", "ko": "연구자들은 조각상에서 페인트를 발견하고 깜짝 놀랐다.", "targets": [
+    { "id": "t1", "text": "astonished", "kind": "grammar", "grammar": "emotion-participle", "base": "astonish", "distractors": ["astonishing", "astonish", "astonishment"], "explanation": "사람이 놀람을 느낌 → astonished.", "difficulty": 1 },
+    { "id": "t2", "text": "to find", "kind": "grammar", "grammar": "infinitive", "distractors": ["finding", "find", "found"], "explanation": "감정의 원인 to부정사.", "difficulty": 1 }
+  ] },
+  { "id": "c-v08", "passageId": "p2", "page": 121, "paragraphId": "p2-d", "sentenceId": "v-p2-02", "source": "variant", "text": "This is the tool with which the statue was carved.", "ko": "이것이 그 조각상을 조각한 도구이다.", "targets": [
+    { "id": "t1", "text": "with which", "kind": "grammar", "grammar": "prep-relative", "distractors": ["which", "with that", "what"], "explanation": "the statue was carved with the tool → with which + 완전한 절.", "difficulty": 3 },
+    { "id": "t2", "text": "was carved", "kind": "grammar", "grammar": "passive", "base": "carve", "distractors": ["carved", "was carving", "has carved"], "explanation": "조각상은 '조각되는' 대상 → was carved.", "difficulty": 2 }
+  ] },
+  { "id": "c-v09", "passageId": "p2", "page": 123, "paragraphId": "p2-h", "sentenceId": "v-p2-03", "source": "variant", "text": "Despite the clear evidence, many people did not change their minds.", "ko": "명백한 증거에도 불구하고 많은 사람들은 생각을 바꾸지 않았다.", "targets": [
+    { "id": "t1", "text": "Despite", "kind": "connector", "grammar": "prep-conj", "answers": ["In spite of"], "distractors": ["Although", "Because", "Even though"], "explanation": "뒤에 명사구 → 전치사 Despite.", "difficulty": 1 },
+    { "id": "t2", "text": "their", "kind": "grammar", "grammar": "pronoun", "distractors": ["its", "they", "theirs"], "explanation": "many people(복수)의 소유격 → their.", "difficulty": 1 }
+  ] },
+  { "id": "c-v10", "passageId": "p2", "page": 124, "paragraphId": "p2-j", "sentenceId": "v-p2-04", "source": "variant", "text": "Since 2008, the exhibition has visited more than 20 cities.", "ko": "2008년 이후로 그 전시회는 20개가 넘는 도시를 방문했다.", "targets": [
+    { "id": "t1", "text": "has visited", "kind": "grammar", "grammar": "perfect", "base": "visit", "distractors": ["visited", "had visited", "is visiting"], "explanation": "Since + 과거 시점 → 현재완료.", "difficulty": 2 },
+    { "id": "t2", "text": "Since", "kind": "preposition", "grammar": "perfect", "distractors": ["For", "During", "In"], "explanation": "현재완료 + 과거의 기점 → Since.", "difficulty": 2 }
+  ] },
+  { "id": "c-v11", "passageId": "p2", "page": 124, "paragraphId": "p2-i", "sentenceId": "v-p2-05", "source": "variant", "text": "The fact that the statues were painted surprises many visitors.", "ko": "조각상들이 채색되어 있었다는 사실은 많은 방문객을 놀라게 한다.", "targets": [
+    { "id": "t1", "text": "that", "kind": "grammar", "grammar": "appositive-that", "distractors": ["which", "what", "whose"], "explanation": "The fact + 동격 that + 완전한 절.", "difficulty": 2 },
+    { "id": "t2", "text": "surprises", "kind": "grammar", "grammar": "agreement", "distractors": ["surprise", "surprising", "are surprised"], "explanation": "주어 핵심 The fact(단수) → surprises.", "difficulty": 2 }
+  ] },
+  { "id": "c-v12", "passageId": "p2", "page": 125, "paragraphId": "p2-k", "sentenceId": "v-p2-06", "source": "variant", "text": "We should ask ourselves whether our beliefs are based on facts.", "ko": "우리는 우리의 믿음이 사실에 근거한 것인지 스스로에게 물어야 한다.", "targets": [
+    { "id": "t1", "text": "ourselves", "kind": "grammar", "grammar": "pronoun", "distractors": ["us", "ourself", "themselves"], "explanation": "주어 We = 목적어 → ourselves.", "difficulty": 1 },
+    { "id": "t2", "text": "whether", "kind": "grammar", "grammar": "indirect-question", "answers": ["if"], "distractors": ["that", "what", "unless"], "explanation": "ask + O + whether/if(~인지).", "difficulty": 2 },
+    { "id": "t3", "text": "based on", "kind": "idiom", "grammar": "idiom", "distractors": ["based in", "based of", "basing on"], "explanation": "be based on: ~에 근거하다.", "difficulty": 1 }
+  ] }
+]
